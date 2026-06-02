@@ -1,37 +1,12 @@
 from __future__ import annotations
-from dataclasses import dataclass, field
-from typing import Literal
 
-
-Status = Literal["pass", "fail", "partial", "manual"]
-Severity = Literal["critical", "major", "minor"]
-Domain = Literal["quality", "accessibility", "cybersecurity", "lifecycle"]
-
-
-@dataclass
-class Finding:
-    clause_id: str
-    domain: Domain
-    title: str
-    status: Status
-    severity: Severity
-    evidence: str
-    fix: str
-    automatable: bool
-    reference: str = ""
-
-    def to_dict(self) -> dict:
-        return {
-            "clause_id": self.clause_id,
-            "domain": self.domain,
-            "title": self.title,
-            "status": self.status,
-            "severity": self.severity,
-            "evidence": self.evidence,
-            "fix": self.fix,
-            "automatable": self.automatable,
-            "reference": self.reference,
-        }
+from app.core.enums import AuditMode
+from app.core.scoring import score_findings
+from app.scanners.accessibility.a01_alt_text import check as check_a01_alt_text
+from app.scanners.base import Finding
+from app.scanners.cybersecurity.s01_https import check as check_s01_https
+from app.scanners.quality.q05_last_updated import check as check_q05_last_updated
+from app.scanners.quality.q21_domain import check as check_q21_domain
 
 
 def run_quality_checks(page: dict) -> list[Finding]:
@@ -64,22 +39,7 @@ def run_quality_checks(page: dict) -> list[Finding]:
     ))
 
     # Q05 — Last updated date on homepage
-    status_q05 = "pass" if page.get("has_last_updated") else "fail"
-    findings.append(Finding(
-        clause_id="Q05",
-        domain="quality",
-        title="Last updated/reviewed date displayed on homepage",
-        status=status_q05,
-        severity="major",
-        evidence=(
-            "Last updated date found on page."
-            if status_q05 == "pass"
-            else "No 'last updated', 'last reviewed' or 'updated on' text found on page."
-        ),
-        fix="Display the last updated or reviewed date prominently on the homepage.",
-        automatable=True,
-        reference="GIGW 3.0 Quality Guideline 5",
-    ))
+    findings.append(check_q05_last_updated(page))
 
     # Q09 — About Us page present
     status_q09 = "pass" if page.get("has_about_link") else "fail"
@@ -202,7 +162,9 @@ def run_quality_checks(page: dict) -> list[Finding]:
     # Q18 — Minimum content: search and sitemap
     status_search = "pass" if page.get("has_search") else "fail"
     findings.append(Finding(
-        clause_id="Q18a",
+        clause_id="Q18",
+        sub_check_id="Q18.search",
+        check_key="search_present",
         domain="quality",
         title="Search functionality present on homepage",
         status=status_search,
@@ -219,7 +181,9 @@ def run_quality_checks(page: dict) -> list[Finding]:
 
     status_sitemap = "pass" if page.get("has_sitemap_link") else "fail"
     findings.append(Finding(
-        clause_id="Q18b",
+        clause_id="Q18",
+        sub_check_id="Q18.sitemap",
+        check_key="sitemap_present",
         domain="quality",
         title="Sitemap link present on homepage",
         status=status_sitemap,
@@ -235,22 +199,7 @@ def run_quality_checks(page: dict) -> list[Finding]:
     ))
 
     # Q21 — gov.in or nic.in domain
-    status_q21 = "pass" if page.get("is_gov_in_domain") else "fail"
-    findings.append(Finding(
-        clause_id="Q21",
-        domain="quality",
-        title="Website uses gov.in or nic.in domain",
-        status=status_q21,
-        severity="critical",
-        evidence=(
-            f"Domain confirmed as government domain: {page.get('final_url')}"
-            if status_q21 == "pass"
-            else f"URL does not appear to be on gov.in or nic.in: {page.get('final_url')}"
-        ),
-        fix="Register and host the website exclusively on a gov.in or nic.in domain.",
-        automatable=True,
-        reference="GIGW 3.0 Quality Guideline 21",
-    ))
+    findings.append(check_q21_domain(page))
 
     # Q24 — Social media integration
     findings.append(Finding(
@@ -284,32 +233,7 @@ def run_quality_checks(page: dict) -> list[Finding]:
 def run_accessibility_checks(page: dict) -> list[Finding]:
     findings = []
 
-    # A01 — Alt text for non-text content (WCAG 1.1.1)
-    missing = page.get("images_missing_alt", 0)
-    empty = page.get("images_empty_alt", 0)
-    total = page.get("image_count", 0)
-
-    if missing == 0 and total > 0:
-        status_a01 = "pass"
-        evidence_a01 = f"All {total} images have alt attributes. Note: quality of alt text requires VLM check."
-    elif missing > 0:
-        status_a01 = "fail"
-        evidence_a01 = f"{missing} of {total} images are missing alt attribute entirely."
-    else:
-        status_a01 = "pass"
-        evidence_a01 = f"Alt attributes present on all images. {empty} use empty alt (decorative)."
-
-    findings.append(Finding(
-        clause_id="A01",
-        domain="accessibility",
-        title="All non-text content has text alternative (WCAG 1.1.1)",
-        status=status_a01,
-        severity="critical",
-        evidence=evidence_a01,
-        fix="Add descriptive alt text to all non-decorative images. Use empty alt='' for decorative images.",
-        automatable=True,
-        reference="WCAG 2.1 – 1.1.1",
-    ))
+    findings.append(check_a01_alt_text(page))
 
     # A28 — Page title present and descriptive (WCAG 2.4.2)
     title = page.get("title")
@@ -403,35 +327,31 @@ def run_accessibility_checks(page: dict) -> list[Finding]:
 def run_cybersecurity_checks(page: dict) -> list[Finding]:
     findings = []
 
-    # S01 — HTTPS enforced
-    status_s01 = "pass" if page.get("is_https") else "fail"
+    findings.append(check_s01_https(page))
+
+    # S01 - Security audit certificate (backend verification)
     findings.append(Finding(
         clause_id="S01",
-        domain="cybersecurity",
-        title="Website served over HTTPS",
-        status=status_s01,
-        severity="critical",
-        evidence=(
-            f"Final URL uses HTTPS: {page.get('final_url')}"
-            if status_s01 == "pass"
-            else f"Website NOT served over HTTPS: {page.get('final_url')}. All data is transmitted insecurely."
-        ),
-        fix="Obtain an SSL/TLS certificate and enforce HTTPS with HSTS. Redirect all HTTP to HTTPS.",
-        automatable=True,
-        reference="GIGW 3.0 Cybersecurity Guideline S2 — HTTPS & HSTS",
-    ))
-
-    # S02 — Security audit certificate (manual)
-    findings.append(Finding(
-        clause_id="S02",
         domain="cybersecurity",
         title="Security audit certificate issued by NIC/STQC/CERT-In",
         status="manual",
         severity="critical",
-        evidence="Requires backend document verification — cannot be checked via URL crawl.",
+        evidence="Requires backend document verification; cannot be checked via URL crawl.",
         fix="Obtain a valid security audit clearance certificate from NIC, STQC, or a CERT-In empanelled lab.",
         automatable=False,
-        reference="GIGW 3.0 Cybersecurity Guideline S1",
+        reference="GIGW 3.0 Cybersecurity Guideline 1",
+    ))
+
+    findings.append(Finding(
+        clause_id="S03",
+        domain="cybersecurity",
+        title="Security, Privacy, and Contingency Management policies approved",
+        status="manual",
+        severity="critical",
+        evidence="Requires backend verification of approved policies and consistency with citizen-facing website policies.",
+        fix="Define, approve, publish where citizen-facing, and maintain Security Policy, Privacy Policy, and Contingency Management Plan records.",
+        automatable=False,
+        reference="GIGW 3.0 Cybersecurity Guideline 3",
     ))
 
     return findings
@@ -440,89 +360,64 @@ def run_cybersecurity_checks(page: dict) -> list[Finding]:
 def run_lifecycle_checks(page: dict) -> list[Finding]:
     findings = []
 
-    # L07 — No broken links (partial check — checks for under construction)
     all_links = page.get("all_links", [])
+
+    findings.append(Finding(
+        clause_id="L07",
+        domain="lifecycle",
+        title="Website or app does not have broken links",
+        status="manual",
+        severity="major",
+        evidence="Full broken-link verification requires multi-page crawl and HTTP status checks for discovered links.",
+        fix="Run a complete internal and external link crawl, fix broken destinations, and keep recurring link-monitoring records.",
+        automatable=True,
+        reference="GIGW 3.0 Lifecycle Guideline 7",
+        manual_review_reason="Current prototype only has homepage link extraction; deep crawl is pending.",
+        metadata={"planned_automation": "multi_page_link_checker"},
+    ))
+
     under_construction = [
         l for l in all_links
         if l and "under-construction" in l.lower() or
         (l and "coming-soon" in l.lower())
     ]
 
-    status_l07 = "fail" if under_construction else "pass"
+    status_l08 = "fail" if under_construction else "pass"
     findings.append(Finding(
-        clause_id="L07",
+        clause_id="L08",
         domain="lifecycle",
-        title="No broken links or under-construction pages",
-        status=status_l07,
+        title="Website or app does not have under-construction pages",
+        status=status_l08,
         severity="major",
         evidence=(
             f"Under-construction links found: {under_construction}"
-            if status_l07 == "fail"
-            else "No under-construction links detected on homepage. Full broken link scan requires deep crawl."
+            if status_l08 == "fail"
+            else "No under-construction or coming-soon links detected on the crawled page."
         ),
-        fix="Remove all links to under-construction pages. Use a broken link checker regularly.",
+        fix="Remove public links to under-construction, coming-soon, placeholder, or incomplete pages.",
         automatable=True,
-        reference="GIGW 3.0 Lifecycle Guideline L7",
+        reference="GIGW 3.0 Lifecycle Guideline 8",
     ))
 
-    # L10 — Bilingual content (Hindi + English)
     hindi_present = page.get("hindi_content_present", False)
     status_l10 = "pass" if hindi_present else "fail"
     findings.append(Finding(
         clause_id="L10",
         domain="lifecycle",
-        title="Website is bilingual — Hindi and English content present",
+        title="Hindi and English versions use Unicode",
         status=status_l10,
         severity="major",
         evidence=(
             "Devanagari (Hindi) characters detected on page."
             if status_l10 == "pass"
-            else "No Hindi/Devanagari content detected. GIGW requires bilingual content with prominent language toggle."
+            else "No Hindi/Devanagari content detected on the crawled page. Full parity check requires crawling both language versions."
         ),
-        fix="Provide all key content in both Hindi and English. Add a prominent language selection link.",
+        fix="Provide Hindi and English versions, use Unicode characters, avoid junk characters, and maintain equivalent content across both versions.",
         automatable=True,
-        reference="GIGW 3.0 Lifecycle Guideline L10",
+        reference="GIGW 3.0 Lifecycle Guideline 10",
     ))
 
     return findings
-
-
-def score_findings(findings: list[Finding]) -> dict:
-    total = len(findings)
-    passed = sum(1 for f in findings if f.status == "pass")
-    failed = sum(1 for f in findings if f.status == "fail")
-    partial = sum(1 for f in findings if f.status == "partial")
-    manual = sum(1 for f in findings if f.status == "manual")
-
-    critical_fails = sum(
-        1 for f in findings
-        if f.status == "fail" and f.severity == "critical"
-    )
-
-    automatable_total = sum(1 for f in findings if f.automatable)
-    automatable_passed = sum(
-        1 for f in findings if f.automatable and f.status == "pass"
-    )
-
-    score = round((passed / (total - manual)) * 100) if (total - manual) > 0 else 0
-
-    return {
-        "total_checks": total,
-        "passed": passed,
-        "failed": failed,
-        "partial": partial,
-        "manual_review_required": manual,
-        "critical_failures": critical_fails,
-        "automatable_checks": automatable_total,
-        "automatable_passed": automatable_passed,
-        "compliance_score": score,
-        "rating": (
-            "High Risk" if critical_fails > 0
-            else "Needs Improvement" if score < 60
-            else "Partially Compliant" if score < 80
-            else "Largely Compliant"
-        ),
-    }
 
 
 def run_full_audit(page: dict) -> dict:
@@ -540,6 +435,8 @@ def run_full_audit(page: dict) -> dict:
         run_cybersecurity_checks(page) +
         run_lifecycle_checks(page)
     )
+    for finding in findings:
+        finding.audit_mode = page.get("audit_mode", AuditMode.READINESS.value)
 
     return {
         "status": "completed",
