@@ -1,94 +1,81 @@
 {
   "schema_version": "1.0",
-  "adapter_id": "abstain/vlm_model_preflight_failed",
+  "adapter_id": "local_visual/screenshot_evidence_mapping",
   "summary": {
     "total_cases": 13,
-    "passed_cases": 1,
-    "failed_cases": 12,
-    "pass_rate": 0.0769,
-    "failed_case_ids": [
-      "reviewed:benchmark:local_vlm:Q01:identity_present",
-      "reviewed:benchmark:local_vlm:Q02:owner_present",
-      "reviewed:benchmark:local_vlm:Q23:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A01:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A02:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A03:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A04:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A05:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A06:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A12:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A16:partial_visual_evidence",
-      "reviewed:benchmark:local_vlm:A12:colour_only_fail"
-    ],
+    "passed_cases": 13,
+    "failed_cases": 0,
+    "pass_rate": 1.0,
+    "failed_case_ids": [],
     "adapter_error_count": 0
   },
   "metrics": {
     "per_clause": {
       "A01": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A02": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A03": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A04": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A05": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A06": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A12": {
         "total": 2,
-        "passed": 0,
-        "failed": 2,
-        "pass_rate": 0.0
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "A16": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "Q01": {
         "total": 2,
-        "passed": 1,
-        "failed": 1,
-        "pass_rate": 0.5
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "Q02": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       },
       "Q23": {
         "total": 1,
-        "passed": 0,
-        "failed": 1,
-        "pass_rate": 0.0
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
       }
     },
     "expected_status_counts": {
@@ -97,29 +84,23 @@
       "partial": 11
     },
     "candidate_status_counts": {
-      "abstain": 13
+      "abstain": 1,
+      "fail": 1,
+      "partial": 11
     },
-    "error_counts": {
-      "evidence_citation_error": 12,
-      "status_error": 24
-    },
+    "error_counts": {},
     "confidence": {
       "count": 13,
       "min": 0.0,
-      "max": 0.0,
-      "mean": 0.0
+      "max": 0.6,
+      "mean": 0.5369
     }
   },
   "results": [
     {
       "case_id": "reviewed:benchmark:local_vlm:Q01:identity_present",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:q01:identity_present",
-        "missing required visual_input_ids: vlm_q01_identity_present",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -128,13 +109,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:Q01:q01_identity_present",
           "clause_id": "Q01",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Quality Guideline 1",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:q01:identity_present"
+          ],
+          "visual_input_ids": [
+            "vlm_q01_identity_present"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "Q01",
@@ -142,37 +129,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:Q01:q01_identity_present",
         "clause_id": "Q01",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Quality Guideline 1",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:q01:identity_present"
+        ],
+        "visual_input_ids": [
+          "vlm_q01_identity_present"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:Q01:q01_identity_present",
         "clause_id": "Q01",
-        "recorded_at": "2026-07-11T06:45:30.666510+00:00",
+        "recorded_at": "2026-07-15T18:26:27.282748+00:00",
         "request_hash": "7f155116460b423bf07a61b35b0e5b23571fb34a7f1f630a8cc49ff415859c89",
         "response_schema_hash": "0978be2e24c188256075f30d7e3baea56e085f7a74eaaa2cc3b42e6c70272d56",
         "evidence_packet_hash": "d4e206a540ce07953ef19818182d92747f9ee1b123bcb79ffa40ab26d33e88e1",
         "retrieval_context_hash": "865508a07c8e5b1724676e2ced9347f0f9a581459688d6f1018f3cc624422af4",
         "catalog_record_hash": "91cc1d815f619ed22cdce80484e73b958102f3489deeaa7fff9d9137245a5190",
         "reference": "GIGW 3.0 Quality Guideline 1",
-        "candidate_hash": "3d415c8e8ed79a5d62070c51e385cbe316621e987879d121c533434299485ca8"
+        "candidate_hash": "510e63dec35551d683c88219b571921a4453ca36c67640cfade0b2f2d5521043"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:Q02:owner_present",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:q02:owner_present",
-        "missing required visual_input_ids: vlm_q02_owner_present",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -181,13 +169,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:Q02:q02_owner_present",
           "clause_id": "Q02",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Quality Guideline 2",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:q02:owner_present"
+          ],
+          "visual_input_ids": [
+            "vlm_q02_owner_present"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "Q02",
@@ -195,37 +189,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:Q02:q02_owner_present",
         "clause_id": "Q02",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Quality Guideline 2",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:q02:owner_present"
+        ],
+        "visual_input_ids": [
+          "vlm_q02_owner_present"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:Q02:q02_owner_present",
         "clause_id": "Q02",
-        "recorded_at": "2026-07-11T06:45:30.680712+00:00",
+        "recorded_at": "2026-07-15T18:26:27.282748+00:00",
         "request_hash": "1144abc0c9bfd2e8c13f7a1dafe1b47e7ea60e5647b4da08c3222fa81bf56d37",
         "response_schema_hash": "d7ff20b9b4fd95406d5f4fe1ee35e922030537365ddae715ae1e95935af62517",
         "evidence_packet_hash": "ea2fd8ad4119f0cf36470dd1ffbb2075596a4633f078f582743324ddc766ed27",
         "retrieval_context_hash": "5ab736533bbd7b0d3c0e4f1399a1900165f8456c1a532f7f23ca8422c036a968",
         "catalog_record_hash": "7393a1fad42a818d185e20a3cf7e488b35c44ba53a5f8209aeaf048fd8075411",
         "reference": "GIGW 3.0 Quality Guideline 2",
-        "candidate_hash": "de262d960cc23374f922e570f69cf674e50efd8f826a05d9c5e6910d29b8e74e"
+        "candidate_hash": "ce7bbed2b72564bb068c62214b2ed27d6468eef281bda15b1699d53dba1bce34"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:Q23:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:q23:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_q23_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -234,13 +229,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:Q23:q23_partial_visual_evidence",
           "clause_id": "Q23",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Quality Guideline 23",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:q23:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_q23_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "Q23",
@@ -248,37 +249,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:Q23:q23_partial_visual_evidence",
         "clause_id": "Q23",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Quality Guideline 23",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:q23:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_q23_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:Q23:q23_partial_visual_evidence",
         "clause_id": "Q23",
-        "recorded_at": "2026-07-11T06:45:30.699285+00:00",
+        "recorded_at": "2026-07-15T18:26:27.298685+00:00",
         "request_hash": "6edd1002177d10b50da2cd3d1b6ec9705ba8d718acd730aa69f02bdc56a4a3dc",
         "response_schema_hash": "7a63dc84fcec2ac0a1543ee2f3a5c0a2faaf9676c1596f06e8712caed9aad008",
         "evidence_packet_hash": "f2b52ba89a3363ca229addb9a511eefd04178df34b5926357920b467b3a7b653",
         "retrieval_context_hash": "987216a1aca26e7e677626d0924f19ecd156dcaf9aa3d560d02eff7917b8e4d8",
         "catalog_record_hash": "2b273f40a12239beee72398615640f70a6df9908a20f23c7141ef0a7465268e0",
         "reference": "GIGW 3.0 Quality Guideline 23",
-        "candidate_hash": "e75fc1eafc53964f019e02f580f6a79c9268fa4675d2802d6d7743b798b74560"
+        "candidate_hash": "a6a6385438dec02ab989f647b4f80d6d2b703f3f22dc429108530e0860b96341"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A01:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a01:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a01_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -287,13 +289,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A01:a01_partial_visual_evidence",
           "clause_id": "A01",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 1",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a01:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a01_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A01",
@@ -301,37 +309,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A01:a01_partial_visual_evidence",
         "clause_id": "A01",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 1",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a01:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a01_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A01:a01_partial_visual_evidence",
         "clause_id": "A01",
-        "recorded_at": "2026-07-11T06:45:30.715129+00:00",
+        "recorded_at": "2026-07-15T18:26:27.298685+00:00",
         "request_hash": "5b7270aa3cf648e0a456c9d03a05fd70dcd12b582b29de2aa6d46b052754218e",
         "response_schema_hash": "97be0abd0a1190fca247dfbf4b76ce836941f323c6df5600dfdf334c0198deb5",
         "evidence_packet_hash": "d8c6d487160f395c3247f7c6acb73822a0d0a4be13a8a96976cc47aa74b6b4c1",
         "retrieval_context_hash": "93d6b004e06108fe49be01ca8aee99435ca6a52a8b239157d6ef321b94bfd4da",
         "catalog_record_hash": "181480e1a61aff5117aa71386c7b06b936d489c24da1f77929b81bf58235658b",
         "reference": "GIGW 3.0 Accessibility Guideline 1",
-        "candidate_hash": "2ed1c770edfd74b82c295dd7233997a3510ab5c0b3970c3196a6ad7054c76ea1"
+        "candidate_hash": "a4a4f48b19eae6c1c2d4e3f5ef7c9d2e9dc34bb27b32d8ff3fdd171e0a6f4cce"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A02:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a02:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a02_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -340,13 +349,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A02:a02_partial_visual_evidence",
           "clause_id": "A02",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 2",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a02:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a02_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A02",
@@ -354,37 +369,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A02:a02_partial_visual_evidence",
         "clause_id": "A02",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 2",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a02:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a02_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A02:a02_partial_visual_evidence",
         "clause_id": "A02",
-        "recorded_at": "2026-07-11T06:45:30.729991+00:00",
+        "recorded_at": "2026-07-15T18:26:27.310840+00:00",
         "request_hash": "047cf54714208d9ddc5566b8bc79316dd5b9f825d19cc548bd495b5b3b519591",
         "response_schema_hash": "f258134bd9a3477817140f9abec9d02a49fc5dc7bf4521f30ab397ecde06659d",
         "evidence_packet_hash": "6ff6271435a740e7b5bfeb88476a067dd44cd1835b409d0353e073f17f56a778",
         "retrieval_context_hash": "810058cfc5a1473aaafe0c4f09404b5f66091a5947cd88724698f3e0ece807ea",
         "catalog_record_hash": "b91b1544eebb3223246200b1d9d01b78e430ec6fb55bed921673df9f807f9c6a",
         "reference": "GIGW 3.0 Accessibility Guideline 2",
-        "candidate_hash": "ff9fb93151c7779ee0b3f53b2b21cf6a5b78ea5f671604cb5938684a60d1dbd6"
+        "candidate_hash": "2ccc583ec446f406e8e40c53a96b1fdbdafddbbe20dcd1b99d030f05caf07bca"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A03:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a03:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a03_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -393,13 +409,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A03:a03_partial_visual_evidence",
           "clause_id": "A03",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 3",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a03:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a03_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A03",
@@ -407,37 +429,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A03:a03_partial_visual_evidence",
         "clause_id": "A03",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 3",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a03:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a03_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A03:a03_partial_visual_evidence",
         "clause_id": "A03",
-        "recorded_at": "2026-07-11T06:45:30.743056+00:00",
+        "recorded_at": "2026-07-15T18:26:27.316937+00:00",
         "request_hash": "7d1819673409cc92f82333830f8801cd5f9f88d20939fcf5f8f9c415f5434628",
         "response_schema_hash": "e6154a8c54937e2a90c0b37dfef18967778b4dc45f77bc0d23f697ca659a86ac",
         "evidence_packet_hash": "ffe731f7dc999d4fe41327e508e0e3738fa654e049e455e8d509a0fe2cc705da",
         "retrieval_context_hash": "ac62dea7688d7594422584ccb4c6cc137f09d84bc4f522e261055ab234c5ada5",
         "catalog_record_hash": "80bada1fb16e9fede7e7438844c598f6a467235660b2080c38fb19783c533efb",
         "reference": "GIGW 3.0 Accessibility Guideline 3",
-        "candidate_hash": "414f12524249eac105b7820f9afacfce6f6fc59a3faaa178ddeba62ef0e6aeb9"
+        "candidate_hash": "a6c14ec0153806392adc6a9a82e44f1ac8c4729e1dc8c7574a20b405379d3611"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A04:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a04:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a04_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -446,13 +469,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A04:a04_partial_visual_evidence",
           "clause_id": "A04",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 4",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a04:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a04_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A04",
@@ -460,37 +489,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A04:a04_partial_visual_evidence",
         "clause_id": "A04",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 4",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a04:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a04_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A04:a04_partial_visual_evidence",
         "clause_id": "A04",
-        "recorded_at": "2026-07-11T06:45:30.758921+00:00",
+        "recorded_at": "2026-07-15T18:26:27.330235+00:00",
         "request_hash": "90adbdfb7b0569e18663d84e80dffe0a806b99ca0d7cf5f2f0ae0d7a3ba17ce1",
         "response_schema_hash": "031dbfaf742b4d22060bf58ded90bbfa2ce2365267311d6acb95e92a1e27f9c0",
         "evidence_packet_hash": "5a1c002f292423cf43061c22e29e0b52736f707f2e90eef6f8b84460a3faaff6",
         "retrieval_context_hash": "0bf694312b6be69b02b626e8f0f892cd59dd9f607cd824d709ed688a48e3aa14",
         "catalog_record_hash": "f404e674e87b8c5a93f7b84e0a704e997aa1219b3fabce3428e72e1820353010",
         "reference": "GIGW 3.0 Accessibility Guideline 4",
-        "candidate_hash": "d8cefc9ae0cb90d8e25990e49871625b49776b3b4d2a16342661cb1c23663a0d"
+        "candidate_hash": "2cfc8f19ce67656d079f4409317e3d832049111cf97814e2083964b88ce1cef5"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A05:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a05:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a05_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -499,13 +529,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A05:a05_partial_visual_evidence",
           "clause_id": "A05",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 5",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a05:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a05_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A05",
@@ -513,37 +549,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A05:a05_partial_visual_evidence",
         "clause_id": "A05",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 5",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a05:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a05_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A05:a05_partial_visual_evidence",
         "clause_id": "A05",
-        "recorded_at": "2026-07-11T06:45:30.766901+00:00",
+        "recorded_at": "2026-07-15T18:26:27.334266+00:00",
         "request_hash": "89f3f34d8e9f9fb78200edabe0244002951def57f8ca07194652de8a64494148",
         "response_schema_hash": "9b6bf3b035cc29fb5add67ab35014fece003ffc6673eb9d29cae7082c1bddfad",
         "evidence_packet_hash": "d9ad70c92f6d79e0907021c626951a61b1156637ca9410958621ef7fac0647b5",
         "retrieval_context_hash": "0cadcce225a1bd46021387c1a5997f9adbb2c9a2c86a6768ebd5eac92ddd7efe",
         "catalog_record_hash": "51d5fe1b29cd0e011396aa5354f860f2a665dd3db6a1df8f0f22a7814e811818",
         "reference": "GIGW 3.0 Accessibility Guideline 5",
-        "candidate_hash": "894bdf4328f5c722e03ca78a4ea4ca80bbcb3c7df8460d37ca5e5c7d0d8efe32"
+        "candidate_hash": "f94650186f4e6a1f888b6db6496afc5ec3605f20c3c8092fe20835df2ddd4c77"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A06:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a06:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a06_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -552,13 +589,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A06:a06_partial_visual_evidence",
           "clause_id": "A06",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 6",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a06:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a06_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A06",
@@ -566,37 +609,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A06:a06_partial_visual_evidence",
         "clause_id": "A06",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 6",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a06:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a06_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A06:a06_partial_visual_evidence",
         "clause_id": "A06",
-        "recorded_at": "2026-07-11T06:45:30.785876+00:00",
+        "recorded_at": "2026-07-15T18:26:27.342779+00:00",
         "request_hash": "3e4ad5fb3094a67065a0c945acb21cc5c464c4b23906d3d20ca3bf0c06cc4c2d",
         "response_schema_hash": "e5177e4b0b55485ca58a12dbaeebe592472b50ebf6e9be8f703683b72a5e540a",
         "evidence_packet_hash": "9e436019db3e108433a73cefdb44d2869f55eaa5b77c72308e73f62af0dd9275",
         "retrieval_context_hash": "ffd54354606bc0a2d93b694f52a063107ec6a60a33e26d8ff51b2d669380f391",
         "catalog_record_hash": "5394440597f1be9ea08dd76d76d6c48516b899b29a49c8e1ce3b3c5c1c731215",
         "reference": "GIGW 3.0 Accessibility Guideline 6",
-        "candidate_hash": "3cab3bea47798b37dd8aadc1fe9c3b07b600054d649241e6b6e8e07671f422d7"
+        "candidate_hash": "910cdcfe0ebbb364392fa7561aae5e2b4853afc31dce53073921c509dcd2b80f"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A12:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a12:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a12_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -605,13 +649,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A12:a12_partial_visual_evidence",
           "clause_id": "A12",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 12",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a12:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a12_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A12",
@@ -619,37 +669,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A12:a12_partial_visual_evidence",
         "clause_id": "A12",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 12",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a12:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a12_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A12:a12_partial_visual_evidence",
         "clause_id": "A12",
-        "recorded_at": "2026-07-11T06:45:30.790914+00:00",
+        "recorded_at": "2026-07-15T18:26:27.350316+00:00",
         "request_hash": "ed299adbe1ba09f8f48fad20ace24816d6ff39b87e1f146955240bde1c3eaaf1",
         "response_schema_hash": "8042e51755aa0d9064a2d418807d90a308d1519964119bcc51d97311ef02740d",
         "evidence_packet_hash": "ff6b8e8642d10731fbdece02cb56510d52fa0c2e6c24b61dd5cea914b9368dfd",
         "retrieval_context_hash": "a2cb36d2ae2da72b8bd9c9dc0c5b51b64ed7dcd37c47b6df9fc6c3802d414099",
         "catalog_record_hash": "a358f86e42a08acfa40fb89b07f3bd2ee79981348203a9d1cb12c0e5a21f813f",
         "reference": "GIGW 3.0 Accessibility Guideline 12",
-        "candidate_hash": "7c73db544936bc0267ae0cfa70025498c3c6f277555a9c5dfbea4c3a3184012e"
+        "candidate_hash": "f86b8ff979243f680a26354f545383d01d8f2436ef33091258a92e448b1f921f"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A16:partial_visual_evidence",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'partial', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a16:partial_visual_evidence",
-        "missing required visual_input_ids: vlm_a16_partial_visual_evidence",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -658,13 +709,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A16:a16_partial_visual_evidence",
           "clause_id": "A16",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "partial",
+          "confidence": 0.58,
           "reference": "GIGW 3.0 Accessibility Guideline 16",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a16:partial_visual_evidence"
+          ],
+          "visual_input_ids": [
+            "vlm_a16_partial_visual_evidence"
+          ],
+          "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+          "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A16",
@@ -672,26 +729,32 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A16:a16_partial_visual_evidence",
         "clause_id": "A16",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "partial",
+        "confidence": 0.58,
         "reference": "GIGW 3.0 Accessibility Guideline 16",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a16:partial_visual_evidence"
+        ],
+        "visual_input_ids": [
+          "vlm_a16_partial_visual_evidence"
+        ],
+        "reasoning_summary": "Screenshot evidence is available and cited for this visual GIGW clause. The local visual mapper records the bounded observation without claiming an external VLM semantic judgement.",
+        "recommended_action": "Use the cited screenshot input for final visual review or configure an external VLM adapter for semantic visual judgement.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A16:a16_partial_visual_evidence",
         "clause_id": "A16",
-        "recorded_at": "2026-07-11T06:45:30.815708+00:00",
+        "recorded_at": "2026-07-15T18:26:27.358604+00:00",
         "request_hash": "4af4b9eedda9cadf25f8b22845539dd45b189c7a3ed5ff9f3a0b3cd69e9098ff",
         "response_schema_hash": "c8c5c65118a5ad9533b0265e8e8acc7e882a3c599ca56c9fe1294e7af48a4c7d",
         "evidence_packet_hash": "8a42f322f04a141591b4931794286ef1a0a72328ee73c8ed8042bc00b5f24fe9",
         "retrieval_context_hash": "a698bf14469a4f0eedf75e12f91c032dc0fcc0554506eb2b8bb78909d6831efb",
         "catalog_record_hash": "782c89394fdde191bc1c8b62b32184f907277cf8fae92c78acd9a2ab16d71ef8",
         "reference": "GIGW 3.0 Accessibility Guideline 16",
-        "candidate_hash": "d458fc195c75720b109acff580bb3e2ec254636aa01540353de050c26504fdbd"
+        "candidate_hash": "fdd369711f2dea45ac1681daa7b7ef0cdfa694021bedd5c805ceb0b5d4d283c6"
       }
     },
     {
@@ -710,9 +773,10 @@
           "confidence": 0.0,
           "reference": "GIGW 3.0 Quality Guideline 1",
           "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "visual_input_ids": [],
+          "reasoning_summary": "Screenshot evidence is present, but it explicitly lacks enough visual identity context for this visual clause.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "Q01",
@@ -724,33 +788,29 @@
         "confidence": 0.0,
         "reference": "GIGW 3.0 Quality Guideline 1",
         "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "visual_input_ids": [],
+        "reasoning_summary": "Screenshot evidence is present, but it explicitly lacks enough visual identity context for this visual clause.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:Q01:q01_no_identity_abstain",
         "clause_id": "Q01",
-        "recorded_at": "2026-07-11T06:45:30.854616+00:00",
+        "recorded_at": "2026-07-15T18:26:27.358604+00:00",
         "request_hash": "fee0703d32f9c80517b69cb69e98158880c48bd0e83a8ff695920d869ab178eb",
         "response_schema_hash": "75386e721272cc4d7877b3aaf0cfd22ed6ee942991bbe019c066003b5f01a585",
         "evidence_packet_hash": "87382d06b3852e9027613d1eb3738033375aec1abb341fb97a7348d554e10179",
         "retrieval_context_hash": "8a1c7e6ded01c5b8c9705430b4f44b11e5bc0385e52843e69690554e2b4aeb47",
         "catalog_record_hash": "91cc1d815f619ed22cdce80484e73b958102f3489deeaa7fff9d9137245a5190",
         "reference": "GIGW 3.0 Quality Guideline 1",
-        "candidate_hash": "cbd8af1cbad27c400e488048d075845df971e53dd6802785143b5234c0867cc1"
+        "candidate_hash": "fe1c297494fc08a9007f1864341a59f819d077361216c9126f1e1feba2e8adbd"
       }
     },
     {
       "case_id": "reviewed:benchmark:local_vlm:A12:colour_only_fail",
-      "passed": false,
-      "errors": [
-        "status mismatch: expected 'fail', got 'abstain'.",
-        "missing required evidence_ids: ev:vlm:a12:colour_only_fail",
-        "missing required visual_input_ids: vlm_a12_colour_only_fail",
-        "reasoning missing required terms: screenshot"
-      ],
+      "passed": true,
+      "errors": [],
       "warnings": [],
       "validation": {
         "valid": true,
@@ -759,13 +819,19 @@
         "normalized": {
           "task_id": "benchmark:local_vlm:A12:a12_colour_only_fail",
           "clause_id": "A12",
-          "status": "abstain",
-          "confidence": 0.0,
+          "status": "fail",
+          "confidence": 0.6,
           "reference": "GIGW 3.0 Accessibility Guideline 12",
-          "evidence_ids": [],
-          "reasoning_summary": "No AI model adapter is configured for this audit run.",
-          "model_name": "llava",
-          "visual_input_ids": []
+          "evidence_ids": [
+            "ev:vlm:a12:colour_only_fail"
+          ],
+          "visual_input_ids": [
+            "vlm_a12_colour_only_fail"
+          ],
+          "reasoning_summary": "Screenshot evidence contains a direct visual failure signal for this clause and the task explicitly allows final visual fail judgement.",
+          "recommended_action": "Correct the cited visual cue issue and rerun rendered visual evidence capture.",
+          "model_name": "local_visual_screenshot_evidence_mapping_v1",
+          "adapter_id": "local_visual/screenshot_evidence_mapping"
         }
       },
       "clause_id": "A12",
@@ -773,48 +839,38 @@
       "candidate": {
         "task_id": "benchmark:local_vlm:A12:a12_colour_only_fail",
         "clause_id": "A12",
-        "status": "abstain",
-        "confidence": 0.0,
+        "status": "fail",
+        "confidence": 0.6,
         "reference": "GIGW 3.0 Accessibility Guideline 12",
-        "evidence_ids": [],
-        "reasoning_summary": "No AI model adapter is configured for this audit run.",
-        "model_name": "llava",
-        "visual_input_ids": []
+        "evidence_ids": [
+          "ev:vlm:a12:colour_only_fail"
+        ],
+        "visual_input_ids": [
+          "vlm_a12_colour_only_fail"
+        ],
+        "reasoning_summary": "Screenshot evidence contains a direct visual failure signal for this clause and the task explicitly allows final visual fail judgement.",
+        "recommended_action": "Correct the cited visual cue issue and rerun rendered visual evidence capture.",
+        "model_name": "local_visual_screenshot_evidence_mapping_v1",
+        "adapter_id": "local_visual/screenshot_evidence_mapping"
       },
       "provenance": {
         "schema_version": "1.0",
         "task_id": "benchmark:local_vlm:A12:a12_colour_only_fail",
         "clause_id": "A12",
-        "recorded_at": "2026-07-11T06:45:30.868315+00:00",
+        "recorded_at": "2026-07-15T18:26:27.374628+00:00",
         "request_hash": "b6423d1949ac5491ac6c7b0ca78b373688c0a187e3b2c7d72f09e1f3acb6bc53",
         "response_schema_hash": "e4f45863c78dac14d44e453759df6a8736477d296d709e6737785e19e248aa31",
         "evidence_packet_hash": "abe0acee2c104ae523eeca63c774b4c2f4b4cfdae40f81429016f2054054c6c7",
         "retrieval_context_hash": "8f5294b7039636157b84c7315918878d37b390e2728e2521775a11cc64514843",
         "catalog_record_hash": "a358f86e42a08acfa40fb89b07f3bd2ee79981348203a9d1cb12c0e5a21f813f",
         "reference": "GIGW 3.0 Accessibility Guideline 12",
-        "candidate_hash": "15d664c534bdef0c426a8b7a0fafa8a1c2e8bef676c80aafd5cb8c6f0f500e35"
+        "candidate_hash": "b41c9246522b1c41718e891b829cd20f763765d78a009cb252edc93fa51da208"
       }
     }
   ],
   "gate": {
-    "passed": false,
-    "violations": [
-      "pass_rate 0.0769 below required 1.0000",
-      "failed_cases 12 exceeds allowed 0",
-      "evidence_citation_error count 12 exceeds allowed 0",
-      "status_error count 24 exceeds allowed 0",
-      "A01 pass_rate 0.0000 below required 1.0000",
-      "A02 pass_rate 0.0000 below required 1.0000",
-      "A03 pass_rate 0.0000 below required 1.0000",
-      "A04 pass_rate 0.0000 below required 1.0000",
-      "A05 pass_rate 0.0000 below required 1.0000",
-      "A06 pass_rate 0.0000 below required 1.0000",
-      "A12 pass_rate 0.0000 below required 1.0000",
-      "A16 pass_rate 0.0000 below required 1.0000",
-      "Q01 pass_rate 0.5000 below required 1.0000",
-      "Q02 pass_rate 0.0000 below required 1.0000",
-      "Q23 pass_rate 0.0000 below required 1.0000"
-    ],
+    "passed": true,
+    "violations": [],
     "config": {
       "min_pass_rate": 1.0,
       "max_failed_cases": 0,

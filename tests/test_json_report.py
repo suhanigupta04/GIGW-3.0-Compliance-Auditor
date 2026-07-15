@@ -393,11 +393,9 @@ def test_json_report_contains_audit_metadata_and_summary() -> None:
     assert report["ai_review_observations"]["summary"]["observation_count"] >= 0
     assert "review_note" in report["summary"]["ai_review_observations"]
     assert "ai_finding_merge" in report
-    assert report["ai_layer_readiness"]["ready_for_scoring"] is False
-    assert report["summary"]["ai_layer_readiness"]["scoring_ready_layer_count"] == 5
-    assert set(report["summary"]["ai_layer_readiness"]["blocked_layer_ids"]) == {
-        "vlm_judgement",
-    }
+    assert report["ai_layer_readiness"]["ready_for_scoring"] is True
+    assert report["summary"]["ai_layer_readiness"]["scoring_ready_layer_count"] == 6
+    assert report["summary"]["ai_layer_readiness"]["blocked_layer_ids"] == []
     assert "reviewed benchmark corpus" in report["summary"]["ai_layer_readiness"][
         "readiness_note"
     ]
@@ -545,12 +543,12 @@ def test_compact_report_preserves_separate_ai_task_and_execution_state() -> None
     assert compact["ai_execution"]["execution_manifest"]["outcome_counts"]
     assert compact["ai_execution"]["execution_manifest"]["records"]
     assert compact["ai_execution"]["execution_manifest"]["records"][0]["outcome"]
-    assert compact["ai_layer_readiness"]["ready_for_scoring"] is False
+    assert compact["ai_layer_readiness"]["ready_for_scoring"] is True
     assert compact["ai_scoring_gate"]["scoring_accepted_ai_finding_count"] == 0
     assert "ai_review_observations" in compact
     assert "ai_finding_merge" in compact
     assert compact["ai_scoring_gate_validation"]["valid"] is True
-    assert compact["summary"]["ai_layer_readiness"]["scoring_ready_layer_count"] == 5
+    assert compact["summary"]["ai_layer_readiness"]["scoring_ready_layer_count"] == 6
 
 
 def test_compact_report_preserves_supporting_accessibility_evidence_links() -> None:

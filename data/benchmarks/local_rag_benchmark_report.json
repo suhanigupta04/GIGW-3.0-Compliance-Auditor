@@ -3,39 +3,39 @@
   "passed": true,
   "provenance": {
     "schema_version": "1.0",
-    "recorded_at": "2026-07-11T06:38:49.347840+00:00",
+    "recorded_at": "2026-07-15T18:26:25.686924+00:00",
     "adapter_id": "local_rag/catalog_grounded_text_signal",
     "case_count": 27,
     "case_ids": [
-      "reviewed:benchmark:local_nlp:A09:positive",
-      "reviewed:benchmark:local_nlp:A30:positive",
-      "reviewed:benchmark:local_nlp:A32:positive",
-      "reviewed:benchmark:local_nlp:A39:positive",
-      "reviewed:benchmark:local_nlp:A43:positive",
-      "reviewed:benchmark:local_nlp:A44:positive",
-      "reviewed:benchmark:local_nlp:A46:positive",
-      "reviewed:benchmark:local_nlp:L01:positive",
-      "reviewed:benchmark:local_nlp:L08:positive",
-      "reviewed:benchmark:local_nlp:L09:positive",
-      "reviewed:benchmark:local_nlp:L10:positive",
-      "reviewed:benchmark:local_nlp:Q03:positive",
-      "reviewed:benchmark:local_nlp:Q06:positive",
-      "reviewed:benchmark:local_nlp:Q07:positive",
-      "reviewed:benchmark:local_nlp:Q08:positive",
-      "reviewed:benchmark:local_nlp:Q09:positive",
-      "reviewed:benchmark:local_nlp:Q10:positive",
-      "reviewed:benchmark:local_nlp:Q14:positive",
-      "reviewed:benchmark:local_nlp:Q18:positive",
-      "reviewed:benchmark:local_nlp:Q24:positive",
-      "reviewed:benchmark:local_nlp:Q25:positive",
-      "reviewed:benchmark:local_nlp:Q09:abstain",
-      "reviewed:benchmark:local_nlp:A30:abstain",
-      "reviewed:benchmark:local_nlp:L08:abstain",
-      "reviewed:benchmark:local_nlp:A09:fail",
-      "reviewed:benchmark:local_nlp:A30:fail",
-      "reviewed:benchmark:local_nlp:L08:fail"
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+      "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
     ],
-    "benchmark_cases_hash": "fe829e90c1066bb451630950db1164686aa55769b25a91e90802e6a089d89442",
+    "benchmark_cases_hash": "672e494b91f0589dd748ce75d61d4bc5cf210bf8cf296a2cb1791ed75219f449",
     "coverage_config_hash": "51907db8c22e05f01a94990250996f08439857f656b909e8e5414abad4366d21",
     "gate_config_hash": "d0ee2f6c1ecd77a0a14b64b9a26f1979a404c81b337aeddcdc34bb579e7da64d",
     "quality_config_hash": "1a278e696c4f44bfdfac56eaeefaa5ac61163a6e147c5d895e9ae3a705ed1995",
@@ -48,163 +48,163 @@
     "invalid_case_ids": [],
     "results": [
       {
-        "case_id": "reviewed:benchmark:local_nlp:A09:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A30:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A32:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A39:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A43:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A44:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A46:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L01:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L08:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L09:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L10:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q03:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q06:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q07:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q08:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q09:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q10:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q14:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q18:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q24:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q25:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q09:abstain",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A30:abstain",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L08:abstain",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A09:fail",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A30:fail",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
         "valid": true,
         "errors": [],
         "warnings": []
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L08:fail",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial",
         "valid": true,
         "errors": [],
         "warnings": []
@@ -218,31 +218,31 @@
       "total_cases": 27,
       "clause_counts": {
         "A09": 2,
-        "A30": 3,
+        "A30": 2,
         "A32": 1,
         "A39": 1,
         "A43": 1,
         "A44": 1,
         "A46": 1,
         "L01": 1,
-        "L08": 3,
+        "L08": 2,
         "L09": 1,
-        "L10": 1,
+        "L10": 2,
         "Q03": 1,
         "Q06": 1,
         "Q07": 1,
         "Q08": 1,
         "Q09": 2,
-        "Q10": 1,
+        "Q10": 2,
         "Q14": 1,
         "Q18": 1,
         "Q24": 1,
         "Q25": 1
       },
       "domain_counts": {
-        "accessibility": 10,
+        "accessibility": 9,
         "lifecycle": 6,
-        "quality": 11
+        "quality": 12
       },
       "method_counts": {
         "nlp": 27
@@ -252,82 +252,82 @@
         "rag_mapping": 27
       },
       "expected_status_counts": {
-        "abstain": 3,
-        "fail": 3,
-        "partial": 21
+        "abstain": 2,
+        "fail": 2,
+        "partial": 23
       },
       "review_status_counts": {
         "reviewed": 27
       },
       "cases_by_clause": {
         "A09": [
-          "reviewed:benchmark:local_nlp:A09:fail",
-          "reviewed:benchmark:local_nlp:A09:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
         ],
         "A30": [
-          "reviewed:benchmark:local_nlp:A30:abstain",
-          "reviewed:benchmark:local_nlp:A30:fail",
-          "reviewed:benchmark:local_nlp:A30:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
         ],
         "A32": [
-          "reviewed:benchmark:local_nlp:A32:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
         ],
         "A39": [
-          "reviewed:benchmark:local_nlp:A39:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
         ],
         "A43": [
-          "reviewed:benchmark:local_nlp:A43:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
         ],
         "A44": [
-          "reviewed:benchmark:local_nlp:A44:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
         ],
         "A46": [
-          "reviewed:benchmark:local_nlp:A46:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
         ],
         "L01": [
-          "reviewed:benchmark:local_nlp:L01:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
         ],
         "L08": [
-          "reviewed:benchmark:local_nlp:L08:abstain",
-          "reviewed:benchmark:local_nlp:L08:fail",
-          "reviewed:benchmark:local_nlp:L08:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+          "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
         ],
         "L09": [
-          "reviewed:benchmark:local_nlp:L09:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
         ],
         "L10": [
-          "reviewed:benchmark:local_nlp:L10:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+          "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
         ],
         "Q03": [
-          "reviewed:benchmark:local_nlp:Q03:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
         ],
         "Q06": [
-          "reviewed:benchmark:local_nlp:Q06:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
         ],
         "Q07": [
-          "reviewed:benchmark:local_nlp:Q07:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
         ],
         "Q08": [
-          "reviewed:benchmark:local_nlp:Q08:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
         ],
         "Q09": [
-          "reviewed:benchmark:local_nlp:Q09:abstain",
-          "reviewed:benchmark:local_nlp:Q09:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
         ],
         "Q10": [
-          "reviewed:benchmark:local_nlp:Q10:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
         ],
         "Q14": [
-          "reviewed:benchmark:local_nlp:Q14:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
         ],
         "Q18": [
-          "reviewed:benchmark:local_nlp:Q18:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
         ],
         "Q24": [
-          "reviewed:benchmark:local_nlp:Q24:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
         ],
         "Q25": [
-          "reviewed:benchmark:local_nlp:Q25:positive"
+          "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
         ]
       }
     },
@@ -420,8 +420,8 @@
           "pass_rate": 1.0
         },
         "A30": {
-          "total": 3,
-          "passed": 3,
+          "total": 2,
+          "passed": 2,
           "failed": 0,
           "pass_rate": 1.0
         },
@@ -462,8 +462,8 @@
           "pass_rate": 1.0
         },
         "L08": {
-          "total": 3,
-          "passed": 3,
+          "total": 2,
+          "passed": 2,
           "failed": 0,
           "pass_rate": 1.0
         },
@@ -474,8 +474,8 @@
           "pass_rate": 1.0
         },
         "L10": {
-          "total": 1,
-          "passed": 1,
+          "total": 2,
+          "passed": 2,
           "failed": 0,
           "pass_rate": 1.0
         },
@@ -510,8 +510,8 @@
           "pass_rate": 1.0
         },
         "Q10": {
-          "total": 1,
-          "passed": 1,
+          "total": 2,
+          "passed": 2,
           "failed": 0,
           "pass_rate": 1.0
         },
@@ -541,26 +541,26 @@
         }
       },
       "expected_status_counts": {
-        "abstain": 3,
-        "fail": 3,
-        "partial": 21
+        "abstain": 2,
+        "fail": 2,
+        "partial": 23
       },
       "candidate_status_counts": {
-        "abstain": 3,
-        "fail": 3,
-        "partial": 21
+        "abstain": 2,
+        "fail": 2,
+        "partial": 23
       },
       "error_counts": {},
       "confidence": {
         "count": 27,
         "min": 0.0,
-        "max": 0.4647,
-        "mean": 0.4024
+        "max": 0.55,
+        "mean": 0.4862
       }
     },
     "results": [
       {
-        "case_id": "reviewed:benchmark:local_nlp:A09:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -569,18 +569,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A09:positive",
+            "task_id": "benchmark:local_nlp:A09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive",
             "clause_id": "A09",
             "status": "partial",
-            "confidence": 0.442,
+            "confidence": 0.5337,
             "reference": "GIGW 3.0 Accessibility Guideline 9",
             "evidence_ids": [
-              "ev:a09:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'sensory-only instruction risk indicators' matched issue terms: as shown, red button, see the icon This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'sensory-only instruction risk indicators' matched issue terms: red button This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "c0087d684d3ef7ac15a2312372c02c015c61662a0053978da5d16fbe8d8d23ad",
+            "retrieval_context_hash": "6c407a925feebba727ab461adddc7b0a455defb5d03968f6f8e90106d58f23d5",
             "retrieved_primary_clause_id": "A09",
             "retrieved_catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -590,38 +590,38 @@
         "clause_id": "A09",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A09:positive",
+          "task_id": "benchmark:local_nlp:A09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive",
           "clause_id": "A09",
           "status": "partial",
-          "confidence": 0.442,
+          "confidence": 0.5337,
           "reference": "GIGW 3.0 Accessibility Guideline 9",
           "evidence_ids": [
-            "ev:a09:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'sensory-only instruction risk indicators' matched issue terms: as shown, red button, see the icon This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'sensory-only instruction risk indicators' matched issue terms: red button This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "c0087d684d3ef7ac15a2312372c02c015c61662a0053978da5d16fbe8d8d23ad",
+          "retrieval_context_hash": "6c407a925feebba727ab461adddc7b0a455defb5d03968f6f8e90106d58f23d5",
           "retrieved_primary_clause_id": "A09",
           "retrieved_catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A09:positive",
+          "task_id": "benchmark:local_nlp:A09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive",
           "clause_id": "A09",
-          "recorded_at": "2026-07-11T06:38:49.349848+00:00",
-          "request_hash": "08e7cd08b899e382a131972b5ad365c1e2f7a7930fe867f01777408c2abf7ece",
-          "response_schema_hash": "6a418d04059d974f1db1a2596849155d4c6414344301b709dcf4ddbe0d47e2fa",
-          "evidence_packet_hash": "38bad4cbc1fdc830e73d605fb1790c2865a3575085082da5c8396cd96028ed84",
-          "retrieval_context_hash": "c0087d684d3ef7ac15a2312372c02c015c61662a0053978da5d16fbe8d8d23ad",
+          "recorded_at": "2026-07-15T18:26:25.702882+00:00",
+          "request_hash": "52336989811e1ecef12d1a85df92294f1085507d12ce375148521412781548a3",
+          "response_schema_hash": "ffea79e70efc986236c014beaac6d8cdc744b03268ed08154a2d9dc8de391247",
+          "evidence_packet_hash": "9b35f99ac02d32c6433639eec8861703efa6d020bc67682696606541978ca9df",
+          "retrieval_context_hash": "6c407a925feebba727ab461adddc7b0a455defb5d03968f6f8e90106d58f23d5",
           "catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
           "reference": "GIGW 3.0 Accessibility Guideline 9",
-          "candidate_hash": "232047f69f3ef1e2e1713a6676fcf8f458a42ffbbab8348c884505cffdc19dd7"
+          "candidate_hash": "1d22c8f07f839cbffed939521c432e7df696e0ab3abe904107508c73f12513ce"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A30:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -630,18 +630,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A30:positive",
+            "task_id": "benchmark:local_nlp:A30:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive",
             "clause_id": "A30",
             "status": "partial",
-            "confidence": 0.447,
+            "confidence": 0.5317,
             "reference": "GIGW 3.0 Accessibility Guideline 30",
             "evidence_ids": [
-              "ev:a30:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'generic link-purpose issue indicators' matched issue terms: click here, know more, read more, view details This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'generic link-purpose issue indicators' matched issue terms: click here This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "1fe564ad7c50b7a66bd81fea27a32f537255102ac9894c0506007baa3b26577f",
+            "retrieval_context_hash": "51b129b0c312665683e82fec60b1ff5e25ca8312d7015e86f777d47e004fa29c",
             "retrieved_primary_clause_id": "A30",
             "retrieved_catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -651,38 +651,38 @@
         "clause_id": "A30",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A30:positive",
+          "task_id": "benchmark:local_nlp:A30:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive",
           "clause_id": "A30",
           "status": "partial",
-          "confidence": 0.447,
+          "confidence": 0.5317,
           "reference": "GIGW 3.0 Accessibility Guideline 30",
           "evidence_ids": [
-            "ev:a30:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'generic link-purpose issue indicators' matched issue terms: click here, know more, read more, view details This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'generic link-purpose issue indicators' matched issue terms: click here This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "1fe564ad7c50b7a66bd81fea27a32f537255102ac9894c0506007baa3b26577f",
+          "retrieval_context_hash": "51b129b0c312665683e82fec60b1ff5e25ca8312d7015e86f777d47e004fa29c",
           "retrieved_primary_clause_id": "A30",
           "retrieved_catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A30:positive",
+          "task_id": "benchmark:local_nlp:A30:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive",
           "clause_id": "A30",
-          "recorded_at": "2026-07-11T06:38:49.349848+00:00",
-          "request_hash": "a123f295172286ca2fd5f20c3fd071dbd1af45e60ed7256631199a8ab9a8ff38",
-          "response_schema_hash": "9a7cfe7cea6e7185391343823e81bcf645043ccc6a8ae769cbbef6ebcfdf3555",
-          "evidence_packet_hash": "e6468e53f00af6bd56a5fb3c0c62270a69850ada9206e38d567a3701cf83bc47",
-          "retrieval_context_hash": "1fe564ad7c50b7a66bd81fea27a32f537255102ac9894c0506007baa3b26577f",
+          "recorded_at": "2026-07-15T18:26:25.720305+00:00",
+          "request_hash": "7fd92b946fba3f93b292fa881e99b63c4d842a46f7585202d867e03fdd9cd02a",
+          "response_schema_hash": "a0992a37bd9f1f8dff32c0bd712507ac5b74de74fc959780d6920eff3602ea0f",
+          "evidence_packet_hash": "679d4eb1999aade1e6c6a23d1bbc77df76bc0c3a2cca1e06fa4b0d5c15721ca6",
+          "retrieval_context_hash": "51b129b0c312665683e82fec60b1ff5e25ca8312d7015e86f777d47e004fa29c",
           "catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
           "reference": "GIGW 3.0 Accessibility Guideline 30",
-          "candidate_hash": "5c6968c650b83e48882798fbb44cfc35ea1c0d370590f4c9897832ba53935194"
+          "candidate_hash": "32960efc5dee305d8597dc6d18c065a11016adac2cf5d48ff8d0b028270c17a9"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A32:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -691,18 +691,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A32:positive",
+            "task_id": "benchmark:local_nlp:A32:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive",
             "clause_id": "A32",
             "status": "partial",
-            "confidence": 0.4483,
+            "confidence": 0.5397,
             "reference": "GIGW 3.0 Accessibility Guideline 32",
             "evidence_ids": [
-              "ev:a32:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A32 (GIGW 3.0 Accessibility Guideline 32). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'heading and label topic-purpose signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "c7c8ad011aa7c1b3b4d9ceba88f5234a5df2e4e86ce251ba03b77864e66eb5eb",
+            "retrieval_context_hash": "1ed0d51c7d1226c78041ebeab39a6ab3dc803c84fa61fece687605186d6a42d0",
             "retrieved_primary_clause_id": "A32",
             "retrieved_catalog_record_hash": "b531ba12f5da35a29d3b4c74c0d6e31c01e8e01f63efdf17a7e4183876984284",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -712,38 +712,38 @@
         "clause_id": "A32",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A32:positive",
+          "task_id": "benchmark:local_nlp:A32:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive",
           "clause_id": "A32",
           "status": "partial",
-          "confidence": 0.4483,
+          "confidence": 0.5397,
           "reference": "GIGW 3.0 Accessibility Guideline 32",
           "evidence_ids": [
-            "ev:a32:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A32 (GIGW 3.0 Accessibility Guideline 32). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'heading and label topic-purpose signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "c7c8ad011aa7c1b3b4d9ceba88f5234a5df2e4e86ce251ba03b77864e66eb5eb",
+          "retrieval_context_hash": "1ed0d51c7d1226c78041ebeab39a6ab3dc803c84fa61fece687605186d6a42d0",
           "retrieved_primary_clause_id": "A32",
           "retrieved_catalog_record_hash": "b531ba12f5da35a29d3b4c74c0d6e31c01e8e01f63efdf17a7e4183876984284",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A32:positive",
+          "task_id": "benchmark:local_nlp:A32:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive",
           "clause_id": "A32",
-          "recorded_at": "2026-07-11T06:38:49.349848+00:00",
-          "request_hash": "e45772d527f6f843bf44927b5a393050e4ca3e830f430892915a30c74a12391c",
-          "response_schema_hash": "b99698623005cc82ae3602bf8c2cfea0b4d317ad408eda375f53cc7d0d565df2",
-          "evidence_packet_hash": "352652df977fcf9f442c49f7254a60b4bb216cde39f95002dfd902295123af8c",
-          "retrieval_context_hash": "c7c8ad011aa7c1b3b4d9ceba88f5234a5df2e4e86ce251ba03b77864e66eb5eb",
+          "recorded_at": "2026-07-15T18:26:25.724292+00:00",
+          "request_hash": "0f79e9d13e0eabfafc38acea0b2b974b3ae7b23d7597d3a0dbf54784d6af7c00",
+          "response_schema_hash": "703b88833cda4e4d72411487494c5bbc46df6d95650d3cace32d7bc76dfa573c",
+          "evidence_packet_hash": "3c4b3a78201e265ca5859e84ea67fc7a2cf686c9a963d975e9a4e5aad60b95a3",
+          "retrieval_context_hash": "1ed0d51c7d1226c78041ebeab39a6ab3dc803c84fa61fece687605186d6a42d0",
           "catalog_record_hash": "b531ba12f5da35a29d3b4c74c0d6e31c01e8e01f63efdf17a7e4183876984284",
           "reference": "GIGW 3.0 Accessibility Guideline 32",
-          "candidate_hash": "2fb5e1b2275735a0274f81633d3b2d71f062a12bcec35c7d537363462f4d3574"
+          "candidate_hash": "3fac2cd098b11fa4b12c653263b1a3aea06b61ad33caefdd0fc15a40af49afef"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A39:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -752,18 +752,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A39:positive",
+            "task_id": "benchmark:local_nlp:A39:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive",
             "clause_id": "A39",
             "status": "partial",
-            "confidence": 0.4607,
+            "confidence": 0.537,
             "reference": "GIGW 3.0 Accessibility Guideline 39",
             "evidence_ids": [
-              "ev:a39:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A39 (GIGW 3.0 Accessibility Guideline 39). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'passage language-change indicators' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "c0a9168e8a00b0a37b947dffb089efb604aef9c518018f9a8e3fcea3a12fe0b8",
+            "retrieval_context_hash": "c3cc2cc677a7b46f3eaf317887364e8711307c377aefaacd8e31a5481cd4c289",
             "retrieved_primary_clause_id": "A39",
             "retrieved_catalog_record_hash": "8ebde35d6253a43847c5e641e5ba4ac1b1f9a50610c9d81aa1149d82a436355f",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -773,38 +773,38 @@
         "clause_id": "A39",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A39:positive",
+          "task_id": "benchmark:local_nlp:A39:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive",
           "clause_id": "A39",
           "status": "partial",
-          "confidence": 0.4607,
+          "confidence": 0.537,
           "reference": "GIGW 3.0 Accessibility Guideline 39",
           "evidence_ids": [
-            "ev:a39:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A39 (GIGW 3.0 Accessibility Guideline 39). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'passage language-change indicators' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "c0a9168e8a00b0a37b947dffb089efb604aef9c518018f9a8e3fcea3a12fe0b8",
+          "retrieval_context_hash": "c3cc2cc677a7b46f3eaf317887364e8711307c377aefaacd8e31a5481cd4c289",
           "retrieved_primary_clause_id": "A39",
           "retrieved_catalog_record_hash": "8ebde35d6253a43847c5e641e5ba4ac1b1f9a50610c9d81aa1149d82a436355f",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A39:positive",
+          "task_id": "benchmark:local_nlp:A39:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive",
           "clause_id": "A39",
-          "recorded_at": "2026-07-11T06:38:49.351856+00:00",
-          "request_hash": "f3e98025708438a3e810b262713739fb8bd1ed31c69ce9cc87fb29d433cb2734",
-          "response_schema_hash": "33db37095817013620148757c461af7ae5aa3941704e7fb95cc234dd81da2206",
-          "evidence_packet_hash": "6924c783f4711499350f6cebfcfabf8f96ab2723b45ed9c8a96dc71a19fa60fc",
-          "retrieval_context_hash": "c0a9168e8a00b0a37b947dffb089efb604aef9c518018f9a8e3fcea3a12fe0b8",
+          "recorded_at": "2026-07-15T18:26:25.734939+00:00",
+          "request_hash": "5f6d757a9b9699d3cdd476595c80594965597f2a669892b3a5e6040bbbf6395d",
+          "response_schema_hash": "a1a105859cf32c0d83ce014607c926bfef0c5536ba67394fdedf082fff301f98",
+          "evidence_packet_hash": "ed19c66e68b3d6c363bf77a6ec5d6ad97cdd25556ba3980ca4b718fe7fab02d1",
+          "retrieval_context_hash": "c3cc2cc677a7b46f3eaf317887364e8711307c377aefaacd8e31a5481cd4c289",
           "catalog_record_hash": "8ebde35d6253a43847c5e641e5ba4ac1b1f9a50610c9d81aa1149d82a436355f",
           "reference": "GIGW 3.0 Accessibility Guideline 39",
-          "candidate_hash": "197ac48b162ba9e0bd6d09a0d9f16dd04117a414574ec353a562c8eecbcdd7f1"
+          "candidate_hash": "3757498f913cf016dc05cc623b9c5c248d5106aeb6c767f1a4afff999ef9468d"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A43:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -813,18 +813,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A43:positive",
+            "task_id": "benchmark:local_nlp:A43:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive",
             "clause_id": "A43",
             "status": "partial",
-            "confidence": 0.4527,
+            "confidence": 0.5423,
             "reference": "GIGW 3.0 Accessibility Guideline 43",
             "evidence_ids": [
-              "ev:a43:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A43 (GIGW 3.0 Accessibility Guideline 43). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'consistent component-identification signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "9a9c501e2844c1ecf27e280902f248fc884ee4e147d3f21aa49afdb592a33f60",
+            "retrieval_context_hash": "2f854f7bc89dd851e246783ec3ee63f448ca6806b4c4acd02db5eb00a2a559a6",
             "retrieved_primary_clause_id": "A43",
             "retrieved_catalog_record_hash": "f00c31126e1a415f944287e6b9161c628f994bead4ba4c4b79b34aab5d2673e8",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -834,38 +834,38 @@
         "clause_id": "A43",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A43:positive",
+          "task_id": "benchmark:local_nlp:A43:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive",
           "clause_id": "A43",
           "status": "partial",
-          "confidence": 0.4527,
+          "confidence": 0.5423,
           "reference": "GIGW 3.0 Accessibility Guideline 43",
           "evidence_ids": [
-            "ev:a43:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A43 (GIGW 3.0 Accessibility Guideline 43). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'consistent component-identification signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "9a9c501e2844c1ecf27e280902f248fc884ee4e147d3f21aa49afdb592a33f60",
+          "retrieval_context_hash": "2f854f7bc89dd851e246783ec3ee63f448ca6806b4c4acd02db5eb00a2a559a6",
           "retrieved_primary_clause_id": "A43",
           "retrieved_catalog_record_hash": "f00c31126e1a415f944287e6b9161c628f994bead4ba4c4b79b34aab5d2673e8",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A43:positive",
+          "task_id": "benchmark:local_nlp:A43:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive",
           "clause_id": "A43",
-          "recorded_at": "2026-07-11T06:38:49.351856+00:00",
-          "request_hash": "9c0d16e1c60cc89cf8cf588ab3686eb1fd181b9bdf4cfcb56641ec9887ed6b56",
-          "response_schema_hash": "f21843dc42f44fada9529f96e8fc32615a6c84edfbf4d7cedc5c6663be09fd09",
-          "evidence_packet_hash": "2401f76a69e7acd3f6dc002972fe20842b8d912a9e40816785efda3c3dc64e49",
-          "retrieval_context_hash": "9a9c501e2844c1ecf27e280902f248fc884ee4e147d3f21aa49afdb592a33f60",
+          "recorded_at": "2026-07-15T18:26:25.750791+00:00",
+          "request_hash": "c726b86b77db860439284b3da30fbcb469b728019d6c1d90f2efce4a5e6eec2f",
+          "response_schema_hash": "d706e5595a70ecebb4e476503662351fa6922e87d01e0c246f1a7d626f053d87",
+          "evidence_packet_hash": "e5d8e4cceb7bef28f623e220075e7ce56889f3866f4dcb969ce72659c138f853",
+          "retrieval_context_hash": "2f854f7bc89dd851e246783ec3ee63f448ca6806b4c4acd02db5eb00a2a559a6",
           "catalog_record_hash": "f00c31126e1a415f944287e6b9161c628f994bead4ba4c4b79b34aab5d2673e8",
           "reference": "GIGW 3.0 Accessibility Guideline 43",
-          "candidate_hash": "81f0984d361ac1f8cbb3835fe0362c47d08d96a26665b3e3c675dc8b185f16af"
+          "candidate_hash": "56506e0e5c3f5a538aca481d8615859c3ffa7e170002496d74d68369691deac0"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A44:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -874,18 +874,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A44:positive",
+            "task_id": "benchmark:local_nlp:A44:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive",
             "clause_id": "A44",
             "status": "partial",
-            "confidence": 0.4517,
+            "confidence": 0.5383,
             "reference": "GIGW 3.0 Accessibility Guideline 44",
             "evidence_ids": [
-              "ev:a44:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A44 (GIGW 3.0 Accessibility Guideline 44). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'input-error text identification signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "5960b581e262de6bda284727a6468dea71752482fba20eb58fcb5eb60c6089c4",
+            "retrieval_context_hash": "391ce737cf079e3cb569973562da7597672b8db87704d066dc144a367b1aab28",
             "retrieved_primary_clause_id": "A44",
             "retrieved_catalog_record_hash": "07014bf897b3d0a5a82dbf7562aad6ab8915ccd6fadbd77e150253b0a8772014",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -895,38 +895,38 @@
         "clause_id": "A44",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A44:positive",
+          "task_id": "benchmark:local_nlp:A44:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive",
           "clause_id": "A44",
           "status": "partial",
-          "confidence": 0.4517,
+          "confidence": 0.5383,
           "reference": "GIGW 3.0 Accessibility Guideline 44",
           "evidence_ids": [
-            "ev:a44:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A44 (GIGW 3.0 Accessibility Guideline 44). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'input-error text identification signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "5960b581e262de6bda284727a6468dea71752482fba20eb58fcb5eb60c6089c4",
+          "retrieval_context_hash": "391ce737cf079e3cb569973562da7597672b8db87704d066dc144a367b1aab28",
           "retrieved_primary_clause_id": "A44",
           "retrieved_catalog_record_hash": "07014bf897b3d0a5a82dbf7562aad6ab8915ccd6fadbd77e150253b0a8772014",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A44:positive",
+          "task_id": "benchmark:local_nlp:A44:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive",
           "clause_id": "A44",
-          "recorded_at": "2026-07-11T06:38:49.351856+00:00",
-          "request_hash": "a0a32ae8c29dc16d8f27a31a086e5626f6c20474887ce6a98d26532634c1ec1f",
-          "response_schema_hash": "e3afe6c04e7632e07111c2fc9bd8a4a1b71aa49473cacd7973fc8a3fd91c2539",
-          "evidence_packet_hash": "278f93fe92b96f9b4236bcd324268c5328a03c6d36ffe4400f729398c1259f07",
-          "retrieval_context_hash": "5960b581e262de6bda284727a6468dea71752482fba20eb58fcb5eb60c6089c4",
+          "recorded_at": "2026-07-15T18:26:25.768841+00:00",
+          "request_hash": "57ed2196fa661dfcb0a8112de5d07b4561b58930f7618778a09a744e575cafe4",
+          "response_schema_hash": "2fe244b5db3a254a33d3b68c109c96cafb2cdb0291d4b27fc127c39eb37a0d8a",
+          "evidence_packet_hash": "63f818f418bd21050b4a65b755fcc4288a4135030edc5ca1be429cf77f297772",
+          "retrieval_context_hash": "391ce737cf079e3cb569973562da7597672b8db87704d066dc144a367b1aab28",
           "catalog_record_hash": "07014bf897b3d0a5a82dbf7562aad6ab8915ccd6fadbd77e150253b0a8772014",
           "reference": "GIGW 3.0 Accessibility Guideline 44",
-          "candidate_hash": "b610f77e5af031edd0ed5dc1650e087b967dec796757ed1d9912169fca1e0339"
+          "candidate_hash": "d4f219ca1ba4b24c7ba27322047680fd8669fca7eac9df4a9ecc1fbbfca570c1"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:A46:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -935,18 +935,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:A46:positive",
+            "task_id": "benchmark:local_nlp:A46:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive",
             "clause_id": "A46",
             "status": "partial",
-            "confidence": 0.4507,
+            "confidence": 0.5443,
             "reference": "GIGW 3.0 Accessibility Guideline 46",
             "evidence_ids": [
-              "ev:a46:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A46 (GIGW 3.0 Accessibility Guideline 46). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'input-error correction suggestion signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "111b890841e3231ebb49eb626949f7243cc53543a892bd505c4967be6bb01b98",
+            "retrieval_context_hash": "f7e82af365bb344702210983fea7f911da9f9719f4d647a28a243b3421c4e4be",
             "retrieved_primary_clause_id": "A46",
             "retrieved_catalog_record_hash": "36a20473f55153ee0e1df582de576e12f40a05f29a4e00abd2630bbbfbb18456",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -956,38 +956,38 @@
         "clause_id": "A46",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A46:positive",
+          "task_id": "benchmark:local_nlp:A46:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive",
           "clause_id": "A46",
           "status": "partial",
-          "confidence": 0.4507,
+          "confidence": 0.5443,
           "reference": "GIGW 3.0 Accessibility Guideline 46",
           "evidence_ids": [
-            "ev:a46:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A46 (GIGW 3.0 Accessibility Guideline 46). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'input-error correction suggestion signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "111b890841e3231ebb49eb626949f7243cc53543a892bd505c4967be6bb01b98",
+          "retrieval_context_hash": "f7e82af365bb344702210983fea7f911da9f9719f4d647a28a243b3421c4e4be",
           "retrieved_primary_clause_id": "A46",
           "retrieved_catalog_record_hash": "36a20473f55153ee0e1df582de576e12f40a05f29a4e00abd2630bbbfbb18456",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A46:positive",
+          "task_id": "benchmark:local_nlp:A46:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive",
           "clause_id": "A46",
-          "recorded_at": "2026-07-11T06:38:49.351856+00:00",
-          "request_hash": "f7834a8cf9ccd9205018f85eea444ce0b13caedb3030eafb54334bbc885c4c8c",
-          "response_schema_hash": "cb90d27ad7daecaa121ec50f707499e787a8853654b6d109bb9d87448c8495c5",
-          "evidence_packet_hash": "bca7087ad1dc23f5e986628f46acc8c8417c56e8719a234affe46fb7c2d8b9e4",
-          "retrieval_context_hash": "111b890841e3231ebb49eb626949f7243cc53543a892bd505c4967be6bb01b98",
+          "recorded_at": "2026-07-15T18:26:25.783346+00:00",
+          "request_hash": "87f8196b6c43f3063b14392eea40202c46c54076bb21a5a4da62155498d2102e",
+          "response_schema_hash": "685b1b8d68fa051cc1e98bfa70eed21b6d648adc67c2da42742b22dbbc01cd1d",
+          "evidence_packet_hash": "67ad20116a20226cf6a74518a8ad7a82b03fcc7729c5cdd16c07a2762fcfa49c",
+          "retrieval_context_hash": "f7e82af365bb344702210983fea7f911da9f9719f4d647a28a243b3421c4e4be",
           "catalog_record_hash": "36a20473f55153ee0e1df582de576e12f40a05f29a4e00abd2630bbbfbb18456",
           "reference": "GIGW 3.0 Accessibility Guideline 46",
-          "candidate_hash": "0f94e9bb00c08d023d1b41cefec72a56e43dff9f6889f0547d6f53afaea45348"
+          "candidate_hash": "7bc1907d13595754048e5d74ae615acbf17b3022ca26e5e1dab9ac1c00248bc8"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L01:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -996,18 +996,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:L01:positive",
+            "task_id": "benchmark:local_nlp:L01:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive",
             "clause_id": "L01",
             "status": "partial",
-            "confidence": 0.4557,
+            "confidence": 0.5497,
             "reference": "GIGW 3.0 Lifecycle Guideline 1",
             "evidence_ids": [
-              "ev:l01:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L01 (GIGW 3.0 Lifecycle Guideline 1). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'information architecture and navigation evidence' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "d646163fd93008bb7fa072b48d67533bdeb49e2da6ea86be3cd288d43049358a",
+            "retrieval_context_hash": "fe6edab282219157e675808a6fdcc768471a716742d6a052fda58c5f1c3dc568",
             "retrieved_primary_clause_id": "L01",
             "retrieved_catalog_record_hash": "7a1d0020224b0b6fa05a17e9fd0c10922833125a9f6508a36a367cbf1e3fc5c8",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1017,38 +1017,38 @@
         "clause_id": "L01",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:L01:positive",
+          "task_id": "benchmark:local_nlp:L01:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive",
           "clause_id": "L01",
           "status": "partial",
-          "confidence": 0.4557,
+          "confidence": 0.5497,
           "reference": "GIGW 3.0 Lifecycle Guideline 1",
           "evidence_ids": [
-            "ev:l01:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L01 (GIGW 3.0 Lifecycle Guideline 1). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'information architecture and navigation evidence' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "d646163fd93008bb7fa072b48d67533bdeb49e2da6ea86be3cd288d43049358a",
+          "retrieval_context_hash": "fe6edab282219157e675808a6fdcc768471a716742d6a052fda58c5f1c3dc568",
           "retrieved_primary_clause_id": "L01",
           "retrieved_catalog_record_hash": "7a1d0020224b0b6fa05a17e9fd0c10922833125a9f6508a36a367cbf1e3fc5c8",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:L01:positive",
+          "task_id": "benchmark:local_nlp:L01:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive",
           "clause_id": "L01",
-          "recorded_at": "2026-07-11T06:38:49.351856+00:00",
-          "request_hash": "2049ad9661ef8073dc28cdf267e49588306c77adf93d10fbf976e311a6bbf26d",
-          "response_schema_hash": "6846030140e94bfa3e734e00c2c75afe3bdd43740b5052f573ebe3ebbf093650",
-          "evidence_packet_hash": "72548421ca0df75c4c941fb76f4cfa4f59e014869198523e3460e96d22f377a6",
-          "retrieval_context_hash": "d646163fd93008bb7fa072b48d67533bdeb49e2da6ea86be3cd288d43049358a",
+          "recorded_at": "2026-07-15T18:26:25.787056+00:00",
+          "request_hash": "48f555f73980bc562fd06064d1dc6f93e78aa86d3f7e19004849910852c80905",
+          "response_schema_hash": "73e7e7e2b52742b30941aa66d5f761a0196baf200af0dbd4acd741aa7fc3abfe",
+          "evidence_packet_hash": "cd63180797d55b45d647c184e0ca94b8abee5c1c111dca07ac77c3da4fcc43a2",
+          "retrieval_context_hash": "fe6edab282219157e675808a6fdcc768471a716742d6a052fda58c5f1c3dc568",
           "catalog_record_hash": "7a1d0020224b0b6fa05a17e9fd0c10922833125a9f6508a36a367cbf1e3fc5c8",
           "reference": "GIGW 3.0 Lifecycle Guideline 1",
-          "candidate_hash": "c5e8e7e2f33363ab68f0975849caed8b0120437b9cfb074d41d746fb85b6d094"
+          "candidate_hash": "484834837caff4c13213945754967274682302cd16815962b909b54d6d92e333"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L08:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1057,18 +1057,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:L08:positive",
+            "task_id": "benchmark:local_nlp:L08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive",
             "clause_id": "L08",
             "status": "partial",
-            "confidence": 0.454,
+            "confidence": 0.535,
             "reference": "GIGW 3.0 Lifecycle Guideline 8",
             "evidence_ids": [
-              "ev:l08:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'under-construction page indicators' matched issue terms: content awaited, under construction, work in progress This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'under-construction page indicators' matched issue terms: under construction This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "32b2c0fd182569d0090f4e0372fb9db6b6fc0eaa1dd2e8bb1864e65d8b9ad02c",
+            "retrieval_context_hash": "d134f0c44c86b77ca8942674512029b245d91ee256fd0984d677168426b1ce60",
             "retrieved_primary_clause_id": "L08",
             "retrieved_catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1078,38 +1078,38 @@
         "clause_id": "L08",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:L08:positive",
+          "task_id": "benchmark:local_nlp:L08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive",
           "clause_id": "L08",
           "status": "partial",
-          "confidence": 0.454,
+          "confidence": 0.535,
           "reference": "GIGW 3.0 Lifecycle Guideline 8",
           "evidence_ids": [
-            "ev:l08:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'under-construction page indicators' matched issue terms: content awaited, under construction, work in progress This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'under-construction page indicators' matched issue terms: under construction This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "32b2c0fd182569d0090f4e0372fb9db6b6fc0eaa1dd2e8bb1864e65d8b9ad02c",
+          "retrieval_context_hash": "d134f0c44c86b77ca8942674512029b245d91ee256fd0984d677168426b1ce60",
           "retrieved_primary_clause_id": "L08",
           "retrieved_catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:L08:positive",
+          "task_id": "benchmark:local_nlp:L08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive",
           "clause_id": "L08",
-          "recorded_at": "2026-07-11T06:38:49.351856+00:00",
-          "request_hash": "fd9676917c53011ab5ddea5746e4aca08b673abdb9c60b1a5d639af526c91289",
-          "response_schema_hash": "55070ed9b395fd90bb7d934e8c526eeaed1fdc0d50d44d68e50cf9950dabac0e",
-          "evidence_packet_hash": "afa2a07b83c8663b6579cf6a0bec743386fb4d3f9fa02fad4d54d3711b6b2ea2",
-          "retrieval_context_hash": "32b2c0fd182569d0090f4e0372fb9db6b6fc0eaa1dd2e8bb1864e65d8b9ad02c",
+          "recorded_at": "2026-07-15T18:26:25.800815+00:00",
+          "request_hash": "779338f128c6125203d83b59d476cde0043ab44029aa45921c6e7dd2a3ccc433",
+          "response_schema_hash": "127b3a378839ed457e71864766909860a07c734f89b6679e6a2532d8c87297dc",
+          "evidence_packet_hash": "fc7de56db25e1416e981695ea941b2528df86f37809786fd30c5bc65bf54fcc5",
+          "retrieval_context_hash": "d134f0c44c86b77ca8942674512029b245d91ee256fd0984d677168426b1ce60",
           "catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
           "reference": "GIGW 3.0 Lifecycle Guideline 8",
-          "candidate_hash": "4828375d932c2dee124a9ded0df27d96eeca6c001607ab3b346469bd7f563f61"
+          "candidate_hash": "24c580a1933921b496ca479be8e8db7d7bcd80c9573b1c2fdb2e1f9771341d29"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L09:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1118,18 +1118,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:L09:positive",
+            "task_id": "benchmark:local_nlp:L09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive",
             "clause_id": "L09",
             "status": "partial",
-            "confidence": 0.4627,
+            "confidence": 0.5103,
             "reference": "GIGW 3.0 Lifecycle Guideline 9",
             "evidence_ids": [
-              "ev:l09:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L09 (GIGW 3.0 Lifecycle Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling mistake analysis' found 188 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L09 (GIGW 3.0 Lifecycle Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling mistake analysis' found 331 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "126c72cf7ae9eec3b9a2591e20fd1aeeb414b28d93ba47c402c15a0a563a0e19",
+            "retrieval_context_hash": "8a72e47cb10ce755c1feb3ef9db29dad4f3b390aa15250a3b18e00bebaa0a09a",
             "retrieved_primary_clause_id": "L09",
             "retrieved_catalog_record_hash": "7453a5d521c9699e3400d77a44f0ec8ef97d378113bd447862f42dc4e8740cd5",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1139,38 +1139,38 @@
         "clause_id": "L09",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:L09:positive",
+          "task_id": "benchmark:local_nlp:L09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive",
           "clause_id": "L09",
           "status": "partial",
-          "confidence": 0.4627,
+          "confidence": 0.5103,
           "reference": "GIGW 3.0 Lifecycle Guideline 9",
           "evidence_ids": [
-            "ev:l09:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L09 (GIGW 3.0 Lifecycle Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling mistake analysis' found 188 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L09 (GIGW 3.0 Lifecycle Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling mistake analysis' found 331 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "126c72cf7ae9eec3b9a2591e20fd1aeeb414b28d93ba47c402c15a0a563a0e19",
+          "retrieval_context_hash": "8a72e47cb10ce755c1feb3ef9db29dad4f3b390aa15250a3b18e00bebaa0a09a",
           "retrieved_primary_clause_id": "L09",
           "retrieved_catalog_record_hash": "7453a5d521c9699e3400d77a44f0ec8ef97d378113bd447862f42dc4e8740cd5",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:L09:positive",
+          "task_id": "benchmark:local_nlp:L09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive",
           "clause_id": "L09",
-          "recorded_at": "2026-07-11T06:38:49.353862+00:00",
-          "request_hash": "a9b446ffa84e3617a88ae0befa975ec132e1ca13ae64ec6a6b883146b17ab428",
-          "response_schema_hash": "b7294bb471fa2044e580114e075dce95abb8750e328ed421e8c9306b2e139488",
-          "evidence_packet_hash": "91a4fb915a00e1588cebe6bfd2f8514f3775cff97a23ff4cd658c450341fff7e",
-          "retrieval_context_hash": "126c72cf7ae9eec3b9a2591e20fd1aeeb414b28d93ba47c402c15a0a563a0e19",
+          "recorded_at": "2026-07-15T18:26:25.814582+00:00",
+          "request_hash": "9ac253a65b6244b81f303d3725ace1fb5a99e3f4383eb76822a821cfa9538b3e",
+          "response_schema_hash": "fa8af3359ca37d5dc4b7458b70f8e101b6be2373b361e0ef3aae0cf1c9312bee",
+          "evidence_packet_hash": "0c7887e415e805c9b46749e0389e509f0300e4de54acb0b1c71ed57d5b46066b",
+          "retrieval_context_hash": "8a72e47cb10ce755c1feb3ef9db29dad4f3b390aa15250a3b18e00bebaa0a09a",
           "catalog_record_hash": "7453a5d521c9699e3400d77a44f0ec8ef97d378113bd447862f42dc4e8740cd5",
           "reference": "GIGW 3.0 Lifecycle Guideline 9",
-          "candidate_hash": "024d551469d26cf4be98bc923e39425df9bc7164d6c268238c2eb1c46651c5d2"
+          "candidate_hash": "52dbe3ee4b89b417b8852ee66415e395f9f0b92cfb33144b622824191e46c3fa"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L10:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1179,18 +1179,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:L10:positive",
+            "task_id": "benchmark:local_nlp:L10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
             "clause_id": "L10",
             "status": "partial",
-            "confidence": 0.4533,
+            "confidence": 0.5417,
             "reference": "GIGW 3.0 Lifecycle Guideline 10",
             "evidence_ids": [
-              "ev:l10:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L10 (GIGW 3.0 Lifecycle Guideline 10). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'bilingual Unicode and language-pair signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "7e41fec2365bcb6ffef4a4d76925570d4a7f9ccf64c467b49863ba9d19586a84",
+            "retrieval_context_hash": "38ed59d9c390b4e2cff7e05c96c92896744c50877075e6a4cb3336e02881e219",
             "retrieved_primary_clause_id": "L10",
             "retrieved_catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1200,38 +1200,38 @@
         "clause_id": "L10",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:L10:positive",
+          "task_id": "benchmark:local_nlp:L10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
           "clause_id": "L10",
           "status": "partial",
-          "confidence": 0.4533,
+          "confidence": 0.5417,
           "reference": "GIGW 3.0 Lifecycle Guideline 10",
           "evidence_ids": [
-            "ev:l10:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L10 (GIGW 3.0 Lifecycle Guideline 10). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'bilingual Unicode and language-pair signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "7e41fec2365bcb6ffef4a4d76925570d4a7f9ccf64c467b49863ba9d19586a84",
+          "retrieval_context_hash": "38ed59d9c390b4e2cff7e05c96c92896744c50877075e6a4cb3336e02881e219",
           "retrieved_primary_clause_id": "L10",
           "retrieved_catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:L10:positive",
+          "task_id": "benchmark:local_nlp:L10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
           "clause_id": "L10",
-          "recorded_at": "2026-07-11T06:38:49.353862+00:00",
-          "request_hash": "3a97714b4bef99c42adf41f06426eb011c988c23968e679d7f72ed6f22dc429e",
-          "response_schema_hash": "9127d3276079f9777f1bd9d765cd61df38b2c2507c48c1616068375592f5885d",
-          "evidence_packet_hash": "b1d3a84c32a3092ae4f1d932cc323f6abf7739a2ce5b1c926a362d59554642ec",
-          "retrieval_context_hash": "7e41fec2365bcb6ffef4a4d76925570d4a7f9ccf64c467b49863ba9d19586a84",
+          "recorded_at": "2026-07-15T18:26:25.833348+00:00",
+          "request_hash": "bde1ef25581bfbd5de318d622e05af0ebc201089407ba782b9f2bd0f1c2bf7d3",
+          "response_schema_hash": "f4564e0693b485eff0a154b59d96227a65eef62589d2e31862e4f1fa9a598e3a",
+          "evidence_packet_hash": "0ea8d09b666830a5e202f9fff3759576bc442e51f88bfcb143a809ad31485121",
+          "retrieval_context_hash": "38ed59d9c390b4e2cff7e05c96c92896744c50877075e6a4cb3336e02881e219",
           "catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7",
           "reference": "GIGW 3.0 Lifecycle Guideline 10",
-          "candidate_hash": "e5d9bf20ade3f354d50046c41e90727f2e3eb53395c6c8ec4f11154a9df3e3fb"
+          "candidate_hash": "6cb0f7bd18ca4e18e5c3dbbb625f9e256e905199aa4e63d59668ae562ef0c23e"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q03:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1240,18 +1240,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q03:positive",
+            "task_id": "benchmark:local_nlp:Q03:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive",
             "clause_id": "Q03",
             "status": "partial",
-            "confidence": 0.46,
+            "confidence": 0.5443,
             "reference": "GIGW 3.0 Quality Guideline 3",
             "evidence_ids": [
-              "ev:q03:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q03 (GIGW 3.0 Quality Guideline 3). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'source attribution for reproduced material' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "eeb69869607b828d5ef14448785ba426936e33eab01de886b68f1baae5a7a445",
+            "retrieval_context_hash": "b61e0a3ff8a47c72bafc17465dc3141bca4d805fcbb0e3bf05ef1278d5d2181a",
             "retrieved_primary_clause_id": "Q03",
             "retrieved_catalog_record_hash": "44a8fcb046738675a475695b7f05885f5345dda9b974ccf35ca2b0dc03c365b6",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1261,38 +1261,38 @@
         "clause_id": "Q03",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q03:positive",
+          "task_id": "benchmark:local_nlp:Q03:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive",
           "clause_id": "Q03",
           "status": "partial",
-          "confidence": 0.46,
+          "confidence": 0.5443,
           "reference": "GIGW 3.0 Quality Guideline 3",
           "evidence_ids": [
-            "ev:q03:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q03 (GIGW 3.0 Quality Guideline 3). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'source attribution for reproduced material' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "eeb69869607b828d5ef14448785ba426936e33eab01de886b68f1baae5a7a445",
+          "retrieval_context_hash": "b61e0a3ff8a47c72bafc17465dc3141bca4d805fcbb0e3bf05ef1278d5d2181a",
           "retrieved_primary_clause_id": "Q03",
           "retrieved_catalog_record_hash": "44a8fcb046738675a475695b7f05885f5345dda9b974ccf35ca2b0dc03c365b6",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q03:positive",
+          "task_id": "benchmark:local_nlp:Q03:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive",
           "clause_id": "Q03",
-          "recorded_at": "2026-07-11T06:38:49.353862+00:00",
-          "request_hash": "2bdf32a93cd839070aaf008217110654bd4ddff43b972e8d96b87004083c025c",
-          "response_schema_hash": "7b31dbaf332cbbc52a2fa74a2a717ebda41d11cf6b809637a5b204d29275f6ea",
-          "evidence_packet_hash": "a2fa8f7f588e33085d86334a423baa2e15f62b6bc53ca3225391ed60a103fa5a",
-          "retrieval_context_hash": "eeb69869607b828d5ef14448785ba426936e33eab01de886b68f1baae5a7a445",
+          "recorded_at": "2026-07-15T18:26:25.846446+00:00",
+          "request_hash": "5282abe3fe919fa62e1200e90be00a473537a539b2d8869ec346f085f04b19e2",
+          "response_schema_hash": "e48b129fafabb7ca3f5ad3935f35d47c263b4ab96a3482c9619a3da69a609543",
+          "evidence_packet_hash": "7a2ae482ed1adea8b09dbeb2c89d736294810173ae2268aad7eca04022bf89a2",
+          "retrieval_context_hash": "b61e0a3ff8a47c72bafc17465dc3141bca4d805fcbb0e3bf05ef1278d5d2181a",
           "catalog_record_hash": "44a8fcb046738675a475695b7f05885f5345dda9b974ccf35ca2b0dc03c365b6",
           "reference": "GIGW 3.0 Quality Guideline 3",
-          "candidate_hash": "d92f6350ebf11362fc56383bf2596ebd5aca5eb3b7628b47d478407a15f6eee8"
+          "candidate_hash": "7019a1d3d2bac842644d3d13d99d745e32ea65eaf36dab9322e2024e2ee9f29a"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q06:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1301,18 +1301,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q06:positive",
+            "task_id": "benchmark:local_nlp:Q06:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive",
             "clause_id": "Q06",
             "status": "partial",
-            "confidence": 0.4573,
+            "confidence": 0.545,
             "reference": "GIGW 3.0 Quality Guideline 6",
             "evidence_ids": [
-              "ev:q06:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q06 (GIGW 3.0 Quality Guideline 6). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'downloadable material metadata' matched 3/3 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "c8f1b697eebe24311b806e028fada3994d74dd2565f26d6a2aeb794b74a1ee70",
+            "retrieval_context_hash": "72b6d835706b6e361dcaaeaafcaeacfefabe2b4ec3698b9ca0d95e40e3bd61f0",
             "retrieved_primary_clause_id": "Q06",
             "retrieved_catalog_record_hash": "c87510ad86c7dbf4ada7745b0b7eaf4cf9e02056f814bc0f220c31fed63ef7e0",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1322,38 +1322,38 @@
         "clause_id": "Q06",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q06:positive",
+          "task_id": "benchmark:local_nlp:Q06:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive",
           "clause_id": "Q06",
           "status": "partial",
-          "confidence": 0.4573,
+          "confidence": 0.545,
           "reference": "GIGW 3.0 Quality Guideline 6",
           "evidence_ids": [
-            "ev:q06:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q06 (GIGW 3.0 Quality Guideline 6). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'downloadable material metadata' matched 3/3 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "c8f1b697eebe24311b806e028fada3994d74dd2565f26d6a2aeb794b74a1ee70",
+          "retrieval_context_hash": "72b6d835706b6e361dcaaeaafcaeacfefabe2b4ec3698b9ca0d95e40e3bd61f0",
           "retrieved_primary_clause_id": "Q06",
           "retrieved_catalog_record_hash": "c87510ad86c7dbf4ada7745b0b7eaf4cf9e02056f814bc0f220c31fed63ef7e0",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q06:positive",
+          "task_id": "benchmark:local_nlp:Q06:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive",
           "clause_id": "Q06",
-          "recorded_at": "2026-07-11T06:38:49.354869+00:00",
-          "request_hash": "92963950ad10339d1d2096a205fb512e88dbcdb23c535116d1d51f9dd25feeac",
-          "response_schema_hash": "22fe9d5887c3be8b7e58d1f897b3d3e0643069bf355a22f0e5108c87d8d28861",
-          "evidence_packet_hash": "fe82eb86be8b59dd13d6a28fd32358cdb5517d0b4f3c5299fb4f29929a6518cc",
-          "retrieval_context_hash": "c8f1b697eebe24311b806e028fada3994d74dd2565f26d6a2aeb794b74a1ee70",
+          "recorded_at": "2026-07-15T18:26:25.850018+00:00",
+          "request_hash": "23999124372bbabb41f392558202d98ecc4ddd70b0d68983437081134b7c7173",
+          "response_schema_hash": "f0a123c59293865d507552190cd0ae5d0afbadab42a5fd21831ecdbd2b69a905",
+          "evidence_packet_hash": "8f8c3f3d8e415babc74139b9f43ba7ba055cadd3a02af00609c64248cba0e0a6",
+          "retrieval_context_hash": "72b6d835706b6e361dcaaeaafcaeacfefabe2b4ec3698b9ca0d95e40e3bd61f0",
           "catalog_record_hash": "c87510ad86c7dbf4ada7745b0b7eaf4cf9e02056f814bc0f220c31fed63ef7e0",
           "reference": "GIGW 3.0 Quality Guideline 6",
-          "candidate_hash": "0821752ca788c32b31222ea36666f9c2372c832e88e2ba9eed9eb441cf40c593"
+          "candidate_hash": "6f660d7673962635862f45f276c9df80d08b2c159bcaad744ad59147f4bf88d9"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q07:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1362,18 +1362,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q07:positive",
+            "task_id": "benchmark:local_nlp:Q07:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive",
             "clause_id": "Q07",
             "status": "partial",
-            "confidence": 0.4567,
+            "confidence": 0.55,
             "reference": "GIGW 3.0 Quality Guideline 7",
             "evidence_ids": [
-              "ev:q07:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q07 (GIGW 3.0 Quality Guideline 7). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'scheme/service/notice required attributes' matched 3/3 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "e6ddc7f8f4bab516e86ace9aefae40c8ced5d5a42d301790eeba6cd883ca9abe",
+            "retrieval_context_hash": "43e45588ab9f546595d5ca0f7e752c6615372316a4f23c36f710d670387e2c04",
             "retrieved_primary_clause_id": "Q07",
             "retrieved_catalog_record_hash": "a6b16c933681ec2af1ff044dd97860c00e9df41c3ccfbf6fbab580b734578853",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1383,38 +1383,38 @@
         "clause_id": "Q07",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q07:positive",
+          "task_id": "benchmark:local_nlp:Q07:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive",
           "clause_id": "Q07",
           "status": "partial",
-          "confidence": 0.4567,
+          "confidence": 0.55,
           "reference": "GIGW 3.0 Quality Guideline 7",
           "evidence_ids": [
-            "ev:q07:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q07 (GIGW 3.0 Quality Guideline 7). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'scheme/service/notice required attributes' matched 3/3 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "e6ddc7f8f4bab516e86ace9aefae40c8ced5d5a42d301790eeba6cd883ca9abe",
+          "retrieval_context_hash": "43e45588ab9f546595d5ca0f7e752c6615372316a4f23c36f710d670387e2c04",
           "retrieved_primary_clause_id": "Q07",
           "retrieved_catalog_record_hash": "a6b16c933681ec2af1ff044dd97860c00e9df41c3ccfbf6fbab580b734578853",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q07:positive",
+          "task_id": "benchmark:local_nlp:Q07:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive",
           "clause_id": "Q07",
-          "recorded_at": "2026-07-11T06:38:49.354869+00:00",
-          "request_hash": "249ae4bfb3caa35626287aac561246a7d3a619346bb34b469957a3a9d03797d1",
-          "response_schema_hash": "ac31ac734439ce108d829a9c4634edbac123445973247a90daacfcd05760d23b",
-          "evidence_packet_hash": "cf50c2080ea1426047879c894df415befe769da080c86d3336988c1276cec6e5",
-          "retrieval_context_hash": "e6ddc7f8f4bab516e86ace9aefae40c8ced5d5a42d301790eeba6cd883ca9abe",
+          "recorded_at": "2026-07-15T18:26:25.869826+00:00",
+          "request_hash": "4f2271a6eb66e052d0f1a44c5e9aa6e058640fd59f660f335dc72d55a91f26f4",
+          "response_schema_hash": "ed6d415422089037cabdf8c9bdb08aea57752b1fbbe2a078339dcd2dac1fb933",
+          "evidence_packet_hash": "34b3efaeb0b90472f078eeba5e0a6316774a666462abafef3967109293d398fe",
+          "retrieval_context_hash": "43e45588ab9f546595d5ca0f7e752c6615372316a4f23c36f710d670387e2c04",
           "catalog_record_hash": "a6b16c933681ec2af1ff044dd97860c00e9df41c3ccfbf6fbab580b734578853",
           "reference": "GIGW 3.0 Quality Guideline 7",
-          "candidate_hash": "37ec6e8923abef0b3b7dc12fe88422b6d07de9a65d8edbc0bf3a8155ecf3a1f0"
+          "candidate_hash": "238a01617a9e812e531a96c40f85643d06552e665050723b48acf3f561ea11ee"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q08:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1423,18 +1423,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q08:positive",
+            "task_id": "benchmark:local_nlp:Q08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive",
             "clause_id": "Q08",
             "status": "partial",
-            "confidence": 0.454,
+            "confidence": 0.55,
             "reference": "GIGW 3.0 Quality Guideline 8",
             "evidence_ids": [
-              "ev:q08:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q08 (GIGW 3.0 Quality Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'time-sensitive content expiry and archive signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "95cfd2f2c4837d6abed416c6279ec02de112eb79259f7b745dda97b4efa129dc",
+            "retrieval_context_hash": "dde3a1281f6690cdfac10a4f9e191f6b3a94e279a38274546e1dd924ccbb3905",
             "retrieved_primary_clause_id": "Q08",
             "retrieved_catalog_record_hash": "bf79890685e8c678d8f2fe3a6c1b89835249ef4ce4baf2b53e892c39dcfbe5e0",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1444,38 +1444,38 @@
         "clause_id": "Q08",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q08:positive",
+          "task_id": "benchmark:local_nlp:Q08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive",
           "clause_id": "Q08",
           "status": "partial",
-          "confidence": 0.454,
+          "confidence": 0.55,
           "reference": "GIGW 3.0 Quality Guideline 8",
           "evidence_ids": [
-            "ev:q08:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q08 (GIGW 3.0 Quality Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'time-sensitive content expiry and archive signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "95cfd2f2c4837d6abed416c6279ec02de112eb79259f7b745dda97b4efa129dc",
+          "retrieval_context_hash": "dde3a1281f6690cdfac10a4f9e191f6b3a94e279a38274546e1dd924ccbb3905",
           "retrieved_primary_clause_id": "Q08",
           "retrieved_catalog_record_hash": "bf79890685e8c678d8f2fe3a6c1b89835249ef4ce4baf2b53e892c39dcfbe5e0",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q08:positive",
+          "task_id": "benchmark:local_nlp:Q08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive",
           "clause_id": "Q08",
-          "recorded_at": "2026-07-11T06:38:49.355813+00:00",
-          "request_hash": "9262ea182c19da19a15994cf171b48f353d281054f65f673892909f1b4e497f5",
-          "response_schema_hash": "f62338efa68f5cfbd510aa9ad0c60173ad40115c6dfda009c1c42657f8b40626",
-          "evidence_packet_hash": "db583e3fc0ad8e18652c0a849d778b8a1523c50db3098ba523e2c4e7a55246a1",
-          "retrieval_context_hash": "95cfd2f2c4837d6abed416c6279ec02de112eb79259f7b745dda97b4efa129dc",
+          "recorded_at": "2026-07-15T18:26:25.883379+00:00",
+          "request_hash": "aa018294c7b8355102d502f47e1e6cb4e0086fe8661556011f3b5920d1695f66",
+          "response_schema_hash": "f419d7581ff25c11fa45a48dae4eb9a3b508e53fd6673327975d063a96bcedf2",
+          "evidence_packet_hash": "98cef05e79d7ab48bf5327277bd96ca3a7d2b4e60d25b18aabaecd91d6d73ae9",
+          "retrieval_context_hash": "dde3a1281f6690cdfac10a4f9e191f6b3a94e279a38274546e1dd924ccbb3905",
           "catalog_record_hash": "bf79890685e8c678d8f2fe3a6c1b89835249ef4ce4baf2b53e892c39dcfbe5e0",
           "reference": "GIGW 3.0 Quality Guideline 8",
-          "candidate_hash": "d3e2db2638699222fc9196c79b551e2a644c4f8fd2c525b583b7dbc8b9239fc8"
+          "candidate_hash": "9d98df921f423ceac878e61019cf12aac7ebc9e915d14a125edee001d87b421a"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q09:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1484,18 +1484,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q09:positive",
+            "task_id": "benchmark:local_nlp:Q09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive",
             "clause_id": "Q09",
             "status": "partial",
-            "confidence": 0.458,
+            "confidence": 0.5377,
             "reference": "GIGW 3.0 Quality Guideline 9",
             "evidence_ids": [
-              "ev:q09:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q09 (GIGW 3.0 Quality Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'About Us organisation information' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "2e6eb6d6146ada66001e074bd398e7ed9a7606741bae3ed9543435e2a4172b66",
+            "retrieval_context_hash": "e368745316d73a1633b564012936ac0cfece8845df548b8f29f96ee10b5e0b86",
             "retrieved_primary_clause_id": "Q09",
             "retrieved_catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1505,38 +1505,38 @@
         "clause_id": "Q09",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q09:positive",
+          "task_id": "benchmark:local_nlp:Q09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive",
           "clause_id": "Q09",
           "status": "partial",
-          "confidence": 0.458,
+          "confidence": 0.5377,
           "reference": "GIGW 3.0 Quality Guideline 9",
           "evidence_ids": [
-            "ev:q09:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q09 (GIGW 3.0 Quality Guideline 9). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'About Us organisation information' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "2e6eb6d6146ada66001e074bd398e7ed9a7606741bae3ed9543435e2a4172b66",
+          "retrieval_context_hash": "e368745316d73a1633b564012936ac0cfece8845df548b8f29f96ee10b5e0b86",
           "retrieved_primary_clause_id": "Q09",
           "retrieved_catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q09:positive",
+          "task_id": "benchmark:local_nlp:Q09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive",
           "clause_id": "Q09",
-          "recorded_at": "2026-07-11T06:38:49.355813+00:00",
-          "request_hash": "8f286da1b6dc9a331a9a322765fb0a651698918efe28a14f3a52608eb74da07c",
-          "response_schema_hash": "e704e0f479f1f3d7506da4fa266731ff71c09daaa401e31d050d3096fc8f044f",
-          "evidence_packet_hash": "60b3a372945c1216c42eab6f5c310e7e7e05b40b25da57d75c414ff2bbbf6d20",
-          "retrieval_context_hash": "2e6eb6d6146ada66001e074bd398e7ed9a7606741bae3ed9543435e2a4172b66",
+          "recorded_at": "2026-07-15T18:26:25.900151+00:00",
+          "request_hash": "ab418a4e7987e52b55104b11fc7a00e40f87c1b8e858af2324e718cf24e852bd",
+          "response_schema_hash": "0ee876daa0ebf9340bbea55a28ef2202fef16506a04671fe0c6c8047cf415247",
+          "evidence_packet_hash": "f0348ef31c24e502f0c87c4c60a4bed5ee7b6e85fecf9c196abe553bd1d63733",
+          "retrieval_context_hash": "e368745316d73a1633b564012936ac0cfece8845df548b8f29f96ee10b5e0b86",
           "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
           "reference": "GIGW 3.0 Quality Guideline 9",
-          "candidate_hash": "9b6536ffc3dd5b3b415147ae3ee7e8411917a001f1125388df098bcb02018631"
+          "candidate_hash": "aaf421621e6edfed7f933731b2153caaca3345b7eb7183b0df7c068574e8ff57"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q10:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1545,18 +1545,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q10:positive",
+            "task_id": "benchmark:local_nlp:Q10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive",
             "clause_id": "Q10",
             "status": "partial",
-            "confidence": 0.455,
+            "confidence": 0.525,
             "reference": "GIGW 3.0 Quality Guideline 10",
             "evidence_ids": [
-              "ev:q10:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q10 (GIGW 3.0 Quality Guideline 10). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'Contact Us details' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "e2ebb428b47454bf7c4c86c2c23a5f98bc82c6e83a8caff45a30bc0e8d274c3f",
+            "retrieval_context_hash": "2dfaca495069c1f598284d1e358c510422b7f1754df3686325f589fcccd4f2be",
             "retrieved_primary_clause_id": "Q10",
             "retrieved_catalog_record_hash": "909086d76ae7e4504b3d194ac99a8a5fcdda741d49fdeeba5187b98238a862c4",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1566,38 +1566,38 @@
         "clause_id": "Q10",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q10:positive",
+          "task_id": "benchmark:local_nlp:Q10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive",
           "clause_id": "Q10",
           "status": "partial",
-          "confidence": 0.455,
+          "confidence": 0.525,
           "reference": "GIGW 3.0 Quality Guideline 10",
           "evidence_ids": [
-            "ev:q10:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q10 (GIGW 3.0 Quality Guideline 10). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'Contact Us details' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "e2ebb428b47454bf7c4c86c2c23a5f98bc82c6e83a8caff45a30bc0e8d274c3f",
+          "retrieval_context_hash": "2dfaca495069c1f598284d1e358c510422b7f1754df3686325f589fcccd4f2be",
           "retrieved_primary_clause_id": "Q10",
           "retrieved_catalog_record_hash": "909086d76ae7e4504b3d194ac99a8a5fcdda741d49fdeeba5187b98238a862c4",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q10:positive",
+          "task_id": "benchmark:local_nlp:Q10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive",
           "clause_id": "Q10",
-          "recorded_at": "2026-07-11T06:38:49.355813+00:00",
-          "request_hash": "613b0dec96135adce6477dc04481fd98894221b0a56e9dec9ac307d19da6a88c",
-          "response_schema_hash": "b661eff4564d7936e6e312f283bd1d3ad48ee8f4d4fed35a1a82963714233915",
-          "evidence_packet_hash": "e4449b6f3cb013254acfb3e0ead387db676ad9c8310f57f4c06b0f295c926bd5",
-          "retrieval_context_hash": "e2ebb428b47454bf7c4c86c2c23a5f98bc82c6e83a8caff45a30bc0e8d274c3f",
+          "recorded_at": "2026-07-15T18:26:25.912840+00:00",
+          "request_hash": "b745bfef7e223e2515578b0c69d2dcaa42425803af98e453bef9fd37503b9074",
+          "response_schema_hash": "ee0867df4f0871ca2cc5d23ae19a4ab30d889471927e4d2d63c5c098f702834e",
+          "evidence_packet_hash": "d88d9732460ec008672e9c93edbcb432f77750025a330cbce2077db357ecc254",
+          "retrieval_context_hash": "2dfaca495069c1f598284d1e358c510422b7f1754df3686325f589fcccd4f2be",
           "catalog_record_hash": "909086d76ae7e4504b3d194ac99a8a5fcdda741d49fdeeba5187b98238a862c4",
           "reference": "GIGW 3.0 Quality Guideline 10",
-          "candidate_hash": "d771d1378cf8e814d0efd12c180d927ab8a8ea6cde9bfef09eb0752cec68dc47"
+          "candidate_hash": "2671f3f77a57aae15c350e23caa2c6371f4b069151a593bbc397ce6bdd6d95cf"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q14:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1606,18 +1606,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q14:positive",
+            "task_id": "benchmark:local_nlp:Q14:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive",
             "clause_id": "Q14",
             "status": "partial",
-            "confidence": 0.4487,
+            "confidence": 0.5243,
             "reference": "GIGW 3.0 Quality Guideline 14",
             "evidence_ids": [
-              "ev:q14:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q14 (GIGW 3.0 Quality Guideline 14). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'Help section linkage' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "e3749a2b23fa54faa8309023363da80ec7a108773032d907c1278cb2f715dc22",
+            "retrieval_context_hash": "16791013f3ddccab4f1907000016d8fa8ed061f614e808b372ebcf6d71118c67",
             "retrieved_primary_clause_id": "Q14",
             "retrieved_catalog_record_hash": "b1a8dde2fe351d471f0726fabb9ba618b07e28b0de448587f0d8d238a7ee874e",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1627,38 +1627,38 @@
         "clause_id": "Q14",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q14:positive",
+          "task_id": "benchmark:local_nlp:Q14:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive",
           "clause_id": "Q14",
           "status": "partial",
-          "confidence": 0.4487,
+          "confidence": 0.5243,
           "reference": "GIGW 3.0 Quality Guideline 14",
           "evidence_ids": [
-            "ev:q14:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q14 (GIGW 3.0 Quality Guideline 14). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'Help section linkage' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "e3749a2b23fa54faa8309023363da80ec7a108773032d907c1278cb2f715dc22",
+          "retrieval_context_hash": "16791013f3ddccab4f1907000016d8fa8ed061f614e808b372ebcf6d71118c67",
           "retrieved_primary_clause_id": "Q14",
           "retrieved_catalog_record_hash": "b1a8dde2fe351d471f0726fabb9ba618b07e28b0de448587f0d8d238a7ee874e",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q14:positive",
+          "task_id": "benchmark:local_nlp:Q14:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive",
           "clause_id": "Q14",
-          "recorded_at": "2026-07-11T06:38:49.355813+00:00",
-          "request_hash": "ecc12076746bf2c01e720726ace56802f68271107e1511d68768fc8c9b72a042",
-          "response_schema_hash": "37bf85b69f273237735fd5df9ab0d05c7d1b3453ff9772c7ce01df7d841071d0",
-          "evidence_packet_hash": "706f935766174a40553a4a8c1bf8bf6dd17dec47f8be29d42fb3c87153ab89a1",
-          "retrieval_context_hash": "e3749a2b23fa54faa8309023363da80ec7a108773032d907c1278cb2f715dc22",
+          "recorded_at": "2026-07-15T18:26:25.925207+00:00",
+          "request_hash": "1b13804b37e1839a5bede81476a4861d6c2601207568dd10adcd25fd75662be9",
+          "response_schema_hash": "52b5d3ab32045e65b2b0aeae9cc154e372e191c340c18101820ae92f8221e1de",
+          "evidence_packet_hash": "5b9bdc206c308ae01a0510fadb81e6039cc6814fc19b6deaa850ed66537dfdb2",
+          "retrieval_context_hash": "16791013f3ddccab4f1907000016d8fa8ed061f614e808b372ebcf6d71118c67",
           "catalog_record_hash": "b1a8dde2fe351d471f0726fabb9ba618b07e28b0de448587f0d8d238a7ee874e",
           "reference": "GIGW 3.0 Quality Guideline 14",
-          "candidate_hash": "3de07ec43879a0a18b16ed757726c4793844801c7e1b602143c88f0999c17501"
+          "candidate_hash": "1705229ba43c50474cf638f8e51c43300dd38f3df8ffd495c8cc0d0583f1bcca"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q18:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1667,18 +1667,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q18:positive",
+            "task_id": "benchmark:local_nlp:Q18:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive",
             "clause_id": "Q18",
             "status": "partial",
-            "confidence": 0.4577,
+            "confidence": 0.55,
             "reference": "GIGW 3.0 Quality Guideline 18",
             "evidence_ids": [
-              "ev:q18:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q18 (GIGW 3.0 Quality Guideline 18). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'minimum homepage/subpage content signals' matched 3/3 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "1e860ae42ec895a80c6977509bf6c3acbc7b4702c479738679b7d4ad137d95e9",
+            "retrieval_context_hash": "cb52f823f1f1d64d7570efaa06f2451c34991709f7c68beaaa55a07b62508fd8",
             "retrieved_primary_clause_id": "Q18",
             "retrieved_catalog_record_hash": "b6260a62d63ef7e1124913826e22a9ddfa600782070d8689e2624ed82f0d759a",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1688,38 +1688,38 @@
         "clause_id": "Q18",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q18:positive",
+          "task_id": "benchmark:local_nlp:Q18:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive",
           "clause_id": "Q18",
           "status": "partial",
-          "confidence": 0.4577,
+          "confidence": 0.55,
           "reference": "GIGW 3.0 Quality Guideline 18",
           "evidence_ids": [
-            "ev:q18:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q18 (GIGW 3.0 Quality Guideline 18). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'minimum homepage/subpage content signals' matched 3/3 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "1e860ae42ec895a80c6977509bf6c3acbc7b4702c479738679b7d4ad137d95e9",
+          "retrieval_context_hash": "cb52f823f1f1d64d7570efaa06f2451c34991709f7c68beaaa55a07b62508fd8",
           "retrieved_primary_clause_id": "Q18",
           "retrieved_catalog_record_hash": "b6260a62d63ef7e1124913826e22a9ddfa600782070d8689e2624ed82f0d759a",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q18:positive",
+          "task_id": "benchmark:local_nlp:Q18:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive",
           "clause_id": "Q18",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "16ee0689c7e902f0a92a6944b12cd382425fd0302d7b4edb975ec8464e9247e7",
-          "response_schema_hash": "bc418064d17bba7a9464a3e9c0a868e8f9a0a976a7900322041b891eb9fc8cbc",
-          "evidence_packet_hash": "e968b04d3de0e2f81fa376960084dd9e446068fdb2034276cf4b4d33bc12c803",
-          "retrieval_context_hash": "1e860ae42ec895a80c6977509bf6c3acbc7b4702c479738679b7d4ad137d95e9",
+          "recorded_at": "2026-07-15T18:26:25.941018+00:00",
+          "request_hash": "27d3fe1328b549bcf9a9e811708a27f2567ec3a74075c74bfa2bac3af87f252f",
+          "response_schema_hash": "e85e836f47a959dba286d4fb5a73c17356bff02c65af173eed7ecccc04068693",
+          "evidence_packet_hash": "57afbdb86c15d360b83fbbe2c16700e567258e8b231b080c1ec12fe0c4507233",
+          "retrieval_context_hash": "cb52f823f1f1d64d7570efaa06f2451c34991709f7c68beaaa55a07b62508fd8",
           "catalog_record_hash": "b6260a62d63ef7e1124913826e22a9ddfa600782070d8689e2624ed82f0d759a",
           "reference": "GIGW 3.0 Quality Guideline 18",
-          "candidate_hash": "89e47e8d86d05688002452c060aff4d2b09e2ad2ec4e8a2587984fbc69bd03d9"
+          "candidate_hash": "7dbeff8b71b2feb5e2f30f6006015895f7c3febf4e72d5f6d9a02672901b852d"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q24:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1728,18 +1728,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q24:positive",
+            "task_id": "benchmark:local_nlp:Q24:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive",
             "clause_id": "Q24",
             "status": "partial",
-            "confidence": 0.456,
+            "confidence": 0.5343,
             "reference": "GIGW 3.0 Quality Guideline 24",
             "evidence_ids": [
-              "ev:q24:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q24 (GIGW 3.0 Quality Guideline 24). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'social media presence signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "23d5f9f89d05267317a731b59a721d789d440d971a27095183c537ccac4bce91",
+            "retrieval_context_hash": "d41b1a4aac8cbcb9572ff33ab045e35c83428a58f74cb8b4cea3290b8c3d1ea3",
             "retrieved_primary_clause_id": "Q24",
             "retrieved_catalog_record_hash": "e0b322a584470e900a1f81c433df4de810eb878ba95a28ff90cc8a715042972d",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1749,38 +1749,38 @@
         "clause_id": "Q24",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q24:positive",
+          "task_id": "benchmark:local_nlp:Q24:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive",
           "clause_id": "Q24",
           "status": "partial",
-          "confidence": 0.456,
+          "confidence": 0.5343,
           "reference": "GIGW 3.0 Quality Guideline 24",
           "evidence_ids": [
-            "ev:q24:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
           ],
           "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q24 (GIGW 3.0 Quality Guideline 24). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'social media presence signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "23d5f9f89d05267317a731b59a721d789d440d971a27095183c537ccac4bce91",
+          "retrieval_context_hash": "d41b1a4aac8cbcb9572ff33ab045e35c83428a58f74cb8b4cea3290b8c3d1ea3",
           "retrieved_primary_clause_id": "Q24",
           "retrieved_catalog_record_hash": "e0b322a584470e900a1f81c433df4de810eb878ba95a28ff90cc8a715042972d",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q24:positive",
+          "task_id": "benchmark:local_nlp:Q24:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive",
           "clause_id": "Q24",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "cb5ce78c71c4f9658015c5e09a5a61babc72701e04d5cc252fe56aaef51e2f79",
-          "response_schema_hash": "b20dfb65946233f795c2b0f1cf7e63f0506d57f2c033fd1b48794ea2a63b5b67",
-          "evidence_packet_hash": "d09abce5a976bbcee74ec519247b8d4ec108c36b783fd75538443186db1f04da",
-          "retrieval_context_hash": "23d5f9f89d05267317a731b59a721d789d440d971a27095183c537ccac4bce91",
+          "recorded_at": "2026-07-15T18:26:25.956772+00:00",
+          "request_hash": "dba34c0c1af0f2972c8814ca937a5ebfaf2b834274f2cc74c3ff7795e6a218a1",
+          "response_schema_hash": "edcdc204b10e9e2e520e5a2e8b57074fcb9d8b77cb4f44349b00322628beee46",
+          "evidence_packet_hash": "16069988e05707cde3eb9a2c203d1ce037b6a1dde700fa72c6d55f12bff25214",
+          "retrieval_context_hash": "d41b1a4aac8cbcb9572ff33ab045e35c83428a58f74cb8b4cea3290b8c3d1ea3",
           "catalog_record_hash": "e0b322a584470e900a1f81c433df4de810eb878ba95a28ff90cc8a715042972d",
           "reference": "GIGW 3.0 Quality Guideline 24",
-          "candidate_hash": "92d1a1aad287e2094001e74111dba1d9debf481c29e6437516c15d73d3b9c249"
+          "candidate_hash": "be3e19c2f16e9e9e21e4d98259b9d282d1854f3cf0c6515b9028bf19907c06ac"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q25:positive",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1789,18 +1789,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q25:positive",
+            "task_id": "benchmark:local_nlp:Q25:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive",
             "clause_id": "Q25",
             "status": "partial",
-            "confidence": 0.4647,
+            "confidence": 0.5103,
             "reference": "GIGW 3.0 Quality Guideline 25",
             "evidence_ids": [
-              "ev:q25:positive"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q25 (GIGW 3.0 Quality Guideline 25). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling and grammar analysis' found 194 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q25 (GIGW 3.0 Quality Guideline 25). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling and grammar analysis' found 331 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "d1ddaddd859a6ab8190e5872d291091814bb2cc709ab4d050da295707bc39f81",
+            "retrieval_context_hash": "75f9a9c0999b88fc4fab0eb9713614741925056c3533877b87768aa2c66cf164",
             "retrieved_primary_clause_id": "Q25",
             "retrieved_catalog_record_hash": "af23ba689ea34f7a18ae1884602cf5dcb1e63ddf3f3c904559d913bb4e9c7ef5",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -1810,38 +1810,38 @@
         "clause_id": "Q25",
         "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:Q25:positive",
+          "task_id": "benchmark:local_nlp:Q25:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive",
           "clause_id": "Q25",
           "status": "partial",
-          "confidence": 0.4647,
+          "confidence": 0.5103,
           "reference": "GIGW 3.0 Quality Guideline 25",
           "evidence_ids": [
-            "ev:q25:positive"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q25 (GIGW 3.0 Quality Guideline 25). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling and grammar analysis' found 194 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record Q25 (GIGW 3.0 Quality Guideline 25). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'text corpus for spelling and grammar analysis' found 331 characters of bounded text evidence for downstream language analysis. This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "d1ddaddd859a6ab8190e5872d291091814bb2cc709ab4d050da295707bc39f81",
+          "retrieval_context_hash": "75f9a9c0999b88fc4fab0eb9713614741925056c3533877b87768aa2c66cf164",
           "retrieved_primary_clause_id": "Q25",
           "retrieved_catalog_record_hash": "af23ba689ea34f7a18ae1884602cf5dcb1e63ddf3f3c904559d913bb4e9c7ef5",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q25:positive",
+          "task_id": "benchmark:local_nlp:Q25:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive",
           "clause_id": "Q25",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "f6d5b67de978bf9a4f2fd1575fa113627f1a7017f33a0bac50ddcc5a321f43f0",
-          "response_schema_hash": "33fb03c2222b88a81f6c3100c3909c6083c2c3c13319b8245a89efb50b9207e9",
-          "evidence_packet_hash": "210d6c5607dbfe9b941a7740198878b96290f7cc90c9ca1d4c730fde2538ec33",
-          "retrieval_context_hash": "d1ddaddd859a6ab8190e5872d291091814bb2cc709ab4d050da295707bc39f81",
+          "recorded_at": "2026-07-15T18:26:25.956772+00:00",
+          "request_hash": "74456fc27d6b60b226029b6eba869e284e0e32c0a4141adf0eaed0cd8294be14",
+          "response_schema_hash": "75cdfe5b7f5aef2a788111aa0b104272cbd4a7f72cbf54cfb429016a82177b7d",
+          "evidence_packet_hash": "56c7a15a1b93fb11f08e1ba810584c767ac35576bc17f7dad98afb6011bc1625",
+          "retrieval_context_hash": "75f9a9c0999b88fc4fab0eb9713614741925056c3533877b87768aa2c66cf164",
           "catalog_record_hash": "af23ba689ea34f7a18ae1884602cf5dcb1e63ddf3f3c904559d913bb4e9c7ef5",
           "reference": "GIGW 3.0 Quality Guideline 25",
-          "candidate_hash": "6c19df47d22051cfc24a3c51c5d079c7f66f01794dd8712fa688194f49546cb3"
+          "candidate_hash": "be139926e596fb4b5c27b7cdd69bb077723a7a0b56662d23dcccfb1e87b1cfb4"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:Q09:abstain",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -1850,232 +1850,18 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:Q09:abstain",
-            "clause_id": "Q09",
-            "status": "abstain",
-            "confidence": 0.0,
-            "reference": "GIGW 3.0 Quality Guideline 9",
-            "evidence_ids": [],
-            "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for About Us organisation information.",
-            "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "952b78e9131a8bd750a472c0d6d44b37534e60ab76b9ad0cd9937fa03759d303",
-            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
-            "visual_input_ids": []
-          }
-        },
-        "clause_id": "Q09",
-        "expected_status": "abstain",
-        "candidate": {
-          "task_id": "benchmark:local_nlp:Q09:abstain",
-          "clause_id": "Q09",
-          "status": "abstain",
-          "confidence": 0.0,
-          "reference": "GIGW 3.0 Quality Guideline 9",
-          "evidence_ids": [],
-          "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for About Us organisation information.",
-          "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "952b78e9131a8bd750a472c0d6d44b37534e60ab76b9ad0cd9937fa03759d303",
-          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
-        },
-        "provenance": {
-          "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:Q09:abstain",
-          "clause_id": "Q09",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "1da142f256334f4fbe21cb77c93be5a3ea0d1d37d02631b89cba6e45d2f7418c",
-          "response_schema_hash": "370fa91ea4983e2046360534056d2d416197f19885e6f9eff40fc6f780d0edf7",
-          "evidence_packet_hash": "ea82cee717164a5c2ba8c8ebd29525a153c0dcd8387cabb502fe5cb1fb62ee6e",
-          "retrieval_context_hash": "952b78e9131a8bd750a472c0d6d44b37534e60ab76b9ad0cd9937fa03759d303",
-          "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
-          "reference": "GIGW 3.0 Quality Guideline 9",
-          "candidate_hash": "88f7c407d415a113afe5dd944b3853630254207f82f15574a816d57a48657404"
-        }
-      },
-      {
-        "case_id": "reviewed:benchmark:local_nlp:A30:abstain",
-        "passed": true,
-        "errors": [],
-        "warnings": [],
-        "validation": {
-          "valid": true,
-          "errors": [],
-          "warnings": [],
-          "normalized": {
-            "task_id": "benchmark:local_nlp:A30:abstain",
-            "clause_id": "A30",
-            "status": "abstain",
-            "confidence": 0.0,
-            "reference": "GIGW 3.0 Accessibility Guideline 30",
-            "evidence_ids": [],
-            "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for generic link-purpose issue indicators.",
-            "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "8acd7d65bceb3ff246b633c17f99d51d59c2475792224a5c2fb41822bc17e044",
-            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
-            "visual_input_ids": []
-          }
-        },
-        "clause_id": "A30",
-        "expected_status": "abstain",
-        "candidate": {
-          "task_id": "benchmark:local_nlp:A30:abstain",
-          "clause_id": "A30",
-          "status": "abstain",
-          "confidence": 0.0,
-          "reference": "GIGW 3.0 Accessibility Guideline 30",
-          "evidence_ids": [],
-          "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for generic link-purpose issue indicators.",
-          "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "8acd7d65bceb3ff246b633c17f99d51d59c2475792224a5c2fb41822bc17e044",
-          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
-        },
-        "provenance": {
-          "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A30:abstain",
-          "clause_id": "A30",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "7f59ebfa8b39f626a0402f9518f39a982fa94f9df1ca10901a4c6b26dc9b0182",
-          "response_schema_hash": "4a92a8f74454e16a54d9fe6f1fdcdc8a86740fbacaabaeedbc5e781176a63f6f",
-          "evidence_packet_hash": "112a57e164ac7b8431e9845924c9e9234b2e03df7236673a38e4677561b2f112",
-          "retrieval_context_hash": "8acd7d65bceb3ff246b633c17f99d51d59c2475792224a5c2fb41822bc17e044",
-          "catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
-          "reference": "GIGW 3.0 Accessibility Guideline 30",
-          "candidate_hash": "1f56ce71435dc260beec50759f1b197c82227e90be4f6efc327e5439c21c2980"
-        }
-      },
-      {
-        "case_id": "reviewed:benchmark:local_nlp:L08:abstain",
-        "passed": true,
-        "errors": [],
-        "warnings": [],
-        "validation": {
-          "valid": true,
-          "errors": [],
-          "warnings": [],
-          "normalized": {
-            "task_id": "benchmark:local_nlp:L08:abstain",
-            "clause_id": "L08",
-            "status": "abstain",
-            "confidence": 0.0,
-            "reference": "GIGW 3.0 Lifecycle Guideline 8",
-            "evidence_ids": [],
-            "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for under-construction page indicators.",
-            "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "ec5747474001b4d667ad3de6d810870809d4ca01536aee290367c1c552497558",
-            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
-            "visual_input_ids": []
-          }
-        },
-        "clause_id": "L08",
-        "expected_status": "abstain",
-        "candidate": {
-          "task_id": "benchmark:local_nlp:L08:abstain",
-          "clause_id": "L08",
-          "status": "abstain",
-          "confidence": 0.0,
-          "reference": "GIGW 3.0 Lifecycle Guideline 8",
-          "evidence_ids": [],
-          "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for under-construction page indicators.",
-          "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "ec5747474001b4d667ad3de6d810870809d4ca01536aee290367c1c552497558",
-          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
-        },
-        "provenance": {
-          "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:L08:abstain",
-          "clause_id": "L08",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "5f22133e46cd16bafcae1d57a7afacfd0276a49ba41146a891b9db6760bb6efa",
-          "response_schema_hash": "9e0504c04ee09b06b6d15be7af6978aca69bc37a537504bd4aabe47c7a9f8582",
-          "evidence_packet_hash": "5c1c833ac2ca5b62ac0c8cdad4b060d8988717011099c1b33642dcafbfb250ef",
-          "retrieval_context_hash": "ec5747474001b4d667ad3de6d810870809d4ca01536aee290367c1c552497558",
-          "catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
-          "reference": "GIGW 3.0 Lifecycle Guideline 8",
-          "candidate_hash": "b68155850cd3169e857585cf0328d3d6ef8406dc6ba8f452b0344bf87d7e9078"
-        }
-      },
-      {
-        "case_id": "reviewed:benchmark:local_nlp:A09:fail",
-        "passed": true,
-        "errors": [],
-        "warnings": [],
-        "validation": {
-          "valid": true,
-          "errors": [],
-          "warnings": [],
-          "normalized": {
-            "task_id": "benchmark:local_nlp:A09:fail",
-            "clause_id": "A09",
-            "status": "fail",
-            "confidence": 0.441,
-            "reference": "GIGW 3.0 Accessibility Guideline 9",
-            "evidence_ids": [
-              "ev:a09:fail"
-            ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'sensory-only instruction risk indicators' across 1 evidence item(s) and 1 page(s): as shown, red button. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
-            "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
-            "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "40a67f41dde22770419fd728303b30929211ad4ba922f34bc51886edab8461e3",
-            "retrieved_primary_clause_id": "A09",
-            "retrieved_catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
-            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
-            "visual_input_ids": []
-          }
-        },
-        "clause_id": "A09",
-        "expected_status": "fail",
-        "candidate": {
-          "task_id": "benchmark:local_nlp:A09:fail",
-          "clause_id": "A09",
-          "status": "fail",
-          "confidence": 0.441,
-          "reference": "GIGW 3.0 Accessibility Guideline 9",
-          "evidence_ids": [
-            "ev:a09:fail"
-          ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'sensory-only instruction risk indicators' across 1 evidence item(s) and 1 page(s): as shown, red button. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
-          "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
-          "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "40a67f41dde22770419fd728303b30929211ad4ba922f34bc51886edab8461e3",
-          "retrieved_primary_clause_id": "A09",
-          "retrieved_catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
-          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
-        },
-        "provenance": {
-          "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A09:fail",
-          "clause_id": "A09",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "b901673fc666000b4bce3ed3539f6351dea0d7485495c52e44b8e7a4df7d354f",
-          "response_schema_hash": "63ebcf01462fd0400e865bdaa6d252049e73d8eb3d7ffe19d2b50b68804c52a2",
-          "evidence_packet_hash": "ae13d4c0686434a9c76727b877f27571916f417bd446df88cf522a5396d88460",
-          "retrieval_context_hash": "40a67f41dde22770419fd728303b30929211ad4ba922f34bc51886edab8461e3",
-          "catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
-          "reference": "GIGW 3.0 Accessibility Guideline 9",
-          "candidate_hash": "b576a1493d5ce77404e43d0ba64fb34c5688e56eb98ba41f83770403cedf0913"
-        }
-      },
-      {
-        "case_id": "reviewed:benchmark:local_nlp:A30:fail",
-        "passed": true,
-        "errors": [],
-        "warnings": [],
-        "validation": {
-          "valid": true,
-          "errors": [],
-          "warnings": [],
-          "normalized": {
-            "task_id": "benchmark:local_nlp:A30:fail",
+            "task_id": "benchmark:local_nlp:A30:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
             "clause_id": "A30",
             "status": "fail",
-            "confidence": 0.441,
+            "confidence": 0.459,
             "reference": "GIGW 3.0 Accessibility Guideline 30",
             "evidence_ids": [
-              "ev:a30:fail"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'generic link-purpose issue indicators' across 1 evidence item(s) and 1 page(s): click here, download here, read more. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'generic link-purpose issue indicators' across 1 evidence item(s) and 1 page(s): click here, read more. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "2d4068d927313a8deab32060ac7e2c1f4e657cfe7890ac1b360aa81ae1fc476a",
+            "retrieval_context_hash": "d584dce6fd9d07a59a3cc91a372ea1a6808114068bd6b174865f83a3a9f84c74",
             "retrieved_primary_clause_id": "A30",
             "retrieved_catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -2085,38 +1871,38 @@
         "clause_id": "A30",
         "expected_status": "fail",
         "candidate": {
-          "task_id": "benchmark:local_nlp:A30:fail",
+          "task_id": "benchmark:local_nlp:A30:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
           "clause_id": "A30",
           "status": "fail",
-          "confidence": 0.441,
+          "confidence": 0.459,
           "reference": "GIGW 3.0 Accessibility Guideline 30",
           "evidence_ids": [
-            "ev:a30:fail"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'generic link-purpose issue indicators' across 1 evidence item(s) and 1 page(s): click here, download here, read more. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A30 (GIGW 3.0 Accessibility Guideline 30). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'generic link-purpose issue indicators' across 1 evidence item(s) and 1 page(s): click here, read more. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "2d4068d927313a8deab32060ac7e2c1f4e657cfe7890ac1b360aa81ae1fc476a",
+          "retrieval_context_hash": "d584dce6fd9d07a59a3cc91a372ea1a6808114068bd6b174865f83a3a9f84c74",
           "retrieved_primary_clause_id": "A30",
           "retrieved_catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:A30:fail",
+          "task_id": "benchmark:local_nlp:A30:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
           "clause_id": "A30",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "b7599d08c36531a0370bf06a3678b62de0e94e3bbaac17c8db192603b2ef28ca",
-          "response_schema_hash": "7a42b12b065c9866b4b534ab093e154e71550bf528172d13424906f15e6215bd",
-          "evidence_packet_hash": "a85f393bc3208f715a4d8ffce4938e55e69b8f3887a101b699ed9a0794ea9882",
-          "retrieval_context_hash": "2d4068d927313a8deab32060ac7e2c1f4e657cfe7890ac1b360aa81ae1fc476a",
+          "recorded_at": "2026-07-15T18:26:25.972636+00:00",
+          "request_hash": "a124452b1227212dcc2d4a4ac0e8c2e2ae1e691e2717e4301a2f84eecfca6c07",
+          "response_schema_hash": "21b606c6c3ef2b3cbe3d6fab8574f35aa878e0f6e30cdc5b8c1c200039d64016",
+          "evidence_packet_hash": "a2700f85f3979416957386b66b635c080f7bc107c8ea7ca63f9ffbbc16c2b9bb",
+          "retrieval_context_hash": "d584dce6fd9d07a59a3cc91a372ea1a6808114068bd6b174865f83a3a9f84c74",
           "catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0",
           "reference": "GIGW 3.0 Accessibility Guideline 30",
-          "candidate_hash": "4393bb3cfc5bd52705a99083a355c9b343676f45d82665da66c05e4074b07f49"
+          "candidate_hash": "ca554bbef3f536737c14027c405bbaacf678feefb8fefdd5e8aeb56d2cc5033f"
         }
       },
       {
-        "case_id": "reviewed:benchmark:local_nlp:L08:fail",
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
         "passed": true,
         "errors": [],
         "warnings": [],
@@ -2125,18 +1911,181 @@
           "errors": [],
           "warnings": [],
           "normalized": {
-            "task_id": "benchmark:local_nlp:L08:fail",
-            "clause_id": "L08",
+            "task_id": "benchmark:local_nlp:A09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+            "clause_id": "A09",
             "status": "fail",
-            "confidence": 0.436,
-            "reference": "GIGW 3.0 Lifecycle Guideline 8",
+            "confidence": 0.4603,
+            "reference": "GIGW 3.0 Accessibility Guideline 9",
             "evidence_ids": [
-              "ev:l08:fail"
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction"
             ],
-            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'under-construction page indicators' across 1 evidence item(s) and 1 page(s): coming soon, content awaited, under construction. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'sensory-only instruction risk indicators' across 1 evidence item(s) and 1 page(s): click the image, red button. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
             "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
             "model_name": "local_rag_catalog_grounded_text_signal_v1",
-            "retrieval_context_hash": "9f3898a2b2eacfe8f9e31d866bc4763cab90052cd59c5464d4db8373e0cb395f",
+            "retrieval_context_hash": "d4b28595de54445276477080b28dd0838e3608c4ee658dc4ce4691fe00287760",
+            "retrieved_primary_clause_id": "A09",
+            "retrieved_catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
+            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
+            "visual_input_ids": []
+          }
+        },
+        "clause_id": "A09",
+        "expected_status": "fail",
+        "candidate": {
+          "task_id": "benchmark:local_nlp:A09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+          "clause_id": "A09",
+          "status": "fail",
+          "confidence": 0.4603,
+          "reference": "GIGW 3.0 Accessibility Guideline 9",
+          "evidence_ids": [
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction"
+          ],
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record A09 (GIGW 3.0 Accessibility Guideline 9). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'sensory-only instruction risk indicators' across 1 evidence item(s) and 1 page(s): click the image, red button. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
+          "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
+          "model_name": "local_rag_catalog_grounded_text_signal_v1",
+          "retrieval_context_hash": "d4b28595de54445276477080b28dd0838e3608c4ee658dc4ce4691fe00287760",
+          "retrieved_primary_clause_id": "A09",
+          "retrieved_catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        },
+        "provenance": {
+          "schema_version": "1.0",
+          "task_id": "benchmark:local_nlp:A09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+          "clause_id": "A09",
+          "recorded_at": "2026-07-15T18:26:25.983673+00:00",
+          "request_hash": "9682b98c23e34726bd6cc8d4a2eef3bbc67dd07cec086a09a8dc892574e84068",
+          "response_schema_hash": "092257a325a4bd103f5ad14c6f636b651f1fd7bc1760dbe494a6db79ecf64203",
+          "evidence_packet_hash": "7b4a048d79f3b32c8ee73360e2f35b4705ffb8ae6bdf6117aa7c1a70e0685090",
+          "retrieval_context_hash": "d4b28595de54445276477080b28dd0838e3608c4ee658dc4ce4691fe00287760",
+          "catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919",
+          "reference": "GIGW 3.0 Accessibility Guideline 9",
+          "candidate_hash": "aca0255f7afcf807bc4a97eea6cc03eea4c9870b35e7b726a4ced2ceb425dd39"
+        }
+      },
+      {
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "normalized": {
+            "task_id": "benchmark:local_nlp:Q09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+            "clause_id": "Q09",
+            "status": "abstain",
+            "confidence": 0.0,
+            "reference": "GIGW 3.0 Quality Guideline 9",
+            "evidence_ids": [],
+            "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for About Us organisation information.",
+            "model_name": "local_rag_catalog_grounded_text_signal_v1",
+            "retrieval_context_hash": "558e40f712512faecce79a331b0561bc06b8adaef1e9c4698bd5b32a1d598ed3",
+            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
+            "visual_input_ids": []
+          }
+        },
+        "clause_id": "Q09",
+        "expected_status": "abstain",
+        "candidate": {
+          "task_id": "benchmark:local_nlp:Q09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+          "clause_id": "Q09",
+          "status": "abstain",
+          "confidence": 0.0,
+          "reference": "GIGW 3.0 Quality Guideline 9",
+          "evidence_ids": [],
+          "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for About Us organisation information.",
+          "model_name": "local_rag_catalog_grounded_text_signal_v1",
+          "retrieval_context_hash": "558e40f712512faecce79a331b0561bc06b8adaef1e9c4698bd5b32a1d598ed3",
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        },
+        "provenance": {
+          "schema_version": "1.0",
+          "task_id": "benchmark:local_nlp:Q09:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+          "clause_id": "Q09",
+          "recorded_at": "2026-07-15T18:26:25.999748+00:00",
+          "request_hash": "e3358a74b9202a4fdde4119692a40ec6c8cc7363b8a08cbbafeea1aa0d242e27",
+          "response_schema_hash": "a9d06d413cca67928ecec3640f9e4d8557310ee08328f9f3b45307bdccb78209",
+          "evidence_packet_hash": "b3e2dd5a17dafcebc95fe748041ee3be2a0a30811018c751126704fa57418d43",
+          "retrieval_context_hash": "558e40f712512faecce79a331b0561bc06b8adaef1e9c4698bd5b32a1d598ed3",
+          "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+          "reference": "GIGW 3.0 Quality Guideline 9",
+          "candidate_hash": "af8058d2381c3062cb9116de9221ee0f44322bc8a5f538322ffb3a2c1d53415a"
+        }
+      },
+      {
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "normalized": {
+            "task_id": "benchmark:local_nlp:Q10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+            "clause_id": "Q10",
+            "status": "abstain",
+            "confidence": 0.0,
+            "reference": "GIGW 3.0 Quality Guideline 10",
+            "evidence_ids": [],
+            "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for Contact Us details.",
+            "model_name": "local_rag_catalog_grounded_text_signal_v1",
+            "retrieval_context_hash": "1a5a5d212e279d826bfa40173ff6464745b321b26fffbecbdd6411501baae933",
+            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
+            "visual_input_ids": []
+          }
+        },
+        "clause_id": "Q10",
+        "expected_status": "abstain",
+        "candidate": {
+          "task_id": "benchmark:local_nlp:Q10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+          "clause_id": "Q10",
+          "status": "abstain",
+          "confidence": 0.0,
+          "reference": "GIGW 3.0 Quality Guideline 10",
+          "evidence_ids": [],
+          "reasoning_summary": "RAG grounding succeeded against the official local clause catalog, but the bounded local NLP signal abstained: Textual evidence was present, but it did not satisfy the local NLP profile for Contact Us details.",
+          "model_name": "local_rag_catalog_grounded_text_signal_v1",
+          "retrieval_context_hash": "1a5a5d212e279d826bfa40173ff6464745b321b26fffbecbdd6411501baae933",
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        },
+        "provenance": {
+          "schema_version": "1.0",
+          "task_id": "benchmark:local_nlp:Q10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+          "clause_id": "Q10",
+          "recorded_at": "2026-07-15T18:26:26.015591+00:00",
+          "request_hash": "4e18da2b3d52db1e119716249181c3818e9666425be0e1d27ce2059d77f22aea",
+          "response_schema_hash": "44da7e55bfdf03ea8fc992adf27667398cfc163290ad5f76fd75b729c2f61352",
+          "evidence_packet_hash": "ae23a349c450975310b67c096e1f8840b0cb4771ff9714bf0ac1ad5bfab31dc2",
+          "retrieval_context_hash": "1a5a5d212e279d826bfa40173ff6464745b321b26fffbecbdd6411501baae933",
+          "catalog_record_hash": "909086d76ae7e4504b3d194ac99a8a5fcdda741d49fdeeba5187b98238a862c4",
+          "reference": "GIGW 3.0 Quality Guideline 10",
+          "candidate_hash": "afbb1f57b3ace772d90d8fe9367a932e49291203238fabc5a9eb35173973a7f8"
+        }
+      },
+      {
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "normalized": {
+            "task_id": "benchmark:local_nlp:L08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+            "clause_id": "L08",
+            "status": "partial",
+            "confidence": 0.4617,
+            "reference": "GIGW 3.0 Lifecycle Guideline 8",
+            "evidence_ids": [
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial"
+            ],
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'under-construction page indicators' matched issue terms: under construction, work in progress This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
+            "model_name": "local_rag_catalog_grounded_text_signal_v1",
+            "retrieval_context_hash": "772c016fa2e7bf45f7c1ef81c50bb6413bd8be45dc1bb5124f8486e0bab7e5f5",
             "retrieved_primary_clause_id": "L08",
             "retrieved_catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
             "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
@@ -2144,36 +2093,97 @@
           }
         },
         "clause_id": "L08",
-        "expected_status": "fail",
+        "expected_status": "partial",
         "candidate": {
-          "task_id": "benchmark:local_nlp:L08:fail",
+          "task_id": "benchmark:local_nlp:L08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
           "clause_id": "L08",
-          "status": "fail",
-          "confidence": 0.436,
+          "status": "partial",
+          "confidence": 0.4617,
           "reference": "GIGW 3.0 Lifecycle Guideline 8",
           "evidence_ids": [
-            "ev:l08:fail"
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial"
           ],
-          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP issue-term analysis found direct textual failure signal(s) for profile 'under-construction page indicators' across 1 evidence item(s) and 1 page(s): coming soon, content awaited, under construction. This fail status is emitted only because the task explicitly allowed final fail judgement for this benchmark/execution context.",
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L08 (GIGW 3.0 Lifecycle Guideline 8). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'under-construction page indicators' matched issue terms: under construction, work in progress This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
           "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
           "model_name": "local_rag_catalog_grounded_text_signal_v1",
-          "retrieval_context_hash": "9f3898a2b2eacfe8f9e31d866bc4763cab90052cd59c5464d4db8373e0cb395f",
+          "retrieval_context_hash": "772c016fa2e7bf45f7c1ef81c50bb6413bd8be45dc1bb5124f8486e0bab7e5f5",
           "retrieved_primary_clause_id": "L08",
           "retrieved_catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
           "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
         },
         "provenance": {
           "schema_version": "1.0",
-          "task_id": "benchmark:local_nlp:L08:fail",
+          "task_id": "benchmark:local_nlp:L08:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
           "clause_id": "L08",
-          "recorded_at": "2026-07-11T06:38:49.357225+00:00",
-          "request_hash": "d879743a7f202191d471c23c7b04ba1fd2e710bbd515e86aacac0d927989e67e",
-          "response_schema_hash": "fbdddfab439892e449b37bdd3a9118188bc5eee535c9ce60af1472c6e77b6e01",
-          "evidence_packet_hash": "c0066e6af56a29ca2c5e8f446eaca95ae511d27e353871db293079dd8abccceb",
-          "retrieval_context_hash": "9f3898a2b2eacfe8f9e31d866bc4763cab90052cd59c5464d4db8373e0cb395f",
+          "recorded_at": "2026-07-15T18:26:26.031482+00:00",
+          "request_hash": "305157a0c40f49fc9dd81dc46915803c0bed3e09121216b6f325eac73ef6248f",
+          "response_schema_hash": "25b51b75037c9ceea65dfb4f1577a643b5328fee44de157a42ec63af97f02186",
+          "evidence_packet_hash": "ad2fc02eb71d612cf72a2722ae5960c0a867bcd2b510f57305736b70df706849",
+          "retrieval_context_hash": "772c016fa2e7bf45f7c1ef81c50bb6413bd8be45dc1bb5124f8486e0bab7e5f5",
           "catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0",
           "reference": "GIGW 3.0 Lifecycle Guideline 8",
-          "candidate_hash": "3f62a1d7ca52ea7efb383a9aa814ad41920a5d91272fd1c2f10526adadb5b332"
+          "candidate_hash": "514b98cf9b9a98d0cd9670e51ccc7e74f8a243d2fe14883188cab32f6b199bbd"
+        }
+      },
+      {
+        "case_id": "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial",
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "validation": {
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "normalized": {
+            "task_id": "benchmark:local_nlp:L10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial",
+            "clause_id": "L10",
+            "status": "partial",
+            "confidence": 0.4717,
+            "reference": "GIGW 3.0 Lifecycle Guideline 10",
+            "evidence_ids": [
+              "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
+            ],
+            "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L10 (GIGW 3.0 Lifecycle Guideline 10). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'bilingual Unicode and language-pair signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+            "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
+            "model_name": "local_rag_catalog_grounded_text_signal_v1",
+            "retrieval_context_hash": "1276deef4cfcef3f3048bbb7d3dfb85a9fb28ad2cae0584465704280a106a9a7",
+            "retrieved_primary_clause_id": "L10",
+            "retrieved_catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7",
+            "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling.",
+            "visual_input_ids": []
+          }
+        },
+        "clause_id": "L10",
+        "expected_status": "partial",
+        "candidate": {
+          "task_id": "benchmark:local_nlp:L10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial",
+          "clause_id": "L10",
+          "status": "partial",
+          "confidence": 0.4717,
+          "reference": "GIGW 3.0 Lifecycle Guideline 10",
+          "evidence_ids": [
+            "ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
+          ],
+          "reasoning_summary": "RAG-grounded against the official local GIGW catalog record L10 (GIGW 3.0 Lifecycle Guideline 10). Local NLP text-signal analysis found bounded public textual evidence for this clause across 1 evidence item(s) and 1 page(s).  Profile 'bilingual Unicode and language-pair signals' matched 2/2 required textual signal group(s). This is not a final compliance judgement; it only confirms that the cited text evidence is available for semantic review.",
+          "recommended_action": "Use this as a bounded catalog-grounded processing signal. Keep final pass/fail blocked until calibrated model benchmarks approve final judgement.",
+          "model_name": "local_rag_catalog_grounded_text_signal_v1",
+          "retrieval_context_hash": "1276deef4cfcef3f3048bbb7d3dfb85a9fb28ad2cae0584465704280a106a9a7",
+          "retrieved_primary_clause_id": "L10",
+          "retrieved_catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7",
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        },
+        "provenance": {
+          "schema_version": "1.0",
+          "task_id": "benchmark:local_nlp:L10:ev:reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial",
+          "clause_id": "L10",
+          "recorded_at": "2026-07-15T18:26:26.048576+00:00",
+          "request_hash": "5a7eab0da48ae59a23654463163e6a37bb1dd45319c7a82c6a28421a764c780c",
+          "response_schema_hash": "1aa5408378d62ae1f07a9b504da3f952f2411354aeade11793b4aa64c0bf7b51",
+          "evidence_packet_hash": "8b9c381c70442c33cab201363299305696fa420b04fac48b258c4fc24054637f",
+          "retrieval_context_hash": "1276deef4cfcef3f3048bbb7d3dfb85a9fb28ad2cae0584465704280a106a9a7",
+          "catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7",
+          "reference": "GIGW 3.0 Lifecycle Guideline 10",
+          "candidate_hash": "7644d862f1f1dbe6125dffe418682efa428e06cb83afbe4c1289e80909928396"
         }
       }
     ],
@@ -2197,6 +2207,8 @@
     "quality_passed": true,
     "adapter_gate_passed": true,
     "benchmark_pass_rate": 1.0,
+    "adapter_error_count": 0,
+    "total_cases": 27,
     "failed_case_ids": []
   }
 }

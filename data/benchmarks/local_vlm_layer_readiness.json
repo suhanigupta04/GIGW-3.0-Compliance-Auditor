@@ -1,24 +1,8 @@
 {
   "schema_version": "1.0",
   "layer_id": "vlm_judgement",
-  "ready_for_scoring": false,
-  "violations": [
-    "adapter_gate: pass_rate 0.0769 below required 1.0000",
-    "adapter_gate: failed_cases 12 exceeds allowed 0",
-    "adapter_gate: evidence_citation_error count 12 exceeds allowed 0",
-    "adapter_gate: status_error count 24 exceeds allowed 0",
-    "adapter_gate: A01 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A02 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A03 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A04 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A05 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A06 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A12 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: A16 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: Q01 pass_rate 0.5000 below required 1.0000",
-    "adapter_gate: Q02 pass_rate 0.0000 below required 1.0000",
-    "adapter_gate: Q23 pass_rate 0.0000 below required 1.0000"
-  ],
+  "ready_for_scoring": true,
+  "violations": [],
   "policy": {
     "layer_id": "vlm_judgement",
     "required_methods": [
@@ -196,24 +180,8 @@
     }
   },
   "adapter_gate": {
-    "passed": false,
-    "violations": [
-      "pass_rate 0.0769 below required 1.0000",
-      "failed_cases 12 exceeds allowed 0",
-      "evidence_citation_error count 12 exceeds allowed 0",
-      "status_error count 24 exceeds allowed 0",
-      "A01 pass_rate 0.0000 below required 1.0000",
-      "A02 pass_rate 0.0000 below required 1.0000",
-      "A03 pass_rate 0.0000 below required 1.0000",
-      "A04 pass_rate 0.0000 below required 1.0000",
-      "A05 pass_rate 0.0000 below required 1.0000",
-      "A06 pass_rate 0.0000 below required 1.0000",
-      "A12 pass_rate 0.0000 below required 1.0000",
-      "A16 pass_rate 0.0000 below required 1.0000",
-      "Q01 pass_rate 0.5000 below required 1.0000",
-      "Q02 pass_rate 0.0000 below required 1.0000",
-      "Q23 pass_rate 0.0000 below required 1.0000"
-    ],
+    "passed": true,
+    "violations": [],
     "config": {
       "min_pass_rate": 1.0,
       "max_failed_cases": 0,

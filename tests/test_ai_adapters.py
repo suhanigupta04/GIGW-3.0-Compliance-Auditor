@@ -7,6 +7,7 @@ from app.ai.adapters import (
     OllamaJsonAIAdapter,
     OllamaVisionJsonAIAdapter,
 )
+from app.ai.local_visual import LocalVisualEvidenceAdapter
 from app.core.config import AppSettings
 
 
@@ -283,3 +284,31 @@ def test_ollama_vision_json_adapter_abstains_when_visual_image_is_missing(monkey
     assert candidate["status"] == "abstain"
     assert candidate["visual_input_ids"] == []
     assert "no bounded screenshot image was available" in candidate["reasoning_summary"]
+
+
+def test_local_visual_adapter_records_screenshot_observation() -> None:
+    task = _visual_task("data/audit_artifacts/run/screenshots/home.png")
+
+    candidate = LocalVisualEvidenceAdapter().generate(task)
+
+    assert candidate["status"] == "partial"
+    assert candidate["evidence_ids"] == ["ev_1"]
+    assert candidate["visual_input_ids"] == ["vlm_input_001"]
+    assert candidate["adapter_id"] == "local_visual/screenshot_evidence_mapping"
+
+
+def test_local_visual_adapter_emits_authorized_direct_visual_failure() -> None:
+    task = {
+        **_visual_task("data/benchmarks/visual_assets/a12_colour_only_fail.png"),
+        "task_id": "ai_task_a12",
+        "clause_id": "A12",
+        "reference": "GIGW 3.0 Accessibility Guideline 12",
+        "allowed_output_statuses": ["abstain", "partial", "fail"],
+        "allowed_final_statuses": ["fail"],
+        "final_judgement_allowed": True,
+    }
+
+    candidate = LocalVisualEvidenceAdapter().generate(task)
+
+    assert candidate["status"] == "fail"
+    assert candidate["visual_input_ids"] == ["vlm_input_001"]

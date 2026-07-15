@@ -2,7 +2,10 @@ from pathlib import Path
 
 from app.accessibility.browser_evidence import build_clause_targeted_browser_evidence
 from app.ai.factory import build_ai_adapter_from_settings
+from app.ai.benchmark_readiness import load_configured_ai_layer_readiness
 from app.core.config import AppSettings
+from app.core.config import get_settings
+from app.evidence.vlm_manifest import build_vlm_screenshot_manifest
 from app.engine.processing_engine import run_processing_engine
 
 
@@ -261,6 +264,66 @@ def test_processing_engine_merges_benchmark_ready_local_engine_findings() -> Non
         finding.get("metadata", {}).get("ai_task_id")
         for finding in outputs["engine_assessment"]["accepted_findings"]
     )
+
+
+def test_processing_engine_executes_benchmark_ready_visual_layer_when_screenshots_exist() -> None:
+    audit_result = _audit_result()
+    audit_result["rendered_pages"] = [
+        {
+            "status": "completed",
+            "requested_url": "https://example.gov.in/",
+            "final_url": "https://example.gov.in/",
+            "screenshot_path": "data/benchmarks/visual_assets/q01_identity_present.png",
+            "viewport_name": "desktop",
+            "viewport": {"width": 960, "height": 540},
+            "text_sample": "Example Government Portal Ministry of Example",
+            "title": "Example Government Portal",
+            "language": "en",
+            "images": [{"src": "/logo.png", "alt": "Government of India logo"}],
+            "rendered_signals": {
+                "visual_identity_candidates": [
+                    {"src": "/logo.png", "alt": "Government of India logo", "score": 1}
+                ]
+            },
+        }
+    ]
+    audit_result["render_target_manifest"] = {
+        "targets": [{"url": "https://example.gov.in/", "page_types": ["homepage"]}]
+    }
+    audit_result["vlm_screenshot_manifest"] = build_vlm_screenshot_manifest(
+        audit_result["rendered_pages"],
+        audit_result["render_target_manifest"],
+    )
+
+    outputs = run_processing_engine(
+        audit_result,
+        audit_mode="readiness",
+        ai_adapter=build_ai_adapter_from_settings(get_settings()),
+        benchmark_readiness=load_configured_ai_layer_readiness(),
+    )
+
+    vlm_findings = [
+        finding
+        for finding in outputs["ai_execution"]["accepted_findings"]
+        if finding.get("method") == "vlm"
+    ]
+
+    assert outputs["ai_layer_readiness"]["layers"]["vlm_judgement"]["ready_for_scoring"] is True
+    assert outputs["ai_scoring_gate"]["scoring_accepted_ai_finding_count"] >= len(vlm_findings)
+    assert len(vlm_findings) == 11
+    assert set(outputs["ai_finding_merge"]["merged_clause_ids"]) >= {
+        "Q01",
+        "Q02",
+        "Q23",
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A12",
+        "A16",
+    }
 
 
 def test_processing_engine_accepts_complete_scope_responsive_browser_findings() -> None:

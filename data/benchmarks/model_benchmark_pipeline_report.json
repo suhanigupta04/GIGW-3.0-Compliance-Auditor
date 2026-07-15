@@ -8,17 +8,16 @@
     "report": "data\\benchmarks\\model_layer_readiness_summary.json",
     "summary": {
       "layer_count": 6,
-      "ready_layer_count": 5,
+      "ready_layer_count": 6,
       "ready_layer_ids": [
         "rag_mapping",
         "nlp_judgement",
+        "vlm_judgement",
         "browser_judgement",
         "accessibility_mapping",
         "document_judgement"
       ],
-      "blocked_layer_ids": [
-        "vlm_judgement"
-      ]
+      "blocked_layer_ids": []
     }
   },
   "stages": {
@@ -33,6 +32,8 @@
           "quality_passed": true,
           "adapter_gate_passed": true,
           "benchmark_pass_rate": 1.0,
+          "adapter_error_count": 0,
+          "total_cases": 27,
           "failed_case_ids": []
         },
         "local_rag": {
@@ -41,6 +42,8 @@
           "quality_passed": true,
           "adapter_gate_passed": true,
           "benchmark_pass_rate": 1.0,
+          "adapter_error_count": 0,
+          "total_cases": 27,
           "failed_case_ids": []
         },
         "default_layer_readiness": {
@@ -76,6 +79,8 @@
           "quality_passed": true,
           "adapter_gate_passed": true,
           "benchmark_pass_rate": 1.0,
+          "adapter_error_count": 0,
+          "total_cases": 12,
           "failed_case_ids": []
         },
         "accessibility_ready_for_scoring": true,
@@ -98,6 +103,8 @@
           "quality_passed": true,
           "adapter_gate_passed": true,
           "benchmark_pass_rate": 1.0,
+          "adapter_error_count": 0,
+          "total_cases": 29,
           "failed_case_ids": []
         },
         "browser_ready_for_scoring": true,
@@ -120,6 +127,8 @@
           "quality_passed": true,
           "adapter_gate_passed": true,
           "benchmark_pass_rate": 1.0,
+          "adapter_error_count": 0,
+          "total_cases": 11,
           "failed_case_ids": []
         },
         "document_ready_for_scoring": true,
@@ -127,8 +136,8 @@
       }
     },
     "vlm_adapter": {
-      "status": "blocked",
-      "adapter_id": "local_engine/evidence_bound_deterministic_layers",
+      "status": "passed",
+      "adapter_id": "local_visual/screenshot_evidence_mapping",
       "reports": {
         "model_preflight": "data\\benchmarks\\local_vlm_model_preflight_report.json",
         "visual_packaging": "data\\benchmarks\\local_vlm_visual_packaging_report.json",
@@ -138,49 +147,23 @@
       },
       "results": {
         "model_preflight_ready": true,
-        "model_preflight_kind": "local_builtin",
+        "model_preflight_kind": "provided_test_adapter",
         "model_preflight_errors": [],
+        "preflight_blocked_execution": false,
         "visual_packaging_passed": true,
-        "suite_passed": false,
+        "suite_passed": true,
         "adapter_summary": {
           "contract_valid": true,
           "coverage_passed": true,
           "quality_passed": true,
-          "adapter_gate_passed": false,
-          "benchmark_pass_rate": 0.0769,
-          "failed_case_ids": [
-            "reviewed:benchmark:local_vlm:Q01:identity_present",
-            "reviewed:benchmark:local_vlm:Q02:owner_present",
-            "reviewed:benchmark:local_vlm:Q23:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A01:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A02:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A03:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A04:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A05:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A06:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A12:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A16:partial_visual_evidence",
-            "reviewed:benchmark:local_vlm:A12:colour_only_fail"
-          ]
+          "adapter_gate_passed": true,
+          "benchmark_pass_rate": 1.0,
+          "adapter_error_count": 0,
+          "total_cases": 13,
+          "failed_case_ids": []
         },
-        "vlm_ready_for_scoring": false,
-        "vlm_readiness_violations": [
-          "adapter_gate: pass_rate 0.0769 below required 1.0000",
-          "adapter_gate: failed_cases 12 exceeds allowed 0",
-          "adapter_gate: evidence_citation_error count 12 exceeds allowed 0",
-          "adapter_gate: status_error count 24 exceeds allowed 0",
-          "adapter_gate: A01 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A02 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A03 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A04 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A05 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A06 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A12 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: A16 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: Q01 pass_rate 0.5000 below required 1.0000",
-          "adapter_gate: Q02 pass_rate 0.0000 below required 1.0000",
-          "adapter_gate: Q23 pass_rate 0.0000 below required 1.0000"
-        ]
+        "vlm_ready_for_scoring": true,
+        "vlm_readiness_violations": []
       }
     }
   },

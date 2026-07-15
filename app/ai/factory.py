@@ -13,6 +13,7 @@ from app.ai.local_browser import LocalBrowserJudgementAdapter
 from app.ai.local_document import LocalDocumentJudgementAdapter
 from app.ai.local_nlp import LocalNLPBoundedAdapter
 from app.ai.local_rag import LocalRAGBoundedAdapter
+from app.ai.local_visual import LocalVisualEvidenceAdapter
 from app.core.config import AppSettings, get_settings
 
 
@@ -24,6 +25,7 @@ def build_ai_adapter_from_settings(settings: AppSettings | None = None) -> AIAda
         return LayeredAIAdapter(
             routes={
                 "nlp": LocalRAGBoundedAdapter(),
+                "vlm": LocalVisualEvidenceAdapter(),
                 "accessibility_engine": LocalAccessibilityMappingAdapter(),
                 "browser_automation": LocalBrowserJudgementAdapter(),
                 "backend_audit": LocalDocumentJudgementAdapter(),
@@ -40,6 +42,8 @@ def build_ai_adapter_from_settings(settings: AppSettings | None = None) -> AIAda
         return LocalBrowserJudgementAdapter()
     if settings.ai_adapter == "local_document":
         return LocalDocumentJudgementAdapter()
+    if settings.ai_adapter == "local_vlm":
+        return LocalVisualEvidenceAdapter()
     if settings.ai_adapter == "http_json":
         return HttpJsonAIAdapter(
             endpoint_url=str(settings.ai_endpoint_url),

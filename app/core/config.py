@@ -199,6 +199,7 @@ def get_settings() -> AppSettings:
         "local_accessibility",
         "local_browser",
         "local_document",
+        "local_vlm",
         "local_nlp",
         "local_rag",
         "ollama_json",

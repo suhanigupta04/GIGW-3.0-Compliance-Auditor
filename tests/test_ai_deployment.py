@@ -81,11 +81,12 @@ def test_layered_local_routes_all_local_layers_and_vlm_without_claiming_benchmar
     ]
 
 
-def test_local_engine_routes_benchmarked_deterministic_layers_without_vlm() -> None:
+def test_local_engine_routes_all_benchmarked_deterministic_layers() -> None:
     status = build_ai_model_deployment_status(
         benchmark_readiness=_readiness(
             "rag_mapping",
             "nlp_judgement",
+            "vlm_judgement",
             "browser_judgement",
             "accessibility_mapping",
             "document_judgement",
@@ -97,19 +98,20 @@ def test_local_engine_routes_benchmarked_deterministic_layers_without_vlm() -> N
     assert status["configured_layer_ids"] == [
         "rag_mapping",
         "nlp_judgement",
+        "vlm_judgement",
         "browser_judgement",
         "accessibility_mapping",
         "document_judgement",
     ]
-    assert status["summary"]["ready_layer_count"] == 5
+    assert status["summary"]["ready_layer_count"] == 6
     assert status["layers"]["rag_mapping"]["ready_for_scoring"] is True
     assert status["layers"]["nlp_judgement"]["ready_for_scoring"] is True
+    assert status["layers"]["vlm_judgement"]["route_configured"] is True
+    assert status["layers"]["vlm_judgement"]["visual_capable"] is True
+    assert status["layers"]["vlm_judgement"]["ready_for_scoring"] is True
     assert status["layers"]["browser_judgement"]["ready_for_scoring"] is True
     assert status["layers"]["accessibility_mapping"]["ready_for_scoring"] is True
     assert status["layers"]["document_judgement"]["ready_for_scoring"] is True
-    assert status["layers"]["vlm_judgement"]["route_configured"] is False
-    assert status["layers"]["vlm_judgement"]["ready_for_scoring"] is False
-    assert "model_route_not_configured" in status["layers"]["vlm_judgement"]["blocking_reasons"]
 
 
 def test_layer_becomes_scoring_ready_only_when_route_and_benchmark_gate_both_pass() -> None:

@@ -285,6 +285,10 @@ def run_processing_engine(
         outputs["ai_scoring_gate"],
         outputs["ai_scoring_gate_validation"],
     )
+    outputs["findings"], outputs["post_ai_plan_finalization"] = finalize_findings_from_execution_plan(
+        outputs["findings"],
+        outputs["execution_plan"],
+    )
     outputs["findings"], outputs["confidence_ceiling_adjustments"] = (
         _apply_execution_plan_confidence_ceilings(
             outputs["findings"],

@@ -10,6 +10,7 @@ from app.ai.local_browser import LocalBrowserJudgementAdapter
 from app.ai.local_document import LocalDocumentJudgementAdapter
 from app.ai.local_nlp import LocalNLPBoundedAdapter
 from app.ai.local_rag import LocalRAGBoundedAdapter
+from app.ai.local_visual import LocalVisualEvidenceAdapter
 from app.core.config import get_settings, reset_settings_cache
 from app.crawler.link_checker import LinkCheckConfig
 from app.crawler.site_crawler import CrawlConfig
@@ -74,6 +75,7 @@ def test_settings_defaults_point_inside_project(monkeypatch) -> None:
         "backend_audit",
         "browser_automation",
         "nlp",
+        "vlm",
     ]
 
 
@@ -173,7 +175,21 @@ def test_ai_local_engine_adapter_routes_default_deterministic_layers(monkeypatch
         "backend_audit",
         "browser_automation",
         "nlp",
+        "vlm",
     ]
+
+    reset_settings_cache()
+
+
+def test_ai_local_vlm_adapter_can_be_selected(monkeypatch) -> None:
+    reset_settings_cache()
+    monkeypatch.setenv("GIGW_AUDITOR_AI_ADAPTER", "local_vlm")
+
+    settings = get_settings()
+    adapter = build_ai_adapter_from_settings(settings)
+
+    assert settings.ai_adapter == "local_vlm"
+    assert isinstance(adapter, LocalVisualEvidenceAdapter)
 
     reset_settings_cache()
 

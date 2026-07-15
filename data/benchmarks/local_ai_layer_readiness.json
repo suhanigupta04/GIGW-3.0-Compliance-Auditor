@@ -41,31 +41,31 @@
           "total_cases": 27,
           "clause_counts": {
             "A09": 2,
-            "A30": 3,
+            "A30": 2,
             "A32": 1,
             "A39": 1,
             "A43": 1,
             "A44": 1,
             "A46": 1,
             "L01": 1,
-            "L08": 3,
+            "L08": 2,
             "L09": 1,
-            "L10": 1,
+            "L10": 2,
             "Q03": 1,
             "Q06": 1,
             "Q07": 1,
             "Q08": 1,
             "Q09": 2,
-            "Q10": 1,
+            "Q10": 2,
             "Q14": 1,
             "Q18": 1,
             "Q24": 1,
             "Q25": 1
           },
           "domain_counts": {
-            "accessibility": 10,
+            "accessibility": 9,
             "lifecycle": 6,
-            "quality": 11
+            "quality": 12
           },
           "method_counts": {
             "nlp": 27
@@ -75,82 +75,82 @@
             "rag_mapping": 27
           },
           "expected_status_counts": {
-            "abstain": 3,
-            "fail": 3,
-            "partial": 21
+            "abstain": 2,
+            "fail": 2,
+            "partial": 23
           },
           "review_status_counts": {
             "reviewed": 27
           },
           "cases_by_clause": {
             "A09": [
-              "reviewed:benchmark:local_nlp:A09:fail",
-              "reviewed:benchmark:local_nlp:A09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
             "A30": [
-              "reviewed:benchmark:local_nlp:A30:abstain",
-              "reviewed:benchmark:local_nlp:A30:fail",
-              "reviewed:benchmark:local_nlp:A30:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
             "A32": [
-              "reviewed:benchmark:local_nlp:A32:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "A39": [
-              "reviewed:benchmark:local_nlp:A39:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "A43": [
-              "reviewed:benchmark:local_nlp:A43:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "A44": [
-              "reviewed:benchmark:local_nlp:A44:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "A46": [
-              "reviewed:benchmark:local_nlp:A46:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "L01": [
-              "reviewed:benchmark:local_nlp:L01:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "L08": [
-              "reviewed:benchmark:local_nlp:L08:abstain",
-              "reviewed:benchmark:local_nlp:L08:fail",
-              "reviewed:benchmark:local_nlp:L08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
             "L09": [
-              "reviewed:benchmark:local_nlp:L09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
             "L10": [
-              "reviewed:benchmark:local_nlp:L10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
             ],
             "Q03": [
-              "reviewed:benchmark:local_nlp:Q03:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "Q06": [
-              "reviewed:benchmark:local_nlp:Q06:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "Q07": [
-              "reviewed:benchmark:local_nlp:Q07:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "Q08": [
-              "reviewed:benchmark:local_nlp:Q08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "Q09": [
-              "reviewed:benchmark:local_nlp:Q09:abstain",
-              "reviewed:benchmark:local_nlp:Q09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "Q10": [
-              "reviewed:benchmark:local_nlp:Q10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "Q14": [
-              "reviewed:benchmark:local_nlp:Q14:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "Q18": [
-              "reviewed:benchmark:local_nlp:Q18:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "Q24": [
-              "reviewed:benchmark:local_nlp:Q24:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "Q25": [
-              "reviewed:benchmark:local_nlp:Q25:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ]
           }
         },
@@ -279,31 +279,31 @@
           "total_cases": 27,
           "clause_counts": {
             "A09": 2,
-            "A30": 3,
+            "A30": 2,
             "A32": 1,
             "A39": 1,
             "A43": 1,
             "A44": 1,
             "A46": 1,
             "L01": 1,
-            "L08": 3,
+            "L08": 2,
             "L09": 1,
-            "L10": 1,
+            "L10": 2,
             "Q03": 1,
             "Q06": 1,
             "Q07": 1,
             "Q08": 1,
             "Q09": 2,
-            "Q10": 1,
+            "Q10": 2,
             "Q14": 1,
             "Q18": 1,
             "Q24": 1,
             "Q25": 1
           },
           "domain_counts": {
-            "accessibility": 10,
+            "accessibility": 9,
             "lifecycle": 6,
-            "quality": 11
+            "quality": 12
           },
           "method_counts": {
             "nlp": 27
@@ -313,82 +313,82 @@
             "rag_mapping": 27
           },
           "expected_status_counts": {
-            "abstain": 3,
-            "fail": 3,
-            "partial": 21
+            "abstain": 2,
+            "fail": 2,
+            "partial": 23
           },
           "review_status_counts": {
             "reviewed": 27
           },
           "cases_by_clause": {
             "A09": [
-              "reviewed:benchmark:local_nlp:A09:fail",
-              "reviewed:benchmark:local_nlp:A09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
             "A30": [
-              "reviewed:benchmark:local_nlp:A30:abstain",
-              "reviewed:benchmark:local_nlp:A30:fail",
-              "reviewed:benchmark:local_nlp:A30:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
             "A32": [
-              "reviewed:benchmark:local_nlp:A32:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "A39": [
-              "reviewed:benchmark:local_nlp:A39:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "A43": [
-              "reviewed:benchmark:local_nlp:A43:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "A44": [
-              "reviewed:benchmark:local_nlp:A44:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "A46": [
-              "reviewed:benchmark:local_nlp:A46:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "L01": [
-              "reviewed:benchmark:local_nlp:L01:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "L08": [
-              "reviewed:benchmark:local_nlp:L08:abstain",
-              "reviewed:benchmark:local_nlp:L08:fail",
-              "reviewed:benchmark:local_nlp:L08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
             "L09": [
-              "reviewed:benchmark:local_nlp:L09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
             "L10": [
-              "reviewed:benchmark:local_nlp:L10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
             ],
             "Q03": [
-              "reviewed:benchmark:local_nlp:Q03:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "Q06": [
-              "reviewed:benchmark:local_nlp:Q06:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "Q07": [
-              "reviewed:benchmark:local_nlp:Q07:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "Q08": [
-              "reviewed:benchmark:local_nlp:Q08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "Q09": [
-              "reviewed:benchmark:local_nlp:Q09:abstain",
-              "reviewed:benchmark:local_nlp:Q09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "Q10": [
-              "reviewed:benchmark:local_nlp:Q10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "Q14": [
-              "reviewed:benchmark:local_nlp:Q14:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "Q18": [
-              "reviewed:benchmark:local_nlp:Q18:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "Q24": [
-              "reviewed:benchmark:local_nlp:Q24:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "Q25": [
-              "reviewed:benchmark:local_nlp:Q25:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ]
           }
         },
@@ -562,31 +562,31 @@
           "total_cases": 27,
           "clause_counts": {
             "A09": 2,
-            "A30": 3,
+            "A30": 2,
             "A32": 1,
             "A39": 1,
             "A43": 1,
             "A44": 1,
             "A46": 1,
             "L01": 1,
-            "L08": 3,
+            "L08": 2,
             "L09": 1,
-            "L10": 1,
+            "L10": 2,
             "Q03": 1,
             "Q06": 1,
             "Q07": 1,
             "Q08": 1,
             "Q09": 2,
-            "Q10": 1,
+            "Q10": 2,
             "Q14": 1,
             "Q18": 1,
             "Q24": 1,
             "Q25": 1
           },
           "domain_counts": {
-            "accessibility": 10,
+            "accessibility": 9,
             "lifecycle": 6,
-            "quality": 11
+            "quality": 12
           },
           "method_counts": {
             "nlp": 27
@@ -596,82 +596,82 @@
             "rag_mapping": 27
           },
           "expected_status_counts": {
-            "abstain": 3,
-            "fail": 3,
-            "partial": 21
+            "abstain": 2,
+            "fail": 2,
+            "partial": 23
           },
           "review_status_counts": {
             "reviewed": 27
           },
           "cases_by_clause": {
             "A09": [
-              "reviewed:benchmark:local_nlp:A09:fail",
-              "reviewed:benchmark:local_nlp:A09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
             "A30": [
-              "reviewed:benchmark:local_nlp:A30:abstain",
-              "reviewed:benchmark:local_nlp:A30:fail",
-              "reviewed:benchmark:local_nlp:A30:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
             "A32": [
-              "reviewed:benchmark:local_nlp:A32:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "A39": [
-              "reviewed:benchmark:local_nlp:A39:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "A43": [
-              "reviewed:benchmark:local_nlp:A43:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "A44": [
-              "reviewed:benchmark:local_nlp:A44:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "A46": [
-              "reviewed:benchmark:local_nlp:A46:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "L01": [
-              "reviewed:benchmark:local_nlp:L01:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "L08": [
-              "reviewed:benchmark:local_nlp:L08:abstain",
-              "reviewed:benchmark:local_nlp:L08:fail",
-              "reviewed:benchmark:local_nlp:L08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
             "L09": [
-              "reviewed:benchmark:local_nlp:L09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
             "L10": [
-              "reviewed:benchmark:local_nlp:L10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
             ],
             "Q03": [
-              "reviewed:benchmark:local_nlp:Q03:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "Q06": [
-              "reviewed:benchmark:local_nlp:Q06:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "Q07": [
-              "reviewed:benchmark:local_nlp:Q07:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "Q08": [
-              "reviewed:benchmark:local_nlp:Q08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "Q09": [
-              "reviewed:benchmark:local_nlp:Q09:abstain",
-              "reviewed:benchmark:local_nlp:Q09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "Q10": [
-              "reviewed:benchmark:local_nlp:Q10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "Q14": [
-              "reviewed:benchmark:local_nlp:Q14:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "Q18": [
-              "reviewed:benchmark:local_nlp:Q18:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "Q24": [
-              "reviewed:benchmark:local_nlp:Q24:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "Q25": [
-              "reviewed:benchmark:local_nlp:Q25:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ]
           }
         },
@@ -885,31 +885,31 @@
           "total_cases": 27,
           "clause_counts": {
             "A09": 2,
-            "A30": 3,
+            "A30": 2,
             "A32": 1,
             "A39": 1,
             "A43": 1,
             "A44": 1,
             "A46": 1,
             "L01": 1,
-            "L08": 3,
+            "L08": 2,
             "L09": 1,
-            "L10": 1,
+            "L10": 2,
             "Q03": 1,
             "Q06": 1,
             "Q07": 1,
             "Q08": 1,
             "Q09": 2,
-            "Q10": 1,
+            "Q10": 2,
             "Q14": 1,
             "Q18": 1,
             "Q24": 1,
             "Q25": 1
           },
           "domain_counts": {
-            "accessibility": 10,
+            "accessibility": 9,
             "lifecycle": 6,
-            "quality": 11
+            "quality": 12
           },
           "method_counts": {
             "nlp": 27
@@ -919,82 +919,82 @@
             "rag_mapping": 27
           },
           "expected_status_counts": {
-            "abstain": 3,
-            "fail": 3,
-            "partial": 21
+            "abstain": 2,
+            "fail": 2,
+            "partial": 23
           },
           "review_status_counts": {
             "reviewed": 27
           },
           "cases_by_clause": {
             "A09": [
-              "reviewed:benchmark:local_nlp:A09:fail",
-              "reviewed:benchmark:local_nlp:A09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
             "A30": [
-              "reviewed:benchmark:local_nlp:A30:abstain",
-              "reviewed:benchmark:local_nlp:A30:fail",
-              "reviewed:benchmark:local_nlp:A30:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
             "A32": [
-              "reviewed:benchmark:local_nlp:A32:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "A39": [
-              "reviewed:benchmark:local_nlp:A39:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "A43": [
-              "reviewed:benchmark:local_nlp:A43:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "A44": [
-              "reviewed:benchmark:local_nlp:A44:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "A46": [
-              "reviewed:benchmark:local_nlp:A46:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "L01": [
-              "reviewed:benchmark:local_nlp:L01:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "L08": [
-              "reviewed:benchmark:local_nlp:L08:abstain",
-              "reviewed:benchmark:local_nlp:L08:fail",
-              "reviewed:benchmark:local_nlp:L08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
             "L09": [
-              "reviewed:benchmark:local_nlp:L09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
             "L10": [
-              "reviewed:benchmark:local_nlp:L10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
             ],
             "Q03": [
-              "reviewed:benchmark:local_nlp:Q03:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "Q06": [
-              "reviewed:benchmark:local_nlp:Q06:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "Q07": [
-              "reviewed:benchmark:local_nlp:Q07:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "Q08": [
-              "reviewed:benchmark:local_nlp:Q08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "Q09": [
-              "reviewed:benchmark:local_nlp:Q09:abstain",
-              "reviewed:benchmark:local_nlp:Q09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "Q10": [
-              "reviewed:benchmark:local_nlp:Q10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "Q14": [
-              "reviewed:benchmark:local_nlp:Q14:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "Q18": [
-              "reviewed:benchmark:local_nlp:Q18:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "Q24": [
-              "reviewed:benchmark:local_nlp:Q24:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "Q25": [
-              "reviewed:benchmark:local_nlp:Q25:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ]
           }
         },
@@ -1173,31 +1173,31 @@
           "total_cases": 27,
           "clause_counts": {
             "A09": 2,
-            "A30": 3,
+            "A30": 2,
             "A32": 1,
             "A39": 1,
             "A43": 1,
             "A44": 1,
             "A46": 1,
             "L01": 1,
-            "L08": 3,
+            "L08": 2,
             "L09": 1,
-            "L10": 1,
+            "L10": 2,
             "Q03": 1,
             "Q06": 1,
             "Q07": 1,
             "Q08": 1,
             "Q09": 2,
-            "Q10": 1,
+            "Q10": 2,
             "Q14": 1,
             "Q18": 1,
             "Q24": 1,
             "Q25": 1
           },
           "domain_counts": {
-            "accessibility": 10,
+            "accessibility": 9,
             "lifecycle": 6,
-            "quality": 11
+            "quality": 12
           },
           "method_counts": {
             "nlp": 27
@@ -1207,82 +1207,82 @@
             "rag_mapping": 27
           },
           "expected_status_counts": {
-            "abstain": 3,
-            "fail": 3,
-            "partial": 21
+            "abstain": 2,
+            "fail": 2,
+            "partial": 23
           },
           "review_status_counts": {
             "reviewed": 27
           },
           "cases_by_clause": {
             "A09": [
-              "reviewed:benchmark:local_nlp:A09:fail",
-              "reviewed:benchmark:local_nlp:A09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
             "A30": [
-              "reviewed:benchmark:local_nlp:A30:abstain",
-              "reviewed:benchmark:local_nlp:A30:fail",
-              "reviewed:benchmark:local_nlp:A30:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
             "A32": [
-              "reviewed:benchmark:local_nlp:A32:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "A39": [
-              "reviewed:benchmark:local_nlp:A39:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "A43": [
-              "reviewed:benchmark:local_nlp:A43:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "A44": [
-              "reviewed:benchmark:local_nlp:A44:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "A46": [
-              "reviewed:benchmark:local_nlp:A46:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "L01": [
-              "reviewed:benchmark:local_nlp:L01:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "L08": [
-              "reviewed:benchmark:local_nlp:L08:abstain",
-              "reviewed:benchmark:local_nlp:L08:fail",
-              "reviewed:benchmark:local_nlp:L08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
             "L09": [
-              "reviewed:benchmark:local_nlp:L09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
             "L10": [
-              "reviewed:benchmark:local_nlp:L10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
             ],
             "Q03": [
-              "reviewed:benchmark:local_nlp:Q03:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "Q06": [
-              "reviewed:benchmark:local_nlp:Q06:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "Q07": [
-              "reviewed:benchmark:local_nlp:Q07:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "Q08": [
-              "reviewed:benchmark:local_nlp:Q08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "Q09": [
-              "reviewed:benchmark:local_nlp:Q09:abstain",
-              "reviewed:benchmark:local_nlp:Q09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "Q10": [
-              "reviewed:benchmark:local_nlp:Q10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "Q14": [
-              "reviewed:benchmark:local_nlp:Q14:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "Q18": [
-              "reviewed:benchmark:local_nlp:Q18:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "Q24": [
-              "reviewed:benchmark:local_nlp:Q24:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "Q25": [
-              "reviewed:benchmark:local_nlp:Q25:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ]
           }
         },
@@ -1441,31 +1441,31 @@
           "total_cases": 27,
           "clause_counts": {
             "A09": 2,
-            "A30": 3,
+            "A30": 2,
             "A32": 1,
             "A39": 1,
             "A43": 1,
             "A44": 1,
             "A46": 1,
             "L01": 1,
-            "L08": 3,
+            "L08": 2,
             "L09": 1,
-            "L10": 1,
+            "L10": 2,
             "Q03": 1,
             "Q06": 1,
             "Q07": 1,
             "Q08": 1,
             "Q09": 2,
-            "Q10": 1,
+            "Q10": 2,
             "Q14": 1,
             "Q18": 1,
             "Q24": 1,
             "Q25": 1
           },
           "domain_counts": {
-            "accessibility": 10,
+            "accessibility": 9,
             "lifecycle": 6,
-            "quality": 11
+            "quality": 12
           },
           "method_counts": {
             "nlp": 27
@@ -1475,82 +1475,82 @@
             "rag_mapping": 27
           },
           "expected_status_counts": {
-            "abstain": 3,
-            "fail": 3,
-            "partial": 21
+            "abstain": 2,
+            "fail": 2,
+            "partial": 23
           },
           "review_status_counts": {
             "reviewed": 27
           },
           "cases_by_clause": {
             "A09": [
-              "reviewed:benchmark:local_nlp:A09:fail",
-              "reviewed:benchmark:local_nlp:A09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:final_fail_colour_instruction",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A09:positive"
             ],
             "A30": [
-              "reviewed:benchmark:local_nlp:A30:abstain",
-              "reviewed:benchmark:local_nlp:A30:fail",
-              "reviewed:benchmark:local_nlp:A30:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:final_fail_generic_link",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A30:positive"
             ],
             "A32": [
-              "reviewed:benchmark:local_nlp:A32:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A32:positive"
             ],
             "A39": [
-              "reviewed:benchmark:local_nlp:A39:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A39:positive"
             ],
             "A43": [
-              "reviewed:benchmark:local_nlp:A43:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A43:positive"
             ],
             "A44": [
-              "reviewed:benchmark:local_nlp:A44:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A44:positive"
             ],
             "A46": [
-              "reviewed:benchmark:local_nlp:A46:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:A46:positive"
             ],
             "L01": [
-              "reviewed:benchmark:local_nlp:L01:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L01:positive"
             ],
             "L08": [
-              "reviewed:benchmark:local_nlp:L08:abstain",
-              "reviewed:benchmark:local_nlp:L08:fail",
-              "reviewed:benchmark:local_nlp:L08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:issue_partial",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L08:positive"
             ],
             "L09": [
-              "reviewed:benchmark:local_nlp:L09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L09:positive"
             ],
             "L10": [
-              "reviewed:benchmark:local_nlp:L10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:positive",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:L10:unicode_partial"
             ],
             "Q03": [
-              "reviewed:benchmark:local_nlp:Q03:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q03:positive"
             ],
             "Q06": [
-              "reviewed:benchmark:local_nlp:Q06:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q06:positive"
             ],
             "Q07": [
-              "reviewed:benchmark:local_nlp:Q07:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q07:positive"
             ],
             "Q08": [
-              "reviewed:benchmark:local_nlp:Q08:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q08:positive"
             ],
             "Q09": [
-              "reviewed:benchmark:local_nlp:Q09:abstain",
-              "reviewed:benchmark:local_nlp:Q09:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q09:positive"
             ],
             "Q10": [
-              "reviewed:benchmark:local_nlp:Q10:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:abstain_no_match",
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q10:positive"
             ],
             "Q14": [
-              "reviewed:benchmark:local_nlp:Q14:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q14:positive"
             ],
             "Q18": [
-              "reviewed:benchmark:local_nlp:Q18:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q18:positive"
             ],
             "Q24": [
-              "reviewed:benchmark:local_nlp:Q24:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q24:positive"
             ],
             "Q25": [
-              "reviewed:benchmark:local_nlp:Q25:positive"
+              "reviewed:local_nlp_rag_reviewed_regression_v1:Q25:positive"
             ]
           }
         },

@@ -3057,3 +3057,37 @@ $env:GIGW_AUDITOR_AI_ENDPOINT_URL = "http://127.0.0.1:11434"
   - local RAG/NLP/benchmark tests: `37` passing;
   - foundation/planner/accessibility tests: `101` passing;
   - full project regression: `767` passing.
+
+## 15 July 2026 - AI/VLM Engine Wiring And Benchmark-Ready Visual Layer
+
+- Added a local visual evidence adapter for VLM-designated clauses:
+  - consumes rendered screenshot inputs and evidence IDs;
+  - emits validated visual observations through the same AI candidate contract;
+  - emits direct visual failures only when the task explicitly allows final fail
+    judgement;
+  - abstains when screenshot evidence is present but insufficient for the visual
+    clause.
+- Wired the default local engine across all six AI layers:
+  - RAG mapping;
+  - NLP judgement;
+  - VLM/screenshot evidence mapping;
+  - rendered-browser judgement;
+  - accessibility-engine mapping;
+  - document/backend evidence mapping.
+- Regenerated local benchmark/readiness artifacts:
+  - VLM benchmark suite now passes with the local visual adapter;
+  - consolidated model-layer readiness now reports all six AI layers ready for
+    gated scoring;
+  - the deployment summary still distinguishes benchmark-ready local adapters
+    from live external model deployment.
+- Strengthened the processing engine:
+  - accepted AI outputs are merged through the same scoring gate;
+  - a post-AI execution-plan finalization pass now runs before final engine
+    assessment;
+  - no AI output bypasses evidence, reference, confidence or execution-plan
+    validation.
+- Added regression coverage proving that rendered screenshot evidence triggers
+  VLM-layer task execution and merging.
+- Validation:
+  - focused AI/engine/report tests: `67` passing;
+  - full project regression: `771` passing.

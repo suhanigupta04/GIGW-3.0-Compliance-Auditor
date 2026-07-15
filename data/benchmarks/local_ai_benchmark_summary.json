@@ -16,6 +16,8 @@
       "quality_passed": true,
       "adapter_gate_passed": true,
       "benchmark_pass_rate": 1.0,
+      "adapter_error_count": 0,
+      "total_cases": 27,
       "failed_case_ids": []
     },
     "local_rag": {
@@ -24,6 +26,8 @@
       "quality_passed": true,
       "adapter_gate_passed": true,
       "benchmark_pass_rate": 1.0,
+      "adapter_error_count": 0,
+      "total_cases": 27,
       "failed_case_ids": []
     },
     "default_layer_readiness": {

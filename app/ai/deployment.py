@@ -125,6 +125,14 @@ def build_configured_ai_model_routes(
                 local_builtin=True,
                 route_note="Default local engine route: bounded text judgement.",
             ),
+            "vlm_judgement": _route(
+                "vlm_judgement",
+                adapter,
+                settings,
+                local_builtin=True,
+                visual_capable=True,
+                route_note="Default local engine route: screenshot evidence mapping.",
+            ),
             "browser_judgement": _route(
                 "browser_judgement",
                 adapter,
@@ -189,6 +197,18 @@ def build_configured_ai_model_routes(
                 settings,
                 local_builtin=True,
                 route_note="Local deterministic backend/document evidence mapping.",
+            ),
+        }
+
+    if adapter == "local_vlm":
+        return {
+            "vlm_judgement": _route(
+                "vlm_judgement",
+                adapter,
+                settings,
+                local_builtin=True,
+                visual_capable=True,
+                route_note="Local deterministic screenshot evidence mapping.",
             ),
         }
 

@@ -48,6 +48,7 @@ from app.ai.local_nlp import (
     validate_local_nlp_profiles,
 )
 from app.ai.local_rag import LocalRAGBoundedAdapter
+from app.ai.local_visual import LocalVisualEvidenceAdapter
 from app.ai.prompting import build_model_request_payload
 from app.ai.provenance import build_ai_task_provenance, stable_json_hash
 from app.ai.retrieval import build_task_retrieval_context
@@ -69,6 +70,7 @@ __all__ = [
     "LocalNLPBoundedAdapter",
     "LocalNLPProfileValidationResult",
     "LocalRAGBoundedAdapter",
+    "LocalVisualEvidenceAdapter",
     "OllamaJsonAIAdapter",
     "OllamaVisionJsonAIAdapter",
     "StaticCandidateAIAdapter",
