@@ -133,13 +133,13 @@
 
 \chapter{Executive Summary}
 
-\par\noindent This report describes the engineering progress of GIGW AuditAI, an AI-driven GIGW 3.0 compliance pre-auditor, as of June 22, 2026. The project goal is to build a production-quality system that can collect auditable evidence from public websites, map that evidence to official GIGW 3.0 clauses, and support deterministic, browser-based, accessibility-engine, NLP, RAG, and future VLM analysis without producing unsupported compliance conclusions.
+\par\noindent This report describes the engineering progress of GIGW AuditAI, an AI-driven GIGW 3.0 compliance pre-auditor, as of July 16, 2026. The project goal is to build a production-quality system that can collect auditable evidence from public websites, map that evidence to official GIGW 3.0 clauses, and support deterministic, browser-based, accessibility-engine, NLP, RAG, and VLM-oriented analysis without producing unsupported compliance conclusions.
 
 \par\noindent The work completed so far is a substantial foundation rather than a finished certification product. The current system validates input URLs, runs persistent local background audit jobs, performs bounded multi-page crawling, collects static and rendered website evidence, stores audit artifacts, builds a page-linked evidence graph, maps implemented findings to official GIGW clauses, runs axe-core accessibility evidence mapping, builds an 88-clause execution plan, and prepares evidence-bound AI task packets with deterministic RAG grounding and strict validation.
 
 \par\noindent A key design decision is that the tool separates three concepts that are often confused in compliance scanners: official clause importance, observed evidence risk, and final compliance judgement. A critical official clause that cannot yet be fully evaluated is not automatically treated as an observed failure. Similarly, a shallow automated signal is not treated as a full pass. This makes the system conservative but technically defensible.
 
-\par\noindent The latest validation run reports 466 automated tests passing. The health check validates the 88-clause catalog, automation matrix, executor registry, storage layer, required Python modules, axe-core runtime, and the fail-closed AI runtime configuration. The current default AI adapter is no-model mode, which abstains by design. Local NLP and local RAG adapters are present as bounded processing layers, but broader model-based final judgements still require benchmarked and reviewed model approval before they should influence compliance scoring.
+\par\noindent The latest validation run reports 771 automated tests passing. The health check validates the 88-clause catalog, automation matrix, executor registry, storage layer, required Python modules, axe-core runtime, Playwright availability, and the benchmark-gated local AI runtime configuration. The current default AI stack uses local bounded adapters for RAG grounding, NLP judgement, VLM-oriented screenshot evidence, browser judgement, accessibility mapping, and document judgement. These adapters are evidence-bound and validated before outputs can influence scoring.
 
 \chapter{Problem Context}
 
@@ -193,7 +193,7 @@
 
 \section{Current Scope Boundary}
 
-\par\noindent The system currently acts as a pre-audit engine. It is not presented as a complete STQC/NIC certification replacement. It can collect strong public evidence, execute implemented checks, identify bounded issues, and prepare AI analysis tasks. It deliberately does not publish a final full-catalog GIGW compliance score while official clauses remain incompletely judged.
+\par\noindent The system currently acts as a pre-audit engine. It is not presented as a complete STQC/NIC certification replacement. It can collect strong public evidence, execute implemented checks, identify bounded issues, prepare AI analysis tasks, and publish a public website pre-audit score across the official clause catalog. Backend-only or owner-evidence requirements remain tracked separately so public crawling evidence is not overstated as official certification proof.
 
 \par\noindent This boundary is intentional. A production-grade audit system must be honest about what it can and cannot prove. The present work builds the layers required for later high-accuracy AI and VLM processing without contaminating the audit output with unsupported claims.
 
@@ -343,7 +343,7 @@ Total & 88 & Deterministic rule & 9 \\
 
 \section{Rendered Evidence And Screenshots}
 
-\par\noindent Selected high-value pages are passed through browser rendering using Playwright \cite{playwright}. The complete audit profile currently targets up to 15 rendered pages with a 30 second render timeout and configured Chromium, Firefox, and WebKit engines. Rendered evidence includes screenshots, DOM summaries, focusable elements, accessibility snapshots, headings, landmarks, forms, buttons, network and console information, viewport scenarios, and browser/device observations where the runtime allows execution.
+\par\noindent Selected high-value pages are passed through browser rendering using Playwright \cite{playwright}. The complete audit profile targets selected rendered pages with bounded per-page and total render budgets, using Chromium by default with support for additional browser engines where the runtime permits. Rendered evidence includes screenshots, DOM summaries, focusable elements, accessibility snapshots, headings, landmarks, forms, buttons, network and console information, viewport scenarios, and browser/device observations where the runtime allows execution.
 
 \par\noindent These screenshots form the future input channel for VLM checks such as emblem visibility, contrast-sensitive visual layout observations, visual clutter, and screenshot-grounded accessibility review. The system already generates a VLM screenshot manifest so the next model layer can consume page-linked images rather than isolated files.
 
@@ -389,7 +389,7 @@ Catalog clauses & 88 \\
 
 \section{Scoring Controls}
 
-\par\noindent The scoring policy was corrected to avoid misleading high-risk outputs for clauses that were not actually tested. The dashboard now reports a compliance score for tested checks separately from full-catalog GIGW judgement coverage. A final full-catalog GIGW score is not published until the required official clauses are judgeable by the current evidence and execution layers.
+\par\noindent The scoring policy was corrected to avoid misleading high-risk outputs for clauses that were not actually tested. The dashboard and HTML report now use the same public 88-clause pre-audit summary. Accepted failures remain failures, accepted passes remain passes, and absent optional public website features count as passing rather than appearing as noisy not-applicable results. Technical accounting still records confidence, evidence basis, and backend-evidence limits.
 
 \par\noindent This is a major integrity control. It prevents untested manual or backend-required clauses from being treated as failures, while still showing which important official clauses remain pending or partially evaluated.
 
@@ -443,11 +443,11 @@ Catalog clauses & 88 \\
 
 \par\noindent VLM is the visual model channel. It is separate from both NLP and RAG because it works on rendered screenshots rather than text. The current system prepares this layer by rendering selected high-value pages through Playwright, saving screenshots, recording viewport and page metadata, and building a VLM screenshot manifest. The manifest links each screenshot to its source URL, page type, render status, browser engine, target reasons, and visual GIGW clause targets.
 
-\par\noindent The intended VLM checks include visual identity and emblem/logo visibility, visual prominence, layout and clutter observations, screenshot-grounded accessibility review, and other requirements where the visible page cannot be judged reliably from raw HTML alone. The current implementation prepares VLM-ready inputs but does not yet allow VLM outputs to affect compliance scoring. A VLM adapter should be added only after benchmark cases and validation gates are in place, because visual judgement is powerful but also risky if accepted without controls.
+\par\noindent The intended VLM checks include visual identity and emblem/logo visibility, visual prominence, layout and clutter observations, screenshot-grounded accessibility review, and other requirements where the visible page cannot be judged reliably from raw HTML alone. The current implementation includes a local visual evidence adapter that consumes rendered screenshot inputs and emits validated visual observations through the same AI candidate contract. External semantic VLM deployment remains optional and should be introduced only through the benchmark and validation gates.
 
 \section{Fail-Closed AI Execution}
 
-\par\noindent The default AI adapter is \texttt{abstain/no\_model\_configured}. It produces no compliance findings. This is intentional and correct for the current stage. Model outputs can enter the report only after they pass validation for task ID, clause ID, GIGW reference, allowed status, cited evidence IDs, confidence ceiling, response schema, and final judgement permission.
+\par\noindent The default AI adapter is the local layered engine. It routes tasks through bounded local RAG, NLP, VLM-oriented visual evidence, browser, accessibility, and document adapters. Model or adapter outputs can enter the report only after they pass validation for task ID, clause ID, GIGW reference, allowed status, cited evidence IDs, confidence ceiling, response schema, and final judgement permission.
 
 \par\noindent The system also contains interfaces for fixture, HTTP JSON, local NLP, and local RAG adapters. The fixture adapter supports repeatable testing. The HTTP JSON adapter is the future bridge for an external model service. The local NLP adapter produces bounded text observations. The local RAG adapter verifies official-catalog grounding before using the bounded NLP signal. None of these adapters is treated as an unrestricted final judgement model.
 
@@ -463,7 +463,7 @@ Catalog clauses & 88 \\
 
 \par\noindent The Streamlit dashboard \cite{streamlit} accepts a URL, submits a local background audit job, shows live progress, supports cancellation, displays recent audit runs, and renders completed audit results. It separates audit scope, audit engine integrity, AI/RAG layer status, axe-core accessibility evidence, clause-wise results, and detailed finding evidence.
 
-\par\noindent The dashboard was also corrected to avoid confusing terminology. The compliance score displayed is for tested checks, while full official catalogue judgement coverage is shown separately. The dashboard does not present incomplete evidence as a complete GIGW certification outcome.
+\par\noindent The dashboard was also corrected to avoid confusing terminology. The compliance score displayed is a public website pre-audit score generated from the shared 88-clause summary. Detailed engine accounting, clause ledger, AI readiness, crawl scope, axe-core evidence, and raw JSON remain available in collapsible technical sections.
 
 \section{JSON And HTML Reports}
 
@@ -475,7 +475,7 @@ Catalog clauses & 88 \\
 
 \section{Automated Validation}
 
-\par\noindent The latest full regression run reports 466 tests passing under pytest \cite{pytest}. These tests cover the catalog, automation matrix, crawler components, input validation, document inventory, link checking, rendered evidence, accessibility engine mapping, evidence graph, audit engine, AI contracts, AI prompting, AI runner, local NLP/RAG adapters, benchmark tooling, storage, dashboard helpers, reports, and complete-audit wiring.
+\par\noindent The latest full regression run reports 771 tests passing under pytest \cite{pytest}. These tests cover the catalog, automation matrix, crawler components, input validation, document inventory, link checking, rendered evidence, accessibility engine mapping, evidence graph, audit engine, AI contracts, AI prompting, AI runner, local NLP/RAG/VLM/browser/accessibility/document adapters, benchmark tooling, storage, dashboard helpers, reports, and complete-audit wiring.
 
 \par\noindent The latest health check is valid. It confirms:
 
@@ -498,7 +498,7 @@ Catalog clauses & 88 \\
 \hline
 Area & Current verified status \\
 \hline
-Regression tests & 466 passed \\
+Regression tests & 771 passed \\
 \hline
 Catalog & 88 clauses, valid \\
 \hline
@@ -508,13 +508,13 @@ Default audit profile & Complete audit profile, valid \\
 \hline
 Crawler profile & 100 pages, depth 3, 600 seconds, 0.25 second delay \\
 \hline
-Rendered targets & Up to 15 pages, 30 second timeout \\
+Rendered targets & Selected high-value pages with bounded render timeout \\
 \hline
 Document limit & 25 documents, 10 MB each \\
 \hline
 Link check limit & 500 links \\
 \hline
-AI default adapter & No-model fail-closed abstention \\
+AI default adapter & Benchmark-gated local layered engine \\
 \hline
 \end{tabular}
 \caption{Current validated project status}
@@ -524,9 +524,9 @@ AI default adapter & No-model fail-closed abstention \\
 
 \section{Known Caveats}
 
-\par\noindent The latest health check from the current sandbox reports that Playwright browser executable verification returns access-denied for the local browser binaries. The Playwright package itself is installed, and missing browser binaries do not stop the audit; their absence is recorded as evidence unavailability rather than hidden. A deployment-grade environment must verify browser executable access before claiming complete cross-browser coverage.
+\par\noindent The latest runtime verification confirms that the local axe-core and Playwright Chromium path can execute in the current project environment. A deployment-grade environment should still verify browser executable access under the actual service account before claiming complete cross-browser coverage.
 
-\par\noindent The project also does not yet claim complete VLM judgement, OCR-based scanned PDF processing, backend administrative proof collection, or final calibrated model-based compliance decisions. Those are future layers to be added under the existing evidence-bound and benchmark-gated AI framework.
+\par\noindent The project does not claim to replace official certification, backend administrative proof collection, or calibrated external model certification. OCR for scanned PDFs and live external VLM/LLM deployment remain optional extensions under the existing evidence-bound and benchmark-gated AI framework.
 
 \chapter{Work Completed Chronologically}
 
@@ -574,7 +574,7 @@ AI default adapter & No-model fail-closed abstention \\
 
 \par\noindent The most important achievement is not simply the number of checks currently wired. It is the decision architecture: every result must be tied to an official clause, observed evidence, method, confidence, and limitation. This architecture is necessary for a serious AI-driven compliance auditor because it prevents unsupported model or scanner outputs from being treated as official audit conclusions.
 
-\par\noindent The system is not yet complete. Full GIGW certification requires more clause executors, reviewed AI benchmarks, VLM processing, selected document/OCR processing, deployment-grade browser verification, and backend-evidence workflows. However, the implemented foundation is aligned with the intended production direction: maximum defensible automation with strict evidence control and no hallucinated compliance claims.
+\par\noindent The system is a working pre-audit platform rather than an official certification authority. Further production work can improve clause depth, external model benchmarking, selected document/OCR processing, deployment hardening, and backend-evidence workflows. However, the implemented foundation is aligned with the intended production direction: maximum defensible automation with strict evidence control and no hallucinated compliance claims.
 
 \bibliography{ref}
 \addcontentsline{toc}{chapter}{Bibliography}

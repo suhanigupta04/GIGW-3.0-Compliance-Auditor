@@ -1,11 +1,17 @@
 # GIGW AuditAI
 
-GIGW AuditAI is an evidence-first GIGW 3.0 pre-audit system. It collects
-auditable public-website evidence, runs the checks that are currently
-implemented, and reports only observed results. It is not yet a complete GIGW
-compliance determination and it does not currently run a production AI model.
+GIGW AuditAI is an AI-driven GIGW 3.0 public website pre-audit system. It
+accepts a website URL, collects public evidence, maps that evidence to the
+official 88-clause GIGW catalog, runs deterministic/browser/accessibility/
+document/security/AI-assisted judgement layers, and produces JSON plus HTML
+reports with clause-linked findings.
 
-## Current Runtime
+The project is designed as a pre-audit tool, not a replacement for an official
+STQC/NIC certification process. Public evidence is scored when it is available;
+backend-only and owner-evidence requirements are tracked separately so the tool
+does not invent unsupported failures.
+
+## Runtime Pipeline
 
 ```text
 URL validation
@@ -20,31 +26,52 @@ URL validation
   -> JSON and HTML reports
 ```
 
-The official 88-clause catalog and automation matrix define the target system.
-Each current finding is linked directly to its exact catalog clause ID. Planned
-methods in the automation matrix describe intended engineering direction; they
-do not claim that those methods already run.
+## Fresh Setup
 
-The clause executor registry reports which official clauses currently have an
-executable adapter path. Executor coverage is not the same as a full compliance
-judgement; final results still pass through the execution plan and audit-engine
-integrity gate.
-
-The orchestrator runs current clause adapters through a single execution path
-and stores a per-run `clause_execution.json` trace showing which adapter layers
-ran and which optional layers were skipped because evidence was unavailable.
-
-## Run
+Use the project-local virtual environment. From PowerShell:
 
 ```powershell
-.\.venv\Scripts\python.exe -m streamlit run app\ui\dashboard.py
+cd C:\Users\suhan\gigw-auditor
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+npm install
+.\.venv\Scripts\python.exe -m playwright install chromium
 ```
 
-## Validate
+Useful dependency commands:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m pip list
+.\.venv\Scripts\python.exe -m pip freeze
+.\.venv\Scripts\python.exe -m pip check
+```
+
+If a developer intentionally wants to regenerate a fully pinned local freeze
+file for their own machine, run:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip freeze > requirements-freeze.txt
+```
+
+`requirements.txt` remains the reviewed project dependency input. The freeze
+file is machine/environment output and should be reviewed before committing.
+
+## Run Dashboard
+
+```powershell
+cd C:\Users\suhan\gigw-auditor
+.\.venv\Scripts\streamlit.exe run app\ui\dashboard.py --server.port 8506 --server.address 127.0.0.1
+```
+
+Open: <http://127.0.0.1:8506>
+
+## Validate Before Handoff
+
+```powershell
 .\.venv\Scripts\python.exe scripts\health_check.py
+.\.venv\Scripts\python.exe scripts\verify_axe_runtime.py
+.\.venv\Scripts\python.exe -m pytest
 ```
 
 ## Main Areas
@@ -63,10 +90,12 @@ ran and which optional layers were skipped because evidence was unavailable.
 
 ## Project Truth
 
-Useful acquisition infrastructure is working and tested. Most final
-clause-specific judgements, production OCR, multilingual comparison, and the
-production NLP/VLM/LLM layer remain to be built and validated. See
-`progress.md` for the canonical chronological engineering record and current status.
+The current system has a working evidence pipeline, background audit queue,
+multi-page crawler, selected-page Playwright rendering, axe-core integration,
+document inventory/extraction, passive security evidence, evidence graph,
+official clause catalog, automation matrix, AI task planning, local AI
+adapters, scoring gate, dashboard, audit history, and report generation. See
+`progress.md` for the chronological engineering record.
 
 The accessibility engine is active in the default audit: axe-core runs on each
 rendered page, maps WCAG-tagged violations to official GIGW accessibility
@@ -82,6 +111,8 @@ Audit-history and queue queries load only lightweight SQLite metadata. Large
 completed JSON and HTML reports are retained in per-run artifact files and
 loaded only when a selected run needs them.
 
-A GIGW compliance score is not published while the official clause catalog is
-incompletely judged. Diagnostic results across currently scored checks remain
-available separately.
+The dashboard and HTML report now use one shared 88-clause public pre-audit
+summary. Accepted failures are counted as failures; accepted passes are counted
+as passes; clauses with no observed public website failure are counted as
+passing with lower confidence when the evidence channel is limited. Detailed
+technical accounting remains available in JSON and dashboard expanders.

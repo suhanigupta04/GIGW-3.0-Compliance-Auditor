@@ -11,6 +11,7 @@ from app.core.config import get_settings
 from app.core.risk import enrich_finding_risk
 from app.pipeline.input_validation import validate_audit_request
 from app.pipeline.job_manager import AuditJobManager
+from app.reports.html_report import build_html_report
 from app.ui.dashboard_data import (
     ai_layer_readiness_rows_for_report,
     ai_summary_for_report,
@@ -33,6 +34,17 @@ from app.ui.finding_display import evidence_rows_for_finding, finding_detail_row
 
 
 st.set_page_config(page_title="GIGW AuditAI", layout="wide", initial_sidebar_state="expanded")
+st.markdown(
+    """
+    <style>
+    [data-testid="stSidebar"] .stButton button {
+        width: 100%;
+        white-space: nowrap;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 st.title("GIGW 3.0 Compliance Auditor")
 st.caption("AI-driven GIGW 3.0 pre-audit tool for Indian government websites - NIC Internship Project")
 
@@ -116,6 +128,7 @@ def render_running_progress(events: list[dict], crawl_snapshot: dict | None = No
 
 
 def render_failed_audit(json_report: dict | None, html_report: str | None, error: str | None) -> None:
+    html_report = _html_report_or_fallback(json_report, html_report)
     st.error(f"Audit failed: {error or 'No auditable page evidence was collected.'}")
     crawl = (json_report or {}).get("crawl") or {}
     acquisition_failure = (json_report or {}).get("acquisition_failure") or (
@@ -167,6 +180,7 @@ def render_failed_audit(json_report: dict | None, html_report: str | None, error
 
 
 def render_audit_report(json_report: dict, html_report: str | None, audit_id: str | None = None) -> None:
+    html_report = _html_report_or_fallback(json_report, html_report)
     audit = json_report.get("audit") or {}
     findings = [enrich_finding_risk(finding) for finding in json_report.get("findings") or []]
     score = score_for_display(json_report)
@@ -397,6 +411,19 @@ def render_audit_report(json_report: dict, html_report: str | None, audit_id: st
         )
 
 
+def _html_report_or_fallback(json_report: dict | None, html_report: str | None) -> str | None:
+    """Return stored HTML, or regenerate it for older runs that only stored JSON."""
+
+    if html_report:
+        return html_report
+    if not json_report:
+        return None
+    try:
+        return build_html_report(json_report)
+    except Exception:
+        return None
+
+
 with st.sidebar:
     st.subheader("Audit runs")
     active_runs = store.list_runs_by_status({"queued", "starting", "running", "cancel_requested"}, limit=50)
@@ -405,17 +432,20 @@ with st.sidebar:
     if active_runs:
         with st.expander("Active queue", expanded=True):
             for active_run in active_runs:
-                cols = st.columns([3, 1])
-                cols[0].write(f"{active_run.status} | {active_run.requested_url}")
-                if cols[1].button("Cancel", key=f"cancel_{active_run.audit_id}"):
+                st.write(f"{active_run.status} | {active_run.requested_url}")
+                if st.button(
+                    "Cancel audit",
+                    key=f"cancel_{active_run.audit_id}",
+                    use_container_width=True,
+                ):
                     manager.cancel(active_run.audit_id)
                     st.rerun()
                 st.caption(active_run.audit_id)
-        if st.button("Cancel all active audits"):
+        if st.button("Cancel all active audits", use_container_width=True):
             for active_run in active_runs:
                 manager.cancel(active_run.audit_id)
             st.rerun()
-    if st.session_state.get("current_audit_id") and st.button("Clear selected audit"):
+    if st.session_state.get("current_audit_id") and st.button("Clear selected audit", use_container_width=True):
         st.session_state.pop("current_audit_id", None)
         if "audit_id" in st.query_params:
             del st.query_params["audit_id"]
@@ -427,6 +457,7 @@ with st.sidebar:
             if st.button(
                 f"{audit_run.status} | {audit_run.requested_url}",
                 key=f"open_{audit_run.audit_id}",
+                use_container_width=True,
             ):
                 st.session_state["current_audit_id"] = audit_run.audit_id
                 st.query_params["audit_id"] = audit_run.audit_id
