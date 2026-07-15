@@ -94,8 +94,7 @@ The current system has a working evidence pipeline, background audit queue,
 multi-page crawler, selected-page Playwright rendering, axe-core integration,
 document inventory/extraction, passive security evidence, evidence graph,
 official clause catalog, automation matrix, AI task planning, local AI
-adapters, scoring gate, dashboard, audit history, and report generation. See
-`progress.md` for the chronological engineering record.
+adapters, scoring gate, dashboard, audit history, and report generation.
 
 The accessibility engine is active in the default audit: axe-core runs on each
 rendered page, maps WCAG-tagged violations to official GIGW accessibility

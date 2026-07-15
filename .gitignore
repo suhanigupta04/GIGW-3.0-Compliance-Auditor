@@ -21,6 +21,8 @@ data/audit_artifacts/
 data/report_exports/
 outputs/
 report_latex/
+progress.md
+docs/presentation_progress.md
 *.ppt
 *.pptx
 requirements-freeze.txt
