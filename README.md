@@ -113,6 +113,7 @@ loaded only when a selected run needs them.
 
 The dashboard and HTML report now use one shared 88-clause public pre-audit
 summary. Accepted failures are counted as failures; accepted passes are counted
-as passes; clauses with no observed public website failure are counted as
-passing with lower confidence when the evidence channel is limited. Detailed
-technical accounting remains available in JSON and dashboard expanders.
+as passes; accepted feature-absent public checks are counted as passed.
+Backend/manual, unsupported, and partial-evidence rows are accounted for but
+are not counted as pass. Detailed technical accounting remains available in
+JSON and dashboard expanders.

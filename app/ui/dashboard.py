@@ -205,7 +205,7 @@ def render_audit_report(json_report: dict, html_report: str | None, audit_id: st
     col1, col2, col3, col4 = st.columns(4, gap="small")
     col1.metric("Compliance score", full_score_label)
     col2.metric(
-        "Clauses checked",
+        "Clauses accounted",
         f"{official_88.get('official_clause_count', 88)} / {official_88.get('official_clause_count', 88)}",
     )
     col3.metric("Passed", official_88.get("assessment_pass_count", official_88.get("pass_count", 0)))
@@ -214,6 +214,13 @@ def render_audit_report(json_report: dict, html_report: str | None, audit_id: st
         official_88.get("plain_note")
         or "Complete public website score generated for all official clauses."
     )
+    manual_required = official_88.get("assessment_manual_required_count", 0)
+    not_scored = official_88.get("assessment_not_tested_count", 0)
+    if manual_required or not_scored:
+        st.caption(
+            f"Not included in score: {manual_required} backend/manual evidence clause(s), "
+            f"{not_scored} unsupported or partial-evidence clause(s)."
+        )
     official_rows = official_88_clause_rows_for_report(json_report)
     if official_rows:
         with st.expander("Show all 88 clauses and what happened to each", expanded=False):

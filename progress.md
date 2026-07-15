@@ -2999,10 +2999,10 @@ $env:GIGW_AUDITOR_AI_ENDPOINT_URL = "http://127.0.0.1:11434"
   in a "full score unavailable" state for completed audits.
 - Added a complete public pre-audit score:
   - accepted engine pass/fail/not-applicable findings are used directly;
-  - backend-only or owner-evidence clauses are counted as not applicable to a
-    public website scan;
-  - evidence-limited clauses with no observed failure are marked pass with a
-    lower-confidence assessment basis;
+  - backend-only or owner-evidence clauses are tracked as manual/non-public
+    evidence requirements;
+  - evidence-limited clauses without a final accepted judgement are accounted
+    for but not counted as pass;
   - every official clause now has a displayed assessment result while the
     strict engine result remains preserved separately.
 - Updated clause rows to show:
@@ -3099,8 +3099,8 @@ $env:GIGW_AUDITOR_AI_ENDPOINT_URL = "http://127.0.0.1:11434"
   - accepted passes remain passes;
   - absent optional public website features are counted as passing for the
     public pre-audit score instead of appearing as noisy not-applicable results;
-  - backend/owner-evidence limitations remain tracked in technical accounting
-    rather than reducing the public website score by themselves.
+  - backend/owner-evidence, unsupported, and partial-evidence rows are tracked
+    in technical accounting but are not counted as pass.
 - Simplified the HTML report:
   - removed the duplicate official 88-clause table from the human-readable
     report;

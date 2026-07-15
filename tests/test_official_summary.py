@@ -53,12 +53,14 @@ def test_official_summary_always_builds_complete_public_preaudit_score() -> None
 
     assert summary["official_clause_count"] == 4
     assert summary["full_score_available"] is True
-    assert summary["complete_public_score"] == 75
+    assert summary["complete_public_score"] == 50
     assert summary["assessment_coverage_percent"] == 100.0
-    assert summary["assessment_pass_count"] == 3
+    assert summary["assessment_pass_count"] == 1
     assert summary["assessment_fail_count"] == 1
     assert summary["assessment_not_applicable_count"] == 0
-    assert rows["Q01"]["assessment_result"] == "pass"
-    assert rows["Q01"]["assessment_basis"] == "No issue found in collected public evidence"
-    assert rows["S02"]["assessment_result"] == "pass"
-    assert rows["S02"]["assessment_basis"] == "No public website failure observed; backend evidence is tracked separately"
+    assert summary["assessment_manual_required_count"] == 1
+    assert summary["assessment_not_tested_count"] == 1
+    assert rows["Q01"]["assessment_result"] == "not_tested"
+    assert rows["Q01"]["assessment_basis"] == "Collected evidence did not support a final pass/fail judgement"
+    assert rows["S02"]["assessment_result"] == "manual_required"
+    assert rows["S02"]["assessment_basis"] == "Requires backend or owner-provided evidence"

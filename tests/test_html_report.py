@@ -118,9 +118,11 @@ def test_html_report_renders_audit_summary_and_findings() -> None:
     assert "Complete GIGW audit" in html
     assert "Q21" in html
     assert "GIGW public pre-audit score" in html
-    assert "Clauses assessed" in html
+    assert "Clauses accounted" in html
     assert "Passed clauses" in html
     assert "Failed clauses" in html
+    assert "Manual evidence required" in html
+    assert "Not scored" in html
     assert "Pages crawled" in html
     assert "Crawl status" in html
     assert "Rendered target pages" in html

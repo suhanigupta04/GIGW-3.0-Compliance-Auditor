@@ -416,6 +416,8 @@ def test_json_report_contains_audit_metadata_and_summary() -> None:
         report["official_88_clause_audit"]["assessment_pass_count"]
         + report["official_88_clause_audit"]["assessment_fail_count"]
         + report["official_88_clause_audit"]["assessment_not_applicable_count"]
+        + report["official_88_clause_audit"]["assessment_manual_required_count"]
+        + report["official_88_clause_audit"]["assessment_not_tested_count"]
     ) == 88
     assert len(report["official_88_clause_audit"]["clause_rows"]) == 88
     assert report["summary"]["official_88_clause_audit"]["official_clause_count"] == 88

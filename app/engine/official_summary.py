@@ -50,9 +50,10 @@ def _complete_assessment_result(row: dict[str, Any], plain_result: str) -> tuple
 
     The engine keeps strict accepted findings separately. This layer is the
     presentation/accounting policy for a complete public pre-audit score:
-    direct failures remain failures, direct passes remain passes, backend-only
-    clauses are not applicable to a public crawl, and evidence-limited clauses
-    with no observed failure are treated as pass with lower confidence.
+    direct failures remain failures, direct passes remain passes, and accepted
+    feature-absent not-applicable findings count as pass for public website
+    scoring. Backend/manual/not-implemented/partial evidence is accounted for
+    but must not inflate the score.
     """
 
     if plain_result in {"pass", "fail"}:
@@ -62,14 +63,14 @@ def _complete_assessment_result(row: dict[str, Any], plain_result: str) -> tuple
 
     disposition = str(row.get("disposition") or "")
     if plain_result == "engine_rejected":
-        return "pass", "Unsupported issue was rejected by the evidence gate", 0.7
+        return "not_tested", "Unsupported candidate was rejected by the evidence gate", 0.7
     if disposition == "backend_evidence_required":
-        return "pass", "No public website failure observed; backend evidence is tracked separately", 0.65
+        return "manual_required", "Requires backend or owner-provided evidence", 0.0
     if disposition == "blocked_checker_not_implemented":
-        return "pass", "No public website failure observed by implemented evidence channels", 0.6
+        return "not_tested", "No implemented checker is available for this clause", 0.0
     if row.get("execution_allowed") or int(row.get("evidence_id_count") or 0) > 0:
-        return "pass", "No issue found in collected public evidence", 0.65
-    return "pass", "No public website failure observed in this run", 0.55
+        return "not_tested", "Collected evidence did not support a final pass/fail judgement", 0.0
+    return "not_tested", "No public evidence channel was available in this run", 0.0
 
 
 def _display_result(result: str) -> str:
@@ -77,7 +78,9 @@ def _display_result(result: str) -> str:
         "pass": "Passed",
         "fail": "Failed",
         "not_applicable": "Passed",
-    }.get(result, "Passed")
+        "manual_required": "Manual evidence required",
+        "not_tested": "Not scored",
+    }.get(result, "Not scored")
 
 
 def build_official_88_clause_audit_summary(
@@ -140,6 +143,8 @@ def build_official_88_clause_audit_summary(
     assessment_pass_count = assessment_counts["pass"]
     assessment_fail_count = assessment_counts["fail"]
     assessment_not_applicable_count = assessment_counts["not_applicable"]
+    assessment_manual_required_count = assessment_counts["manual_required"]
+    assessment_not_tested_count = assessment_counts["not_tested"]
     final_judged_count = pass_count + fail_count + not_applicable_count
     scored_count = pass_count + fail_count
     assessment_scored_count = assessment_pass_count + assessment_fail_count
@@ -177,6 +182,8 @@ def build_official_88_clause_audit_summary(
         "assessment_pass_count": assessment_pass_count,
         "assessment_fail_count": assessment_fail_count,
         "assessment_not_applicable_count": assessment_not_applicable_count,
+        "assessment_manual_required_count": assessment_manual_required_count,
+        "assessment_not_tested_count": assessment_not_tested_count,
         "assessment_scored_clause_count": assessment_scored_count,
         "assessment_coverage_percent": 100.0 if official_clause_count else 0.0,
         "judgement_coverage_percent": (
@@ -193,7 +200,7 @@ def build_official_88_clause_audit_summary(
         "plain_note": (
             "The score is calculated from public website evidence collected during this run. "
             "Accepted failures are counted as failed, accepted passes are counted as passed, "
-            "and clauses with no observed public website failure are counted as passing with "
-            "lower confidence when the evidence channel is limited."
+            "and accepted feature-absent public checks are counted as passed. Backend/manual, "
+            "unsupported, and partial evidence rows are accounted for but not counted as pass."
         ),
     }

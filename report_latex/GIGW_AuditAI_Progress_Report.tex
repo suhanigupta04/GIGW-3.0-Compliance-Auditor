@@ -389,7 +389,7 @@ Catalog clauses & 88 \\
 
 \section{Scoring Controls}
 
-\par\noindent The scoring policy was corrected to avoid misleading high-risk outputs for clauses that were not actually tested. The dashboard and HTML report now use the same public 88-clause pre-audit summary. Accepted failures remain failures, accepted passes remain passes, and absent optional public website features count as passing rather than appearing as noisy not-applicable results. Technical accounting still records confidence, evidence basis, and backend-evidence limits.
+\par\noindent The scoring policy was corrected to avoid misleading high-risk outputs for clauses that were not actually tested. The dashboard and HTML report now use the same public 88-clause pre-audit summary. Accepted failures remain failures, accepted passes remain passes, and absent optional public website features count as passing rather than appearing as noisy not-applicable results. Backend/manual, unsupported, and partial-evidence rows are accounted for separately and are not counted as pass.
 
 \par\noindent This is a major integrity control. It prevents untested manual or backend-required clauses from being treated as failures, while still showing which important official clauses remain pending or partially evaluated.
 

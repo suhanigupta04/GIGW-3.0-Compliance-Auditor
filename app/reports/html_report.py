@@ -210,7 +210,7 @@ def _official_clause_table(official: dict[str, Any]) -> str:
         result = str(
             row.get("assessment_label")
             or row.get("assessment_result")
-            or "Not applicable"
+            or "Not scored"
         )
         rows.append(
             "<tr>"
@@ -266,12 +266,14 @@ def build_html_report(json_report: dict[str, Any]) -> str:
         [
             _metric("GIGW public pre-audit score", public_score_label),
             _metric(
-                "Clauses assessed",
+                "Clauses accounted",
                 f"{official.get('official_clause_count', score.get('catalog_clause_count', 88))} / "
                 f"{official.get('official_clause_count', score.get('catalog_clause_count', 88))}",
             ),
             _metric("Passed clauses", official.get("assessment_pass_count", score.get("passed", 0))),
             _metric("Failed clauses", official.get("assessment_fail_count", score.get("failed", 0))),
+            _metric("Manual evidence required", official.get("assessment_manual_required_count", 0)),
+            _metric("Not scored", official.get("assessment_not_tested_count", 0)),
             _metric("Pages crawled", crawl_summary.get("completed_pages", 0)),
             _metric("Crawl status", crawl_summary.get("status", "not_available")),
             _metric("Rendered target pages", rendered_pages_summary.get("unique_completed_page_count", 0)),
