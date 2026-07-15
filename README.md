@@ -61,10 +61,10 @@ file is machine/environment output and should be reviewed before committing.
 
 ```powershell
 cd C:\Users\suhan\gigw-auditor
-.\.venv\Scripts\streamlit.exe run app\ui\dashboard.py --server.port 8506 --server.address 127.0.0.1
+.\.venv\Scripts\streamlit.exe run app\ui\dashboard.py
 ```
 
-Open: <http://127.0.0.1:8506>
+Open: <http://localhost:8501>
 
 ## Validate Before Handoff
 

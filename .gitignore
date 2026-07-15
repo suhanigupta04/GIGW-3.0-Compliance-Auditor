@@ -20,6 +20,12 @@ data/guideline_gap_analysis.json
 data/audit_artifacts/
 data/report_exports/
 outputs/
+report_latex/
+*.ppt
+*.pptx
+requirements-freeze.txt
+.env
+.env.*
 *.aux
 *.bbl
 *.blg
