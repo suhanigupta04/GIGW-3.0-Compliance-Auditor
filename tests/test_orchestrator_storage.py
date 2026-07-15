@@ -160,6 +160,134 @@ def test_orchestrator_stops_before_processing_when_no_html_can_be_acquired(monke
     assert any(event["event_type"] == "acquisition_failed" for event in events)
 
 
+def test_rendered_route_progress_does_not_overwrite_primary_crawl_events(monkeypatch, tmp_path) -> None:
+    primary_result = CrawlResult(
+        requested_url="https://example.gov.in/",
+        audit_mode=AuditMode.READINESS.value,
+        status="completed",
+        started_at="2026-07-12T00:00:00+00:00",
+        completed_at="2026-07-12T00:00:01+00:00",
+        seed_policy={"fetch_allowed": True},
+        config={"max_pages": 100},
+        pages=[
+            CrawledPage(
+                requested_url="https://example.gov.in/",
+                final_url="https://example.gov.in/",
+                depth=0,
+                source="seed",
+                status="completed",
+                http_status_code=200,
+                content_type="text/html",
+                signals={"title": "Example Portal", "links": []},
+            )
+        ],
+        stop_reason="queue_exhausted",
+        discovered_url_count=1,
+    )
+    rendered_route_result = CrawlResult(
+        requested_url="https://example.gov.in/",
+        audit_mode=AuditMode.READINESS.value,
+        status="partial",
+        started_at="2026-07-12T00:00:02+00:00",
+        completed_at="2026-07-12T00:00:03+00:00",
+        seed_policy={"fetch_allowed": True},
+        config={"max_pages": 25},
+        pages=[
+            CrawledPage(
+                requested_url="https://example.gov.in/rendered-only",
+                final_url="https://example.gov.in/rendered-only",
+                depth=0,
+                source="rendered_link",
+                status="completed",
+                http_status_code=200,
+                content_type="text/html",
+                signals={"title": "Rendered route", "links": []},
+            )
+        ],
+        stop_reason="max_pages_reached",
+        discovered_url_count=1,
+    )
+
+    def fake_crawl_site(*_args, progress_callback=None, supplemental_urls=None, **_kwargs):
+        result = rendered_route_result if supplemental_urls else primary_result
+        if progress_callback:
+            progress_callback(
+                "page_crawled",
+                {
+                    "attempted_pages": len(result.pages),
+                    "completed_pages": len(result.completed_pages()),
+                    "status": "completed",
+                    "source": result.pages[0].source,
+                    "max_pages": result.config["max_pages"],
+                    "final_url": result.pages[0].final_url,
+                },
+            )
+            progress_callback("checkpoint", {"checkpoint": result.to_dict()})
+        return result
+
+    class CompletedRenderedEvidence:
+        def to_dict(self) -> dict:
+            return {
+                "requested_url": "https://example.gov.in/",
+                "final_url": "https://example.gov.in/",
+                "status": "completed",
+                "captured_at": "2026-07-12T00:00:02+00:00",
+                "title": "Example Portal",
+                "language": "en",
+                "links": [{"href": "https://example.gov.in/rendered-only", "text": "Rendered only"}],
+                "rendered_signals": {"title": "Example Portal"},
+                "diagnostics": {"renderer": "chromium"},
+            }
+
+    def fake_build_page(*_crawl_results) -> dict:
+        return {
+            "status": "completed",
+            "final_url": "https://example.gov.in/",
+            "audit_mode": "readiness",
+            "domain_policy_status": "pass",
+            "is_https": True,
+            "is_gov_in_domain": True,
+            "title": "Example Portal",
+            "language": "en",
+            "all_links": [],
+            "site_signals": {"document_inventory": []},
+        }
+
+    monkeypatch.setattr("app.pipeline.orchestrator.crawl_site", fake_crawl_site)
+    monkeypatch.setattr(
+        "app.pipeline.orchestrator.capture_rendered_page",
+        lambda *_args, **_kwargs: CompletedRenderedEvidence(),
+    )
+    monkeypatch.setattr("app.pipeline.orchestrator.build_audit_page_from_crawl", fake_build_page)
+
+    store = AuditStore(tmp_path / "audits.sqlite3")
+    result = run_audit_for_url(
+        "https://example.gov.in/",
+        audit_mode=AuditMode.READINESS,
+        crawl_config=CrawlConfig(audit_mode=AuditMode.READINESS, max_pages=100, validate_public_dns=False),
+        render_config=RenderConfig(audit_mode=AuditMode.READINESS, max_pages=1, validate_public_dns=False),
+        audit_store=store,
+        artifact_store=AuditArtifactStore(tmp_path / "artifacts"),
+    )
+
+    events = store.list_events(result["audit_id"])
+    event_types = [event["event_type"] for event in events]
+    stored = store.get_run(result["audit_id"])
+
+    assert "rendered_route_crawl_page_crawled" in event_types
+    assert not any(
+        event["event_type"] == "crawl_page_crawled"
+        and (event.get("metadata") or {}).get("source") == "rendered_link"
+        for event in events
+    )
+    assert stored is not None
+    assert stored.crawl is not None
+    assert stored.crawl["config"]["max_pages"] == 100
+    assert [page["source"] for page in stored.crawl["pages"]] == ["seed", "rendered_link"]
+    assert stored.json_report is not None
+    assert stored.json_report["summary"]["crawl"]["completed_pages"] == 2
+
+
 def test_orchestrator_persists_audit_run(monkeypatch, tmp_path) -> None:
     class FakeCrawlResult:
         status = "completed"

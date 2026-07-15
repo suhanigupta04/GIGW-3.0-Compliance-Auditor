@@ -292,17 +292,24 @@ def run_audit_for_url(
 
         effective_crawl_config = crawl_config or CrawlConfig(audit_mode=audit_mode, store_html=bool(artifact_manifest))
 
-        def record_crawl_progress(event_type: str, metadata: dict) -> None:
+        def record_crawl_progress(
+            event_type: str,
+            metadata: dict,
+            *,
+            event_prefix: str = "crawl",
+            checkpoint_stage: str | None = "primary_crawl_active",
+            save_checkpoint: bool = True,
+        ) -> None:
             if not store or not audit_id:
                 return
             if event_type == "checkpoint":
                 checkpoint = metadata.get("checkpoint")
-                if isinstance(checkpoint, dict):
+                if save_checkpoint and checkpoint_stage and isinstance(checkpoint, dict):
                     store.save_checkpoint(
                         audit_id,
                         crawl=checkpoint,
                         status="running",
-                        stage="primary_crawl_active",
+                        stage=checkpoint_stage,
                     )
                 return
             if event_type == "page_crawled":
@@ -318,7 +325,16 @@ def run_audit_for_url(
                 message = f"Crawl stopped because {metadata.get('stop_reason')}."
             else:
                 message = event_type.replace("_", " ").capitalize()
-            store.record_event(audit_id, f"crawl_{event_type}", message, metadata)
+            store.record_event(audit_id, f"{event_prefix}_{event_type}", message, metadata)
+
+        def record_rendered_route_crawl_progress(event_type: str, metadata: dict) -> None:
+            record_crawl_progress(
+                event_type,
+                metadata,
+                event_prefix="rendered_route_crawl",
+                checkpoint_stage=None,
+                save_checkpoint=False,
+            )
 
         crawl_result = crawl_site(
             url,
@@ -836,7 +852,7 @@ def run_audit_for_url(
                     url,
                     config=rendered_route_config,
                     should_cancel=should_cancel,
-                    progress_callback=record_crawl_progress if store and audit_id else None,
+                    progress_callback=record_rendered_route_crawl_progress if store and audit_id else None,
                     supplemental_urls=rendered_route_targets,
                     crawl_seed=False,
                 )
@@ -940,9 +956,13 @@ def run_audit_for_url(
         if supplemental_crawl_results and hasattr(crawl_result, "pages"):
             final_page_data = build_audit_page_from_crawls(crawl_result, *supplemental_crawl_results)
             final_static_result = run_full_audit(final_page_data)
+            final_site_crawl = final_page_data.get("site_crawl")
+            if isinstance(final_site_crawl, dict):
+                result["crawl"] = final_site_crawl
             result["findings"] = final_static_result.get("findings", result.get("findings", []))
             result["score"] = final_static_result.get("score", result.get("score", {}))
             result["site_signals"] = final_page_data.get("site_signals", result.get("site_signals"))
+            result["security_evidence"]["headers"] = collect_security_header_evidence(result.get("crawl"))
             result["scanner_input_scope"] = {
                 "acquisition_pass_count": len(supplemental_crawl_results) + 1,
                 "completed_page_count": len(
