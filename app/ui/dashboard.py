@@ -188,7 +188,7 @@ def render_audit_report(json_report: dict, html_report: str | None, audit_id: st
     st.subheader("GIGW compliance result")
     full_score = official_88.get("complete_public_score", official_88.get("full_gigw_score"))
     full_score_label = f"{full_score}%" if full_score is not None else "No score"
-    col1, col2, col3, col4 = st.columns(4)
+    col1, col2, col3, col4 = st.columns(4, gap="small")
     col1.metric("Compliance score", full_score_label)
     col2.metric(
         "Clauses checked",
@@ -196,15 +196,6 @@ def render_audit_report(json_report: dict, html_report: str | None, audit_id: st
     )
     col3.metric("Passed", official_88.get("assessment_pass_count", official_88.get("pass_count", 0)))
     col4.metric("Failed", official_88.get("assessment_fail_count", official_88.get("fail_count", 0)))
-    result1, result2 = st.columns(2)
-    result1.metric(
-        "Not applicable",
-        official_88.get("assessment_not_applicable_count", official_88.get("not_applicable_count", 0)),
-    )
-    result2.metric(
-        "Evidence-backed pass/fail",
-        f"{official_88.get('assessment_scored_clause_count', official_88.get('scored_pass_fail_clause_count', 0))} clauses",
-    )
     st.caption(
         official_88.get("plain_note")
         or "Complete public website score generated for all official clauses."

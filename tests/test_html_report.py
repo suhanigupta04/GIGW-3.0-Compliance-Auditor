@@ -121,7 +121,6 @@ def test_html_report_renders_audit_summary_and_findings() -> None:
     assert "Clauses assessed" in html
     assert "Passed clauses" in html
     assert "Failed clauses" in html
-    assert "Not applicable" in html
     assert "Pages crawled" in html
     assert "Crawl status" in html
     assert "Rendered target pages" in html
@@ -137,6 +136,7 @@ def test_html_report_renders_audit_summary_and_findings() -> None:
     assert "Location" in html
     assert "Observed risk" in html
     assert "Observed critical failure" in html
+    assert "Official 88-Clause Results" not in html
 
 
 def test_html_report_escapes_finding_content() -> None:

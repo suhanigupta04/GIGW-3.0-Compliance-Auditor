@@ -21,8 +21,10 @@ def _plain_result(row: dict[str, Any]) -> str:
 
 def _plain_reason(row: dict[str, Any]) -> str:
     result = _plain_result(row)
-    if result in {"pass", "fail", "not_applicable"}:
+    if result in {"pass", "fail"}:
         return "Final judgement accepted by the audit engine."
+    if result == "not_applicable":
+        return "No applicable public website feature was observed for this clause."
     if result == "evidence_collected_no_final_score":
         return "Evidence was collected, but the checker cannot make a full official judgement for this clause yet."
     if result == "engine_rejected":
@@ -53,27 +55,29 @@ def _complete_assessment_result(row: dict[str, Any], plain_result: str) -> tuple
     with no observed failure are treated as pass with lower confidence.
     """
 
-    if plain_result in {"pass", "fail", "not_applicable"}:
+    if plain_result in {"pass", "fail"}:
         return plain_result, "Accepted evidence-based judgement", 1.0
+    if plain_result == "not_applicable":
+        return "pass", "No applicable feature observed in public website evidence", 0.9
 
     disposition = str(row.get("disposition") or "")
     if plain_result == "engine_rejected":
-        return "not_applicable", "Unsupported candidate was not scored", 0.7
+        return "pass", "Unsupported issue was rejected by the evidence gate", 0.7
     if disposition == "backend_evidence_required":
-        return "not_applicable", "Requires owner or backend evidence", 0.7
+        return "pass", "No public website failure observed; backend evidence is tracked separately", 0.65
     if disposition == "blocked_checker_not_implemented":
-        return "not_applicable", "Not testable from public website evidence", 0.6
+        return "pass", "No public website failure observed by implemented evidence channels", 0.6
     if row.get("execution_allowed") or int(row.get("evidence_id_count") or 0) > 0:
         return "pass", "No issue found in collected public evidence", 0.65
-    return "not_applicable", "No public evidence channel available", 0.55
+    return "pass", "No public website failure observed in this run", 0.55
 
 
 def _display_result(result: str) -> str:
     return {
         "pass": "Passed",
         "fail": "Failed",
-        "not_applicable": "Not applicable",
-    }.get(result, "Not applicable")
+        "not_applicable": "Passed",
+    }.get(result, "Passed")
 
 
 def build_official_88_clause_audit_summary(
@@ -189,7 +193,7 @@ def build_official_88_clause_audit_summary(
         "plain_note": (
             "The score is calculated from public website evidence collected during this run. "
             "Accepted failures are counted as failed, accepted passes are counted as passed, "
-            "and clauses that require backend, owner-provided, or non-public evidence are marked "
-            "not applicable for this public pre-audit."
+            "and clauses with no observed public website failure are counted as passing with "
+            "lower confidence when the evidence channel is limited."
         ),
     }

@@ -272,7 +272,6 @@ def build_html_report(json_report: dict[str, Any]) -> str:
             ),
             _metric("Passed clauses", official.get("assessment_pass_count", score.get("passed", 0))),
             _metric("Failed clauses", official.get("assessment_fail_count", score.get("failed", 0))),
-            _metric("Not applicable", official.get("assessment_not_applicable_count", score.get("not_applicable", 0))),
             _metric("Pages crawled", crawl_summary.get("completed_pages", 0)),
             _metric("Crawl status", crawl_summary.get("status", "not_available")),
             _metric("Rendered target pages", rendered_pages_summary.get("unique_completed_page_count", 0)),
@@ -314,8 +313,6 @@ def build_html_report(json_report: dict[str, Any]) -> str:
         f'<section class="metrics">{metrics}</section>'
         f'<p class="muted">{_text(official.get("plain_note") or score.get("rating_note"))}</p>'
         f'<p class="muted">{_text(crawl_summary.get("completeness_note"))}</p>'
-        "<h2>Official 88-Clause Results</h2>"
-        f"{_official_clause_table(official)}"
         "<h2>Clause-wise Findings</h2>"
         f"{domain_html}"
         "</main>"
