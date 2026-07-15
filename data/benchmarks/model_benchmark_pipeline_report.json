@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "output_dir": "data\\benchmarks",
+  "production_ready_for_ai_scoring": false,
+  "structural_benchmark_pipeline_passed": true,
+  "external_model_blocked": true,
+  "combined_layer_readiness": {
+    "report": "data\\benchmarks\\model_layer_readiness_summary.json",
+    "summary": {
+      "layer_count": 6,
+      "ready_layer_count": 5,
+      "ready_layer_ids": [
+        "rag_mapping",
+        "nlp_judgement",
+        "browser_judgement",
+        "accessibility_mapping",
+        "document_judgement"
+      ],
+      "blocked_layer_ids": [
+        "vlm_judgement"
+      ]
+    }
+  },
+  "stages": {
+    "local_text_nlp_rag": {
+      "status": "passed",
+      "case_count": 27,
+      "summary_path": "data\\benchmarks\\local_ai_benchmark_summary.json",
+      "results": {
+        "local_nlp": {
+          "contract_valid": true,
+          "coverage_passed": true,
+          "quality_passed": true,
+          "adapter_gate_passed": true,
+          "benchmark_pass_rate": 1.0,
+          "failed_case_ids": []
+        },
+        "local_rag": {
+          "contract_valid": true,
+          "coverage_passed": true,
+          "quality_passed": true,
+          "adapter_gate_passed": true,
+          "benchmark_pass_rate": 1.0,
+          "failed_case_ids": []
+        },
+        "default_layer_readiness": {
+          "layer_count": 6,
+          "ready_layer_count": 2,
+          "blocked_layer_ids": [
+            "vlm_judgement",
+            "browser_judgement",
+            "accessibility_mapping",
+            "document_judgement"
+          ]
+        }
+      }
+    },
+    "vlm_corpus": {
+      "status": "passed",
+      "case_count": 13,
+      "benchmark_file": "data\\benchmarks\\local_vlm_reviewed_regression_v1.json",
+      "asset_dir": "data\\benchmarks\\visual_assets"
+    },
+    "local_accessibility_mapping": {
+      "status": "passed",
+      "case_count": 12,
+      "reports": {
+        "suite": "data\\benchmarks\\local_accessibility_benchmark_report.json",
+        "adapter": "data\\benchmarks\\local_accessibility_adapter_report.json",
+        "accessibility_readiness": "data\\benchmarks\\local_accessibility_layer_readiness.json"
+      },
+      "results": {
+        "suite": {
+          "contract_valid": true,
+          "coverage_passed": true,
+          "quality_passed": true,
+          "adapter_gate_passed": true,
+          "benchmark_pass_rate": 1.0,
+          "failed_case_ids": []
+        },
+        "accessibility_ready_for_scoring": true,
+        "accessibility_readiness_violations": []
+      }
+    },
+    "local_browser_judgement": {
+      "status": "passed",
+      "case_count": 29,
+      "browser_clause_count": 27,
+      "reports": {
+        "suite": "data\\benchmarks\\local_browser_benchmark_report.json",
+        "adapter": "data\\benchmarks\\local_browser_adapter_report.json",
+        "browser_readiness": "data\\benchmarks\\local_browser_layer_readiness.json"
+      },
+      "results": {
+        "suite": {
+          "contract_valid": true,
+          "coverage_passed": true,
+          "quality_passed": true,
+          "adapter_gate_passed": true,
+          "benchmark_pass_rate": 1.0,
+          "failed_case_ids": []
+        },
+        "browser_ready_for_scoring": true,
+        "browser_readiness_violations": []
+      }
+    },
+    "local_document_judgement": {
+      "status": "passed",
+      "case_count": 11,
+      "document_clause_count": 9,
+      "reports": {
+        "suite": "data\\benchmarks\\local_document_benchmark_report.json",
+        "adapter": "data\\benchmarks\\local_document_adapter_report.json",
+        "document_readiness": "data\\benchmarks\\local_document_layer_readiness.json"
+      },
+      "results": {
+        "suite": {
+          "contract_valid": true,
+          "coverage_passed": true,
+          "quality_passed": true,
+          "adapter_gate_passed": true,
+          "benchmark_pass_rate": 1.0,
+          "failed_case_ids": []
+        },
+        "document_ready_for_scoring": true,
+        "document_readiness_violations": []
+      }
+    },
+    "vlm_adapter": {
+      "status": "blocked",
+      "adapter_id": "local_engine/evidence_bound_deterministic_layers",
+      "reports": {
+        "model_preflight": "data\\benchmarks\\local_vlm_model_preflight_report.json",
+        "visual_packaging": "data\\benchmarks\\local_vlm_visual_packaging_report.json",
+        "suite": "data\\benchmarks\\local_vlm_adapter_suite_report.json",
+        "adapter": "data\\benchmarks\\local_vlm_adapter_report.json",
+        "vlm_readiness": "data\\benchmarks\\local_vlm_layer_readiness.json"
+      },
+      "results": {
+        "model_preflight_ready": true,
+        "model_preflight_kind": "local_builtin",
+        "model_preflight_errors": [],
+        "visual_packaging_passed": true,
+        "suite_passed": false,
+        "adapter_summary": {
+          "contract_valid": true,
+          "coverage_passed": true,
+          "quality_passed": true,
+          "adapter_gate_passed": false,
+          "benchmark_pass_rate": 0.0769,
+          "failed_case_ids": [
+            "reviewed:benchmark:local_vlm:Q01:identity_present",
+            "reviewed:benchmark:local_vlm:Q02:owner_present",
+            "reviewed:benchmark:local_vlm:Q23:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A01:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A02:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A03:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A04:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A05:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A06:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A12:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A16:partial_visual_evidence",
+            "reviewed:benchmark:local_vlm:A12:colour_only_fail"
+          ]
+        },
+        "vlm_ready_for_scoring": false,
+        "vlm_readiness_violations": [
+          "adapter_gate: pass_rate 0.0769 below required 1.0000",
+          "adapter_gate: failed_cases 12 exceeds allowed 0",
+          "adapter_gate: evidence_citation_error count 12 exceeds allowed 0",
+          "adapter_gate: status_error count 24 exceeds allowed 0",
+          "adapter_gate: A01 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A02 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A03 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A04 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A05 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A06 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A12 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: A16 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: Q01 pass_rate 0.5000 below required 1.0000",
+          "adapter_gate: Q02 pass_rate 0.0000 below required 1.0000",
+          "adapter_gate: Q23 pass_rate 0.0000 below required 1.0000"
+        ]
+      }
+    }
+  },
+  "next_actions": [
+    "Run this pipeline after every benchmark-corpus or adapter change.",
+    "Configure an open-source VLM adapter before expecting VLM adapter benchmarks to pass.",
+    "Run the expanded 11-clause VLM benchmark corpus against a real open-source VLM before release.",
+    "After a real VLM passes, attach benchmark reports through settings before allowing AI findings into production scoring."
+  ],
+  "integrity_note": "This pipeline distinguishes local deterministic benchmark success from production AI scoring readiness. It must not be used to claim that an external LLM/VLM has been benchmarked unless the adapter stage passes with that configured model."
+}

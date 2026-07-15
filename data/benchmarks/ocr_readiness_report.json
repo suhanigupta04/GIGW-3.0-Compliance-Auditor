@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "ready_for_ocr": false,
+  "python_adapter_available": false,
+  "native_runtime_available": false,
+  "adapter_module": "pytesseract",
+  "native_binary": "tesseract",
+  "native_binary_path": null,
+  "native_version": null,
+  "errors": [
+    "Python OCR adapter is unavailable: pytesseract (No module named 'pytesseract').",
+    "Native OCR runtime is unavailable: tesseract."
+  ],
+  "warnings": [],
+  "readiness_note": "OCR output may be used only when both the Python adapter and native OCR runtime are available. PDF text-layer extraction remains separate from OCR and must not be reported as OCR."
+}

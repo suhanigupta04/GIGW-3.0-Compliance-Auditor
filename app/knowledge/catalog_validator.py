@@ -7,6 +7,10 @@ from pathlib import Path
 from typing import Any
 
 from app.core.enums import AutomationLevel, CheckMethod, Domain, Severity
+from app.knowledge.catalog_provenance import (
+    CATALOG_RECORD_HASH_ALGORITHM,
+    compute_catalog_record_hash,
+)
 from app.knowledge.clauses_loader import DEFAULT_CATALOG_PATH
 
 
@@ -40,7 +44,12 @@ REQUIRED_CLAUSE_FIELDS = {
 }
 
 FULL_CATALOG_STATUSES = {"complete", "official_full"}
-PROVENANCE_FIELDS = {"source_section", "source_line_start", "source_line_end"}
+PROVENANCE_FIELDS = {
+    "source_section",
+    "source_line_start",
+    "source_line_end",
+    "catalog_record_hash",
+}
 
 
 @dataclass
@@ -105,8 +114,15 @@ def validate_catalog_payload(payload: dict[str, Any]) -> CatalogValidationResult
 
     catalog_status = metadata.get("catalog_status")
     provenance_required = bool(metadata.get("provenance_required", False))
+    record_hash_algorithm = metadata.get("catalog_record_hash_algorithm")
     expected_total = metadata.get("expected_total_clauses")
     expected_domain_counts = metadata.get("expected_domain_counts") or {}
+
+    if record_hash_algorithm != CATALOG_RECORD_HASH_ALGORITHM:
+        errors.append(
+            "metadata.catalog_record_hash_algorithm must be "
+            f"{CATALOG_RECORD_HASH_ALGORITHM!r}"
+        )
 
     if not isinstance(expected_domain_counts, dict):
         errors.append("metadata.expected_domain_counts must be an object")
@@ -174,6 +190,12 @@ def validate_catalog_payload(payload: dict[str, Any]) -> CatalogValidationResult
             errors.append(f"{clause_id}: source_line_end must be a positive integer")
         if isinstance(line_start, int) and isinstance(line_end, int) and line_end < line_start:
             errors.append(f"{clause_id}: source_line_end must be >= source_line_start")
+
+        record_hash = clause.get("catalog_record_hash")
+        if _is_non_empty(record_hash):
+            expected_record_hash = compute_catalog_record_hash(clause)
+            if record_hash != expected_record_hash:
+                errors.append(f"{clause_id}: catalog_record_hash does not match the clause record")
 
         if clause.get("deprecated") and not clause.get("replaced_by"):
             warnings.append(f"{clause_id}: deprecated clause has no replaced_by value")

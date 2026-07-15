@@ -1,5 +1,6 @@
 from app.core.enums import AutomationLevel, Domain
 from app.knowledge.catalog_validator import validate_catalog_file, validate_catalog_payload
+from app.knowledge.catalog_provenance import compute_catalog_record_hash
 from app.knowledge.clauses_loader import get_clause_catalog
 
 
@@ -23,6 +24,20 @@ def test_q21_is_mode_sensitive_domain_clause() -> None:
     assert q21.domain == Domain.QUALITY
     assert q21.automation_level == AutomationLevel.AUTOMATED
     assert "audit-mode-sensitive" in q21.tags
+
+
+def test_catalog_uses_target_automation_not_manual_default() -> None:
+    catalog = get_clause_catalog()
+    manual_clauses = [
+        clause.clause_id
+        for clause in catalog.all()
+        if clause.automation_level == AutomationLevel.MANUAL
+    ]
+
+    assert manual_clauses == []
+    assert catalog.metadata["automation_metadata_policy"].startswith(
+        "automation_level and check_method describe target maximum defensible automation"
+    )
 
 
 def test_catalog_is_structurally_valid_and_complete() -> None:
@@ -70,3 +85,24 @@ def test_provenance_required_enforces_source_line_fields() -> None:
 
     assert result.valid is False
     assert any("missing provenance fields" in error for error in result.errors)
+
+
+def test_catalog_record_hashes_cover_every_clause_and_validate() -> None:
+    catalog = get_clause_catalog()
+
+    assert all(
+        clause.catalog_record_hash == compute_catalog_record_hash(clause.to_dict())
+        for clause in catalog.all()
+    )
+
+
+def test_catalog_validator_rejects_transcription_changed_without_hash_update() -> None:
+    catalog = get_clause_catalog()
+    clauses = [clause.to_dict() for clause in catalog.all()]
+    clauses[0]["statement"] += " altered"
+    payload = {"metadata": catalog.metadata, "clauses": clauses}
+
+    result = validate_catalog_payload(payload)
+
+    assert result.valid is False
+    assert any("catalog_record_hash does not match" in error for error in result.errors)

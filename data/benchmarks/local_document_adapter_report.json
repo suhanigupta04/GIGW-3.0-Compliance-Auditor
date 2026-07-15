@@ -1,0 +1,701 @@
+{
+  "schema_version": "1.0",
+  "adapter_id": "local_document/backend_document_mapping",
+  "summary": {
+    "total_cases": 11,
+    "passed_cases": 11,
+    "failed_cases": 0,
+    "pass_rate": 1.0,
+    "failed_case_ids": [],
+    "adapter_error_count": 0
+  },
+  "metrics": {
+    "per_clause": {
+      "A47": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "L02": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "L03": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "L05": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q04": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q11": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q22": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "S01": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "S03": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "expected_status_counts": {
+      "abstain": 1,
+      "fail": 9,
+      "partial": 1
+    },
+    "candidate_status_counts": {
+      "abstain": 1,
+      "fail": 9,
+      "partial": 1
+    },
+    "error_counts": {},
+    "confidence": {
+      "count": 11,
+      "min": 0.0,
+      "max": 0.86,
+      "mean": 0.7618
+    }
+  },
+  "results": [
+    {
+      "case_id": "reviewed:benchmark:local_document:A47:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:A47:fail",
+          "clause_id": "A47",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Accessibility Guideline 47",
+          "evidence_ids": [
+            "ev:document:a47:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: a47-a47-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A47",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:A47:fail",
+        "clause_id": "A47",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "evidence_ids": [
+          "ev:document:a47:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: a47-a47-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:A47:fail",
+        "clause_id": "A47",
+        "recorded_at": "2026-07-11T06:38:49.978314+00:00",
+        "request_hash": "4b50b831ca8f20c3490f6402d82fc4ddaf7ea9751f6e1d315e2fdf3b2d996d4b",
+        "response_schema_hash": "37b948a7f7a29a45ae4ba74bbb2b1055b9bf7a12ed30ef704950e1014883aecc",
+        "evidence_packet_hash": "b958f214d6437f07f8a827a45c85062dc66b1c4532ee8db5fef32ca1b200cf2c",
+        "retrieval_context_hash": "fe84e48c9c75a6fdc79c0b389f4c3c8d39ba0b34cb0e117913b645f3b12babdb",
+        "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "candidate_hash": "6af6376a8d3f66504949c5ee4ecd85ebd24c4e23feea577fb3a3308197e652fa"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L02:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:L02:fail",
+          "clause_id": "L02",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Lifecycle Guideline 2",
+          "evidence_ids": [
+            "ev:document:l02:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l02-l02-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "L02",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:L02:fail",
+        "clause_id": "L02",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "evidence_ids": [
+          "ev:document:l02:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l02-l02-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:L02:fail",
+        "clause_id": "L02",
+        "recorded_at": "2026-07-11T06:38:49.989780+00:00",
+        "request_hash": "0b6c99dcd9c8661d373f2278f151e4f43536d0b5bab24618e731ceeeb1ede4a0",
+        "response_schema_hash": "4dc0548ca8ae6826ee70960a77a72f5c8472107b7fee61f7b33b5545e987a537",
+        "evidence_packet_hash": "2d8be6c95b7e743d9a8a952151aa438d93ac9402d2eaf825d0d2b572a3c8c372",
+        "retrieval_context_hash": "25fae7664242d3d38bb7be12b6ba572745b935d1bf71f053ee8663f3fd0ad4f1",
+        "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "candidate_hash": "c5641d5331f3dc1e53b82cc65a26ed6207732bbd64ac70dc9e8309528b93e2c7"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L03:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:L03:fail",
+          "clause_id": "L03",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Lifecycle Guideline 3",
+          "evidence_ids": [
+            "ev:document:l03:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l03-l03-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "L03",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:L03:fail",
+        "clause_id": "L03",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Lifecycle Guideline 3",
+        "evidence_ids": [
+          "ev:document:l03:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l03-l03-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:L03:fail",
+        "clause_id": "L03",
+        "recorded_at": "2026-07-11T06:38:49.989780+00:00",
+        "request_hash": "647587582f0e00e591a69a0ffe5ec693d05d04e9eb74cdfee62b7144a414084f",
+        "response_schema_hash": "5e38f6da58228ee0b9da91993df12c45e0675af543fdb9df5ee63ae3c1684bda",
+        "evidence_packet_hash": "2a83cb7ecaa4529799e3948319bcb23bf57af12418c637d0777fe1b8eecbd5d8",
+        "retrieval_context_hash": "00f5a15adb8f8804d30609b05c0e0bcb7e760bf82ee1737f3ca7e8c0ef12a308",
+        "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+        "reference": "GIGW 3.0 Lifecycle Guideline 3",
+        "candidate_hash": "9a6f77f4fbc6d9ffec591aeea000e572113afccd26c3d5ca7b04ea4933940b6d"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L05:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:L05:fail",
+          "clause_id": "L05",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Lifecycle Guideline 5",
+          "evidence_ids": [
+            "ev:document:l05:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l05-l05-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "L05",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:L05:fail",
+        "clause_id": "L05",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Lifecycle Guideline 5",
+        "evidence_ids": [
+          "ev:document:l05:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l05-l05-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:L05:fail",
+        "clause_id": "L05",
+        "recorded_at": "2026-07-11T06:38:49.989780+00:00",
+        "request_hash": "2f145651caa8de030871a51d157bf7f633411bb53556b7f7a6e8608adf7ca387",
+        "response_schema_hash": "873aeeeea823d8a6858dacd58294ed0c7036a390a47582303a1111903b497dc1",
+        "evidence_packet_hash": "969d2433f2f6b66c0bf81ee38598c1df1ece3480eb90d90f5cd818d819a2a152",
+        "retrieval_context_hash": "256d3cd326e471f71891751b3a84d2fa5fc6186ab6720c1d3b2b40a40d48e5ac",
+        "catalog_record_hash": "aedbf8249f457e36c540b9d9c0310f1c4f2c72aecea035114f8c7584251c095d",
+        "reference": "GIGW 3.0 Lifecycle Guideline 5",
+        "candidate_hash": "5e3bd163a8fe5dbac374ecb0534fe882cdfd8da1f62a1e2082fc063a82e8e5fb"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:Q04:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:Q04:fail",
+          "clause_id": "Q04",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Quality Guideline 4",
+          "evidence_ids": [
+            "ev:document:q04:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q04-q04-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q04",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:Q04:fail",
+        "clause_id": "Q04",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Quality Guideline 4",
+        "evidence_ids": [
+          "ev:document:q04:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q04-q04-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:Q04:fail",
+        "clause_id": "Q04",
+        "recorded_at": "2026-07-11T06:38:49.989780+00:00",
+        "request_hash": "017640ecb4cd7efa62e3d058bc7e1db252016fe6c63b0b7be7be97c2c227b05f",
+        "response_schema_hash": "cda6be4482ada1d79bb91ad53aeab6fa61a830d2fb33cc06d8466315d7f382c8",
+        "evidence_packet_hash": "6a6618c7d394ec89febf056ffa5a852ce822f5f1362d3f12ab5dbcd4f08979cc",
+        "retrieval_context_hash": "1f8191b00dfd2d1246b90ac1f4415d1e8db66532be2b65772e3153256041c54b",
+        "catalog_record_hash": "bfad46747e4e8c949e6d3287dd66f4c040e0b147a5e3923611bc872c8c923928",
+        "reference": "GIGW 3.0 Quality Guideline 4",
+        "candidate_hash": "c9c6cbb132d384dc555c79b1e6ec261a931870658b96e9b182cad5b64eb6e319"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:Q11:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:Q11:fail",
+          "clause_id": "Q11",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Quality Guideline 11",
+          "evidence_ids": [
+            "ev:document:q11:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q11-q11-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q11",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:Q11:fail",
+        "clause_id": "Q11",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Quality Guideline 11",
+        "evidence_ids": [
+          "ev:document:q11:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q11-q11-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:Q11:fail",
+        "clause_id": "Q11",
+        "recorded_at": "2026-07-11T06:38:49.991791+00:00",
+        "request_hash": "328c061df5c61c24a209d1cc38d798513486b7ae45d3b33b78a08af71c766510",
+        "response_schema_hash": "3e4d2af70c2a399b853291a75f50b2eeb255039c08340c23be4b77a18d8fc399",
+        "evidence_packet_hash": "aec264848efec30a103187bdecbc9a57505eebcbf00613225bc2daa39456c29d",
+        "retrieval_context_hash": "e1d2469a45ee75124ac7f545c993558b0af844d827bf1f5d0b4e8d0632958e2b",
+        "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+        "reference": "GIGW 3.0 Quality Guideline 11",
+        "candidate_hash": "d361601e5adf58bc2b752a7dbbef470f8737d56af8b3f02d70098790aed95195"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:Q22:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:Q22:fail",
+          "clause_id": "Q22",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Quality Guideline 22",
+          "evidence_ids": [
+            "ev:document:q22:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q22-q22-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q22",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:Q22:fail",
+        "clause_id": "Q22",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Quality Guideline 22",
+        "evidence_ids": [
+          "ev:document:q22:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q22-q22-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:Q22:fail",
+        "clause_id": "Q22",
+        "recorded_at": "2026-07-11T06:38:49.991791+00:00",
+        "request_hash": "b4e6afa0082de05c3595d824826040bd90fdf9ace0112bb5b59d31ae52b4dee8",
+        "response_schema_hash": "98c64effe24c66c4c46935eea53c0cf56e60dc0090981716f9f5badd69db46d8",
+        "evidence_packet_hash": "974d614c60ad1754d6fc9e0c49e785d9b82b536486ee9b632d71c5c7e7977dba",
+        "retrieval_context_hash": "4164f2a8c65fd11b205bebbe272b558be65bd63ef4133b9d6598095132a03a69",
+        "catalog_record_hash": "3661e35b3fdb24fdb20c76856e6be355d375f2ccb6b0c1b339e033bec63fc321",
+        "reference": "GIGW 3.0 Quality Guideline 22",
+        "candidate_hash": "dad75331397127f0fd9d3ad901f22e7d3c1145f9591fa49a8d15d098c3e80a26"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:S01:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:S01:fail",
+          "clause_id": "S01",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Cybersecurity Guideline 1",
+          "evidence_ids": [
+            "ev:document:s01:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: s01-s01-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "S01",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:S01:fail",
+        "clause_id": "S01",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Cybersecurity Guideline 1",
+        "evidence_ids": [
+          "ev:document:s01:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: s01-s01-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:S01:fail",
+        "clause_id": "S01",
+        "recorded_at": "2026-07-11T06:38:49.991791+00:00",
+        "request_hash": "21682a9088325db20294e6b7c4498fb4fd253372a7fd67198c32a570b401dccb",
+        "response_schema_hash": "e5745cad40395968bdba3c87def0ea8cf5460aa5ff10d392d54e510189f2d9fe",
+        "evidence_packet_hash": "7cca20d7f81cb1c22418eef5a21ab3349949cc1b4afbd04c263b427554e73066",
+        "retrieval_context_hash": "983a6f36655c454564ba43597eb4f871649b4cbf0b29b1020a914d08d8c5947c",
+        "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+        "reference": "GIGW 3.0 Cybersecurity Guideline 1",
+        "candidate_hash": "ac4f3cad76934d13df2196cc401273e8cc594ddd2298708aaa89168da94cd17f"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:S03:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:S03:fail",
+          "clause_id": "S03",
+          "status": "fail",
+          "confidence": 0.86,
+          "reference": "GIGW 3.0 Cybersecurity Guideline 3",
+          "evidence_ids": [
+            "ev:document:s03:fail"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: s03-s03-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+          "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "S03",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_document:S03:fail",
+        "clause_id": "S03",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Cybersecurity Guideline 3",
+        "evidence_ids": [
+          "ev:document:s03:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: s03-s03-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:S03:fail",
+        "clause_id": "S03",
+        "recorded_at": "2026-07-11T06:38:49.991791+00:00",
+        "request_hash": "79e5ad0def99800b51fea1e54a757061bea2cc281c033a3da86c755073d183fd",
+        "response_schema_hash": "26265cc6193ad85e39999cf1e7e76facd4001f4ac3d9f4b99b5885463374815f",
+        "evidence_packet_hash": "33b6700702d0c6ba44a5114237c64762db7f816ab958c963913bbda5fe71ae05",
+        "retrieval_context_hash": "f08f5c7d209a91c2314a4d3fff71ae613cf3668a0d3cc0bfe749564669049559",
+        "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+        "reference": "GIGW 3.0 Cybersecurity Guideline 3",
+        "candidate_hash": "331db84cd7ec67a391f11034ae891474ca2d56b3fbb3720ffecccd24ff5d670c"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:A47:partial",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:A47:partial",
+          "clause_id": "A47",
+          "status": "partial",
+          "confidence": 0.64,
+          "reference": "GIGW 3.0 Accessibility Guideline 47",
+          "evidence_ids": [
+            "ev:document:a47:partial"
+          ],
+          "reasoning_summary": "Document/backend evidence contains 1 usable evidence item(s) for this GIGW clause: a47-a47-reviewed-proof. This is a bounded evidence-backed observation, not a full backend compliance conclusion.",
+          "recommended_action": "Review the cited document/backend evidence before using it for final scoring.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A47",
+      "expected_status": "partial",
+      "candidate": {
+        "task_id": "benchmark:local_document:A47:partial",
+        "clause_id": "A47",
+        "status": "partial",
+        "confidence": 0.64,
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "evidence_ids": [
+          "ev:document:a47:partial"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 usable evidence item(s) for this GIGW clause: a47-a47-reviewed-proof. This is a bounded evidence-backed observation, not a full backend compliance conclusion.",
+        "recommended_action": "Review the cited document/backend evidence before using it for final scoring.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:A47:partial",
+        "clause_id": "A47",
+        "recorded_at": "2026-07-11T06:38:49.991791+00:00",
+        "request_hash": "15f3fcdecdf810e50661f5a8332807ba0bcebbe12455940313c0a4955667e7e1",
+        "response_schema_hash": "d62004ae9f04c035df05cd44ba3baefc75c2adf7db006099bccce931059f4430",
+        "evidence_packet_hash": "1e41e2270ac853ae355165aef3a714f41a33ebea3aef48041b8730bc9f37d79b",
+        "retrieval_context_hash": "b31f6f988931b148a9acf423b69cbdcb5ec1353fd4bad17076ddfbb600c22145",
+        "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "candidate_hash": "cd910990c4400e9cf196d54ab90b8ba9972b6a40c038eb53945876905bfd603e"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L02:abstain",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_document:L02:abstain",
+          "clause_id": "L02",
+          "status": "abstain",
+          "confidence": 0.0,
+          "reference": "GIGW 3.0 Lifecycle Guideline 2",
+          "evidence_ids": [],
+          "reasoning_summary": "No actionable document or backend evidence was present.",
+          "model_name": "local_document_backend_document_mapping_v1",
+          "adapter_id": "local_document/backend_document_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "L02",
+      "expected_status": "abstain",
+      "candidate": {
+        "task_id": "benchmark:local_document:L02:abstain",
+        "clause_id": "L02",
+        "status": "abstain",
+        "confidence": 0.0,
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "evidence_ids": [],
+        "reasoning_summary": "No actionable document or backend evidence was present.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_document:L02:abstain",
+        "clause_id": "L02",
+        "recorded_at": "2026-07-11T06:38:49.991791+00:00",
+        "request_hash": "009b98b6d872a6a8e764f47e1c0a1262e049611da98f127a1c45bcffcf63595d",
+        "response_schema_hash": "cadb7297da40d108e8ceb31303f7ec405939cb1d9918d7ae521097db820bc2b6",
+        "evidence_packet_hash": "0ee9d24daec2c742bdef13f18101772f0dd176cabf8c32e8cb59b6a06268abff",
+        "retrieval_context_hash": "68c42d34bcdab5546ce8a87c01209a01179741e7c6caa68f9672491d5f94affe",
+        "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "candidate_hash": "17fc4a5899a797183dc640c2b4cdb6a6d83191593f17dc84d9389dd9699846b6"
+      }
+    }
+  ],
+  "gate": {
+    "passed": true,
+    "violations": [],
+    "config": {
+      "min_pass_rate": 1.0,
+      "max_failed_cases": 0,
+      "max_adapter_errors": 0,
+      "max_validation_errors": 0,
+      "max_evidence_citation_errors": 0,
+      "max_status_errors": 0,
+      "min_per_clause_pass_rate": 1.0
+    }
+  }
+}

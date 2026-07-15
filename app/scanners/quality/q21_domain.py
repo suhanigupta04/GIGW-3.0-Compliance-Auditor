@@ -39,7 +39,6 @@ def check(page: dict) -> Finding:
         fix=fix,
         automatable=True,
         reference="GIGW 3.0 Quality Guideline 21",
-        confidence=0.95,
+        confidence=0.94,
         metadata={"url_policy": page.get("url_policy", {})},
     )
-

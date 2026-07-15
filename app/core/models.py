@@ -42,6 +42,7 @@ class Clause:
     source_line_start: int | None = None
     source_line_end: int | None = None
     source_text_hash: str | None = None
+    catalog_record_hash: str | None = None
     guideline_version: str = "GIGW 3.0"
     applicability: list[str] = field(default_factory=lambda: ["website", "app"])
     tags: list[str] = field(default_factory=list)
@@ -71,6 +72,7 @@ class Clause:
             source_line_start=data.get("source_line_start"),
             source_line_end=data.get("source_line_end"),
             source_text_hash=data.get("source_text_hash"),
+            catalog_record_hash=data.get("catalog_record_hash"),
             guideline_version=data.get("guideline_version", "GIGW 3.0"),
             applicability=list(data.get("applicability", ["website", "app"])),
             tags=list(data.get("tags", [])),
@@ -100,6 +102,7 @@ class Clause:
             "source_line_start": self.source_line_start,
             "source_line_end": self.source_line_end,
             "source_text_hash": self.source_text_hash,
+            "catalog_record_hash": self.catalog_record_hash,
             "guideline_version": self.guideline_version,
             "applicability": self.applicability,
             "tags": self.tags,

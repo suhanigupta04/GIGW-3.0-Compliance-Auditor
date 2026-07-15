@@ -1,0 +1,3692 @@
+{
+  "metadata": {
+    "matrix_version": "2.0",
+    "matrix_status": "target_max_automation_review_v2",
+    "last_reviewed_at": "2026-06-03",
+    "expected_total_clauses": 88,
+    "source_catalog": "app/knowledge/gigw_clauses.json",
+    "source_catalog_status": "official_full",
+    "basis": [
+      "Official GIGW 3.0 clause catalog with provenance",
+      "Target maximum defensible automation, not current prototype capability only",
+      "Local-first AI stack: Playwright, axe-core/Pa11y, HTTPX, BeautifulSoup, RAG, NLP, VLM, OCR/document AI and passive security checks",
+      "Manual review is retained only as confidence/authenticity gate for ambiguous AI/backend evidence"
+    ],
+    "safety_rule": "AI may support judgement, evidence extraction, explanation and fixes, but compliance labels must be grounded in observed evidence, uploaded/backend proof where required, and official retrieved clauses.",
+    "implementation_counts": {
+      "backend_required": 8,
+      "implemented": 21,
+      "partially_implemented": 59
+    },
+    "primary_method_counts": {
+      "vlm": 11,
+      "nlp": 21,
+      "backend_audit": 9,
+      "rule": 9,
+      "browser_automation": 27,
+      "accessibility_engine": 10,
+      "security_passive": 1
+    },
+    "target_automation_counts": {
+      "ai_assisted": 32,
+      "backend_audit_required": 9,
+      "automated": 9,
+      "external_tool": 38
+    },
+    "manual_policy": "No clause is classified as manual by default. Human review is represented as a review gate, not as the primary automation method.",
+    "current_implementation_policy": "implemented means the current code substantially evaluates the clause evidence; partially_implemented means the code captures useful but incomplete signals; planned means target automation is designed but not yet implemented."
+  },
+  "entries": [
+    {
+      "clause_id": "Q01",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "homepage rendered screenshot",
+        "detected emblem/logo bounding boxes",
+        "logo image alt text",
+        "official identity text nearby"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "incorrect emblem/logo recognition",
+        "low-resolution screenshots",
+        "state emblem legal/proportion compliance needs conservative confidence"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use rendered screenshot plus VLM to detect whether a government emblem/logo is prominent, correctly positioned enough for review, and backed by alt text from DOM evidence.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q02",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "header/footer screenshots",
+        "rendered text blocks",
+        "organisation-name candidates",
+        "important entry page samples"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "organisation name may be abbreviated",
+        "project sites may use service names",
+        "ownership context can be implied visually"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use rendered DOM text, page templates and VLM layout analysis to detect ownership information on homepage and sampled entry pages.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q03",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "downloadable/reproduced document pages",
+        "source/citation text near document references",
+        "document metadata",
+        "RAG-grounded source-citation pattern checks"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "cannot always know whether a document is reproduced or department-owned from public page alone"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "public_document_inventory",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use crawler file inventory plus NLP citation detection to flag reproduced documents lacking source owner/year/title attribution.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation inventories homepage visual-identity candidates from public HTML and links rendered screenshot inputs for VLM review. Prominence, ratio, colour and correct official emblem/logo usage remain VLM/review boundaries."
+    },
+    {
+      "clause_id": "Q04",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "copyright policy",
+        "permission records",
+        "content-owner declarations",
+        "uploaded backend evidence"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "permission validity cannot be proven from public crawl alone"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use backend evidence upload/review and RAG checklist matching to verify that copyrighted third-party content has permission records. Public crawl can identify candidate third-party/reproduced content but cannot prove permission by itself.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q05",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM/HTML signal",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "static HTML may miss script-injected date text",
+        "sampled pages may miss template variants"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Last updated/reviewed date displayed' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q06",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "download links",
+        "visible title text",
+        "file format",
+        "file size",
+        "usage/opening instructions"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "instructions may be on a separate help page",
+        "file size can be hidden behind dynamic downloads"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Detect downloadable assets in public crawl evidence and deterministically judge whether title/label, format, size and usage/opening instruction signals are present. NLP/RAG remain follow-up layers for ambiguous surrounding text.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q07",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "candidate circular/notice/scheme/service pages",
+        "page title",
+        "language declaration when non-English content is detected",
+        "purpose/procedure public signal",
+        "validity public signal where required"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "page type classification can be uncertain",
+        "validity may be implied by dates rather than explicit labels",
+        "semantic completeness and exact applicability require NLP/RAG review"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public crawl classification and text/link/form signals to issue final failure when candidate circular, notice, scheme, service, form or recruitment pages lack direct title, language, purpose/procedure or validity signals. Keep clean/ambiguous cases bounded until NLP/RAG review verifies exact applicability and semantic completeness.",
+      "human_review_policy": [
+        "human review required for semantic completeness and exact applicability",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as failure-only automation for direct missing public attribute signals. Clean screens remain bounded because required attribute quality, exact applicability and semantic completeness remain NLP/RAG review boundaries."
+    },
+    {
+      "clause_id": "Q08",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "announcement/tender/recruitment/news pages",
+        "published dates",
+        "expiry dates",
+        "archive links",
+        "current date comparison"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "some notices remain valid without explicit expiry",
+        "date parsing ambiguity"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public crawl page classification, date extraction, current-date comparison and archive/closed text signals to flag expired time-sensitive content that remains outside archives. NLP/RAG remain follow-up layers for ambiguous policy or dynamic listing cases.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation screens time-sensitive announcement, tender, recruitment, news, press-release and notice candidates for expiry/validity dates and archive/closed signals. Approved archival workflow evidence remains outside this public-only checker."
+    },
+    {
+      "clause_id": "Q09",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "About Us page URL",
+        "organisation description text",
+        "last updated/reviewed signal",
+        "backend review mechanism evidence when supplied"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "content adequacy is semantic",
+        "update mechanism is backend evidence"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses public crawl evidence for final failure when an exhausted crawl finds no About page/link; NLP/RAG remain for content adequacy and update-mechanism judgement."
+    },
+    {
+      "clause_id": "Q10",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "Contact/Who is Who/Directory pages",
+        "address",
+        "phone/fax",
+        "email",
+        "public dealing timings when applicable"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "some organisations intentionally hide personal emails",
+        "timings may not apply"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Extract contact pages and use NLP/entity detection to verify complete contact details and linkage from homepage/relevant pages. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses public crawl evidence for final failure when an exhausted crawl finds no Contact page/homepage Contact link; NLP/entity extraction remains for completeness/timings."
+    },
+    {
+      "clause_id": "Q11",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "implemented",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "feedback form URL",
+        "form fields",
+        "submission behavior without destructive submit",
+        "backend response-process evidence"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "do not submit real citizen feedback during audit",
+        "response timeliness needs backend records"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_dom",
+        "browser_interaction",
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Uses public crawl evidence for final failure when an exhausted crawl finds no Feedback page/link; backend evidence remains required for response-timeliness certification."
+    },
+    {
+      "clause_id": "Q12",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "india.gov.in link on homepage/important pages",
+        "target behavior/new window attribute",
+        "rendered link prominence"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "JS-controlled window opening may require browser event inspection"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public crawl homepage link evidence to issue final failures for missing National Portal links or links not configured to open in a new window. Rendered evidence remains required before claiming visual prominence pass.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q13",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "cross-browser rendered screenshots",
+        "Hindi/regional text samples",
+        "layout-diff metrics",
+        "Unicode/font rendering"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "available local browsers may not cover all evaluator environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Render sampled pages in multiple browser engines/viewports and use VLM/layout diff plus Unicode checks for font/layout inconsistencies. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses multi-engine rendered evidence for final failure when same-URL cross-engine comparison detects material differences; regional font/visual-equivalence positives remain bounded."
+    },
+    {
+      "clause_id": "Q14",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "visible text excerpt",
+        "page classification",
+        "NLP judgement",
+        "retrieved GIGW clause context"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "semantic adequacy may be context-dependent",
+        "official names and domain terms need glossary handling"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use nlp evidence to evaluate 'Help section linked from all pages' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses public crawl evidence for final failure when an exhausted crawl finds no Help/FAQ/Support link candidate on any page; usefulness and visual consistency remain semantic review."
+    },
+    {
+      "clause_id": "Q15",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'CSS and responsive design used' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q16",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Website readable when style sheets are off or not loaded' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses CSS-disabled rendered scenario for final failure when no visible text remains; clean samples remain bounded pending source-order/readability review."
+    },
+    {
+      "clause_id": "Q17",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM/HTML signal",
+        "rendered page sample",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "redirects or parked domains can mask the final operating domain",
+        "sampled pages may miss template variants"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Page title, language attribute and metadata present' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation verifies required title, language, description and keyword metadata presence across every completed crawl page. Page-specific metadata appropriateness remains a semantic review boundary."
+    },
+    {
+      "clause_id": "Q18",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "homepage/subsequent page role",
+        "page title",
+        "contact link candidate",
+        "homepage link candidate on subsequent pages",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "major modules/services require semantic judgement",
+        "ownership completeness and self-explanatory title quality require semantic judgement",
+        "sampled pages may miss rare template variants"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use page-level crawl evidence to issue final failure for directly missing minimum-content structural candidates: missing title, placeholder title, missing Contact link, or missing Home link on subsequent pages. Keep pass/ambiguous cases bounded until semantic/RAG review verifies ownership identity, self-explanatory title quality, major module coverage and the complete prescribed checklist.",
+      "human_review_policy": [
+        "human review required for semantic completeness and low-confidence cases",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as failure-only automation for direct public structural gaps. Ownership identity, self-explanatory title quality, major-module completeness and the full prescribed checklist remain semantic review boundaries."
+    },
+    {
+      "clause_id": "Q19",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "beautifulsoup",
+        "playwright_dom",
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM table inventory",
+        "table-specific accessibility-engine rule result",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Data tables use necessary tags/markup' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation combines static table inventory with retained table-specific axe-core violations and incomplete rules. Semantic table-header review and complete dynamic-state coverage remain pending."
+    },
+    {
+      "clause_id": "Q20",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "print media emulation screenshot/PDF",
+        "A4 page dimensions",
+        "overflow/clipping metrics"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "print correctness can be content-specific",
+        "browser print engines differ"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser print emulation to generate A4 render evidence and detect clipping, unreadable text or missing content. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses print-media rendered scenario for final failure when layout/text-loss evidence is observed; complete print-quality pass remains bounded."
+    },
+    {
+      "clause_id": "Q21",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "final hostname/domain",
+        "domain eligibility rule"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "redirects or parked domains can mask the final operating domain",
+        "organisation eligibility may require official ownership confirmation"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Website uses an eligible government domain' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q22",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "API integration list",
+        "public integration signals",
+        "backend API/service evidence",
+        "security practice evidence"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "integration applicability is organisation-specific",
+        "private API wiring is not publicly visible"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use public platform-link/API clues plus backend integration evidence to verify required government-platform integration where applicable.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q23",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "screenshots across related sites/apps",
+        "brand/logo/color/layout tokens",
+        "navigation/component similarity"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "requires user-supplied related properties",
+        "legitimate sub-brands can differ"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use VLM and design-token extraction to compare visual identity consistency across declared related sites/apps.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation records related website/app manifests and Q23 screenshot inputs for visual-consistency comparison. It does not claim cross-property consistency without supplied related properties and accepted VLM/reviewer judgement."
+    },
+    {
+      "clause_id": "Q24",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "social media links/icons",
+        "official profile URLs",
+        "link accessibility labels",
+        "profile reachability"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "official profile ownership may require department confirmation"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public crawl link inventory to issue final failure when an exhausted scope has no social-media integration candidate. NLP/RAG and reachability checks remain required before claiming official profile ownership or integration quality.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "Q25",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "visible text corpus",
+        "language segmentation",
+        "spelling/grammar suggestions",
+        "domain glossary exceptions"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "proper nouns/acronyms can be false positives"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public visible-text evidence to issue final failures for concrete placeholder, junk/encoding, dummy-text, or excessive-punctuation markers. Full spelling/grammar judgement remains blocked until language-aware NLP with government glossary exceptions is benchmarked.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation screens visible instruction text for operation verbs combined with sensory characteristics such as colour, shape, size, visual position, orientation or sound. Semantic context and equivalent non-sensory labelling remain NLP/RAG and rendered interaction review boundaries."
+    },
+    {
+      "clause_id": "A01",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "image inventory",
+        "alt attributes",
+        "rendered image context",
+        "VLM image-description comparison"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "decorative images require semantic judgement"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public crawl image inventory to issue final failures for missing alt attributes. VLM/rendered evidence remains required before claiming alt-text quality or decorative intent passes.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A02",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "audio/video assets",
+        "transcript alternatives",
+        "media metadata"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "embedded third-party media may hide tracks"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Detect media assets and use media/transcript extraction plus NLP to verify text alternatives.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered media DOM evidence inventories audio/video elements and nearby transcript/equivalent signals. Final equivalence, prerecorded/live applicability and content adequacy require semantic/VLM or reviewer judgement."
+    },
+    {
+      "clause_id": "A03",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "synchronized media tracks",
+        "caption files",
+        "rendered media controls"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "live/third-party players may not expose tracks"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Detect caption tracks/files and use media analysis/OCR sampling where captions are rendered in-player.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered media DOM evidence inventories video elements and caption/subtitle track signals. Caption quality, synchronization and media applicability require semantic/VLM or reviewer judgement."
+    },
+    {
+      "clause_id": "A04",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "video assets",
+        "audio-description tracks",
+        "alternative text/media pages"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "quality of description needs human-calibrated confidence"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use media metadata, linked alternatives and VLM scene sampling to identify whether audio description/alternative is provided.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered media DOM evidence inventories video elements, description tracks and transcript fallback signals. Adequacy of visual-information alternatives requires semantic/VLM or reviewer judgement."
+    },
+    {
+      "clause_id": "A05",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "live media embeds",
+        "caption support indicators",
+        "player controls"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "live caption availability may vary by broadcast time"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Detect live synchronized media and caption support signals with browser automation and media inspection.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered media DOM evidence identifies live-media candidates from page context and caption-track signals. Live status and real-time caption adequacy require workflow review."
+    },
+    {
+      "clause_id": "A06",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "video assets",
+        "audio description tracks",
+        "transcripts",
+        "scene/audio mismatch indicators"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "cannot fully judge every frame without expensive media analysis"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use media metadata and VLM-assisted scene sampling to detect presence of audio description/alternatives.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered media DOM evidence inventories audio-description track and transcript fallback signals for video. Visual dependency and description adequacy require semantic/VLM review."
+    },
+    {
+      "clause_id": "A07",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "accessibility_tree",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Information, structure and relationships programmatically determined' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses mapped axe-core WCAG violations for final failure; axe passes remain supporting evidence only because automated tools do not prove all nuances."
+    },
+    {
+      "clause_id": "A08",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "accessibility_tree",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Meaningful sequence programmatically determined' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses mapped axe-core WCAG violations for final failure; positive meaningful-sequence proof remains bounded to automated coverage."
+    },
+    {
+      "clause_id": "A09",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "instructional text",
+        "visual-only references",
+        "component labels"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "contextual language can be subtle"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use NLP to detect instructions that rely only on shape, colour, size, visual location or sound.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation screens visible instruction text for operation verbs combined with sensory characteristics such as colour, shape, size, visual position, orientation or sound. Semantic context and equivalent non-sensory labelling remain NLP/RAG and rendered interaction review boundaries."
+    },
+    {
+      "clause_id": "A10",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Content does not restrict display orientation' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered responsive-layout evidence checks orientation/reflow candidates across configured viewports. Exact clause exceptions and complete-template coverage remain bounded."
+    },
+    {
+      "clause_id": "A11",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "accessibility_tree",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Input purpose can be programmatically determined' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses mapped axe-core WCAG violations for final failure of programmatic input-purpose issues; positive proof remains bounded."
+    },
+    {
+      "clause_id": "A12",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "rendered screenshots",
+        "text/icon/color cues",
+        "state variations"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "requires exercising UI states"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use VLM and DOM state inspection to flag cases where colour is the only conveyed signal.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation screens visible text for colour-only instruction candidates and records VLM screenshot inputs for visual-cue review. Final judgement requires rendered state/VLM or reviewer verification that non-colour cues exist."
+    },
+    {
+      "clause_id": "A13",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "HTML media element inventory",
+        "autoplay audio attributes",
+        "controls/muted attributes",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "custom scripted controls outside the audio element can be missed",
+        "static markup cannot prove playback duration"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public DOM media evidence to issue final failure when an audio element autoplays without native controls or muted state. Keep pass/ambiguous cases bounded until rendered playback-duration and custom-control evidence is available.",
+      "human_review_policy": [
+        "human review only for custom-control exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as failure-only automation. Final pass still requires rendered/browser evidence for playback duration and scripted controls."
+    },
+    {
+      "clause_id": "A14",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "accessibility_tree",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Text contrast ratio meets minimum threshold' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses mapped axe-core contrast violations for final failure; visual exceptions and dynamic states remain review boundaries."
+    },
+    {
+      "clause_id": "A15",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Text can be resized up to 200 percent' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses 200-percent text-resize rendered scenario for final failure when layout/text loss is observed; clean samples remain bounded."
+    },
+    {
+      "clause_id": "A16",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "vlm",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "vlm",
+      "supporting_tools": [
+        "playwright_screenshot",
+        "moondream_or_smolvlm",
+        "ocr_optional"
+      ],
+      "ai_roles": [
+        "vlm_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "images of text candidates",
+        "OCR text from images",
+        "DOM text alternatives"
+      ],
+      "confidence_ceiling": 0.8,
+      "false_positive_risks": [
+        "logos and essential images of text are exceptions"
+      ],
+      "evidence_channels": [
+        "screenshot",
+        "rendered_dom",
+        "visual_model_output"
+      ],
+      "automation_strategy": "Use OCR/VLM to detect images of text and compare against DOM text alternatives.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation screens image filename/alt/title evidence for possible images of text and records VLM screenshot inputs for OCR/visual review. Final judgement requires OCR/VLM or reviewer confirmation and exception handling."
+    },
+    {
+      "clause_id": "A17",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Content reflows without two-dimensional scrolling' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A18",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "accessibility_tree",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Non-text contrast meets minimum threshold' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses mapped axe-core non-text contrast violations for final failure; complete dynamic-state coverage remains bounded."
+    },
+    {
+      "clause_id": "A19",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Text spacing changes do not cause loss' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses WCAG text-spacing rendered scenario for final failure when clipping/overflow/text loss is observed; clean samples remain bounded."
+    },
+    {
+      "clause_id": "A20",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Hover or focus content is dismissible and persistent' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Safe rendered interaction probes collect bounded hover/focus-triggered content evidence. Exact dismissible/hoverable/persistent behavior requires workflow review."
+    },
+    {
+      "clause_id": "A21",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'All functionality is keyboard operable' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A22",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Keyboard focus is not trapped' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A23",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Character-key shortcuts are controllable' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation inventories explicit single-character aria-keyshortcuts and broader rendered keyboard-shortcut candidates such as accesskey, inline key handlers and application-role regions. Final turn-off/remap/focus-only verification requires clause-specific interaction or developer evidence."
+    },
+    {
+      "clause_id": "A24",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Users can control time limits' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation inventories rendered time-limit candidates including meta refresh, timer regions and countdown/session text markers. Final extend/adjust/turn-off verification requires workflow timing or backend/authenticated evidence."
+    },
+    {
+      "clause_id": "A25",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Moving or auto-updating content can be paused' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered media evidence detects audio/video presence and likely autoplay/media-control risks. Final timing and pause/stop/hide behavior require rendered workflow review."
+    },
+    {
+      "clause_id": "A26",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'No flashing above threshold' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation inventories rendered flashing candidates including rapid CSS animation, animated GIF and marquee/moving-region signals. Final flashing-threshold conformance requires frame/pixel analysis of affected regions."
+    },
+    {
+      "clause_id": "A27",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM/HTML signal",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "script-injected skip links may be missed by static HTML",
+        "alternate bypass mechanisms can require rendered/keyboard review"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Skip navigation link available' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A28",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM/HTML signal",
+        "rendered page sample",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "script-generated html attributes may require rendered verification",
+        "sampled pages may miss template variants"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Page or app screen title describes topic or purpose' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A29",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Sequential focus order preserves meaning' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Keyboard traversal records bounded Tab sequences and potential focus-order gaps. Meaningful sequence still requires visual/task-order review."
+    },
+    {
+      "clause_id": "A30",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "link text",
+        "accessible names",
+        "image alt text inside links",
+        "destination URL",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "generic links can be understandable only from broader context",
+        "contextual purpose quality still requires NLP/accessibility-tree judgement"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Issue final failure only for links with no programmatically determinable accessible name. Keep generic text such as 'read more' as bounded NLP/context review candidates.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, contextual link-purpose quality, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as a guarded failure-only path for unnamed links. Full link-purpose judgement across surrounding context remains an NLP/RAG/accessibility-tree enhancement."
+    },
+    {
+      "clause_id": "A31",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM/HTML signal",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "dynamic menus may expose additional page-location mechanisms",
+        "sampled pages may miss template variants"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Multiple ways to locate a page' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A32",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "headings",
+        "labels",
+        "form label association counts",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "semantic heading and label descriptiveness still requires NLP/contextual judgement"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Issue final failure only for directly observable empty heading text or missing programmatic labels. Keep missing H1, skipped heading levels, and semantic descriptiveness as bounded review/NLP candidates.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, semantic descriptiveness, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as a guarded failure-only path for direct empty heading/missing label evidence. Full semantic heading/label purpose judgement remains an NLP/RAG enhancement, not a deterministic shortcut."
+    },
+    {
+      "clause_id": "A33",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Keyboard focus indicator is visible' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Keyboard traversal records focus movement and flags potential focus visibility/order gaps. Visual focus indicator quality still requires screenshot/style review."
+    },
+    {
+      "clause_id": "A34",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Gesture functionality has single-pointer alternative' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Safe rendered interaction probes collect bounded gesture-alternative evidence through allowlisted controls. Complete gesture workflow coverage remains bounded."
+    },
+    {
+      "clause_id": "A35",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Pointer cancellation is supported' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Safe rendered interaction probes collect bounded pointer-cancellation evidence through allowlisted controls. Full pointer-event semantics require workflow review."
+    },
+    {
+      "clause_id": "A36",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "accessibility_tree",
+        "tool_result"
+      ],
+      "automation_strategy": "Use accessibility engine evidence to evaluate 'Accessible name contains visible label text' against the official GIGW statement, preserving page-level evidence and confidence limits. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Uses mapped axe-core parsing/accessibility-tree violations for final failure; broad parser conformance remains bounded."
+    },
+    {
+      "clause_id": "A37",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Motion-operated functionality has alternatives' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Safe rendered interaction probes collect bounded motion-operated functionality evidence where discoverable. Sensor/motion behavior requires targeted workflow review."
+    },
+    {
+      "clause_id": "A38",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "page URL",
+        "DOM/HTML signal",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "script-generated html attributes may require rendered verification",
+        "sampled pages may miss template variants"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use rule evidence to evaluate 'Default language is programmatically determined' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A39",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "mixed-language text spans",
+        "lang attributes",
+        "script/language detection"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "proper names and technical terms are exceptions"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use language detection to flag passages whose language differs from declared/default language without markup.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered regional-script samples and language markers provide passage-language evidence candidates. Exact passage language detection requires NLP/review."
+    },
+    {
+      "clause_id": "A40",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Focus does not trigger context change' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Safe rendered interaction probes collect bounded focus-triggered context-change evidence. Complete workflow coverage remains bounded."
+    },
+    {
+      "clause_id": "A41",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Input changes do not unexpectedly change context' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Safe rendered interaction probes collect bounded input-triggered context-change evidence. Complete workflow coverage remains bounded."
+    },
+    {
+      "clause_id": "A42",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Repeated navigation order is consistent' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A43",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "repeated components across pages",
+        "labels/icons/actions",
+        "accessible names"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "component matching across templates can be uncertain"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use cross-page component clustering and NLP/VLM labels to verify consistent identification.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A44",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "forms",
+        "invalid control state",
+        "aria-describedby/description association counts",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "static invalid states may not cover every dynamic validation workflow",
+        "avoid submitting real data or irreversible forms"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public form markup to issue final failure when invalid controls are already exposed but fewer controls have associated description/error text than invalid controls. Keep clean/untested forms bounded until safe rendered validation probes verify dynamic error messages.",
+      "human_review_policy": [
+        "human review required for dynamic validation workflows and ambiguous form states",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as failure-only automation for static invalid-control states lacking enough associated descriptions. Dynamic form validation workflows remain browser-automation/review boundaries."
+    },
+    {
+      "clause_id": "A45",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "axe/pa11y result",
+        "accessibility tree node",
+        "WCAG mapping",
+        "page URL and selector"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use deterministic public DOM form-control evidence to evaluate accessible label presence for 'Labels or instructions are provided for user input'. Axe/accessibility-tree evidence remains a higher-assurance follow-up channel for dynamic form states.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A46",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "forms",
+        "validation errors",
+        "correction suggestion text",
+        "field context"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "some errors have no known correction suggestion"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use safe browser form probes and NLP to verify known error suggestions are provided.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A47",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "legal/financial/data-changing forms",
+        "review/confirm/reverse safeguards",
+        "backend workflow evidence"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "must not perform real transactions or legal submissions during audit"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Classify high-impact submissions, exercise safe pre-submit flows, and verify safeguards with backend workflow evidence where required.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A48",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "beautifulsoup_html_parser",
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "HTML id inventory",
+        "page URL",
+        "duplicate id value and count"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use static HTML id inventory plus accessibility engine evidence to evaluate whether markup identifiers are unique within each document, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation can issue a final fail when duplicate ids are observed and a final pass only when duplicate-id evidence is clean across an exhausted crawl scope."
+    },
+    {
+      "clause_id": "A49",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "accessibility_engine",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "accessibility_engine",
+      "supporting_tools": [
+        "axe-core",
+        "pa11y",
+        "playwright_accessibility_tree"
+      ],
+      "ai_roles": [
+        "accessibility_mapping",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "public DOM control/name inventory",
+        "page URL and selector",
+        "matched/missing condition"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "automated accessibility tools do not cover every WCAG nuance",
+        "dynamic UI states may need scripted coverage"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public DOM evidence to issue final failures for static programmatic-name gaps in form controls, iframes and meaningful SVG/interface graphics. Accessibility-tree/tool evidence remains required before claiming complete role/state/value pass.",
+      "human_review_policy": [
+        "human review for WCAG criteria not fully covered by automated tools",
+        "tool violations remain evidence-backed but may require triage"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "A50",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "rendered page state",
+        "viewport/browser result",
+        "interaction or emulation output",
+        "page URL"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "stateful interactions can be missed",
+        "browser rendering differs across environments"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser automation evidence to evaluate 'Status messages are programmatically determinable' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Rendered live-region/status-message evidence inventories live/status regions and invalid-control candidates. Assistive-technology announcement behavior requires workflow testing."
+    },
+    {
+      "clause_id": "S01",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "security audit clearance certificate",
+        "issuer",
+        "validity",
+        "system scope",
+        "production hosting date"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "certificate authenticity may require issuer verification"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "S02",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "security_passive",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "security_passive",
+      "supporting_tools": [
+        "tls_probe",
+        "security_headers",
+        "cookie_flag_checks",
+        "passive_zap_baseline_optional"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "TLS configuration",
+        "security headers",
+        "cookie flags",
+        "passive vulnerability signals",
+        "hosting configuration evidence"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "public headers cannot prove full hosting hardening"
+      ],
+      "evidence_channels": [
+        "public_security_probe",
+        "http_headers",
+        "tls_metadata"
+      ],
+      "automation_strategy": "Use passive security scanner checks for public signals and backend evidence for hosting CIA controls. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map to audited origin/host and security probe result, with affected URL scope noted.",
+      "notes": "Uses passive public security evidence for final failure on confirmed non-HTTPS transport; stronger TLS/header signals remain partial unless backend hosting controls are supplied."
+    },
+    {
+      "clause_id": "S03",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "security policy",
+        "privacy policy",
+        "contingency management plan",
+        "approval evidence"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "approval authority validity may require organisation confirmation"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L01",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "crawl graph",
+        "navigation hierarchy",
+        "sitemap",
+        "IA/content taxonomy",
+        "orphan/deep pages"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "planning intent cannot be fully proven from public structure"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use crawl graph analytics and NLP clustering to assess whether information architecture is coherent and planned.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L02",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "project objectives document",
+        "measurable KPI statements",
+        "scope documents"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "objectives may exist outside website evidence"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use backend Web Quality Manual/project evidence to verify clear, concise and measurable objectives.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L03",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "Web Information Manager designation order",
+        "contact/role evidence",
+        "responsibility mapping"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "designation authenticity may require official confirmation"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L04",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "availability checks",
+        "performance timings",
+        "error responses",
+        "recovery/scalability evidence"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "single audit run cannot prove long-term availability"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser performance audits, repeated availability checks and optional backend monitoring evidence.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L05",
+      "catalog_automation_level": "backend_audit_required",
+      "catalog_check_method": "backend_audit",
+      "implementation_status": "backend_required",
+      "public_testability": "backend_required",
+      "best_possible_automation": "backend_audit_required",
+      "primary_method": "backend_audit",
+      "supporting_tools": [
+        "evidence_upload",
+        "rag_policy_checklist",
+        "review_workflow",
+        "backend_evidence_upload",
+        "backend_document_review"
+      ],
+      "ai_roles": [
+        "document_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "hosting provider evidence",
+        "data centre/CSP location",
+        "IP/ASN geolocation",
+        "cloud region metadata"
+      ],
+      "confidence_ceiling": 0.86,
+      "false_positive_risks": [
+        "CDN and geolocation databases can be misleading"
+      ],
+      "evidence_channels": [
+        "backend_evidence",
+        "backend_document_evidence",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use public IP/ASN geolocation as a preliminary signal and backend hosting/data-centre evidence for final confidence.",
+      "human_review_policy": [
+        "human verifies document authority/authenticity before final certification",
+        "AI result is advisory until backend evidence is accepted"
+      ],
+      "page_level_mapping": "Map to uploaded evidence item and affected site/module; attach public page URL only when the backend evidence references one.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L06",
+      "catalog_automation_level": "external_tool",
+      "catalog_check_method": "browser_automation",
+      "implementation_status": "partially_implemented",
+      "public_testability": "public",
+      "best_possible_automation": "external_tool",
+      "primary_method": "browser_automation",
+      "supporting_tools": [
+        "playwright",
+        "browser_viewport_matrix",
+        "rendered_dom_snapshot"
+      ],
+      "ai_roles": [
+        "browser_judgement",
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "cross-device/browser screenshots",
+        "viewport test results",
+        "bandwidth/performance profiles"
+      ],
+      "confidence_ceiling": 0.88,
+      "false_positive_risks": [
+        "cannot cover every device/browser combination"
+      ],
+      "evidence_channels": [
+        "rendered_dom",
+        "browser_interaction",
+        "screenshot"
+      ],
+      "automation_strategy": "Use browser/device matrix testing and VLM/layout diff to verify target device/platform behavior.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L07",
+      "catalog_automation_level": "automated",
+      "catalog_check_method": "rule",
+      "implementation_status": "implemented",
+      "public_testability": "public",
+      "best_possible_automation": "automated",
+      "primary_method": "rule",
+      "supporting_tools": [
+        "httpx",
+        "beautifulsoup",
+        "playwright_dom"
+      ],
+      "ai_roles": [
+        "rag_mapping",
+        "llm_fix_generation"
+      ],
+      "required_evidence": [
+        "internal/external link inventory",
+        "HTTP status results",
+        "redirect chains",
+        "page source URL"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "temporary server failures",
+        "links requiring authentication"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "passive_link_status"
+      ],
+      "automation_strategy": "Use bounded multi-page link checking with retry/HEAD-GET fallback and page-specific broken-link mapping.",
+      "human_review_policy": [
+        "human review only for exceptions, ambiguity, or appeal of automated evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented with bounded static and rendered-route discovery, passive HEAD/GET checking, validated redirects, temporary-failure retry, page-specific mapping, explicit unverified states and a pass gate that requires exhausted untruncated scope."
+    },
+    {
+      "clause_id": "L08",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "under-construction text/link indicators",
+        "placeholder pages",
+        "coming-soon patterns",
+        "page URLs"
+      ],
+      "confidence_ceiling": 0.94,
+      "false_positive_risks": [
+        "news about construction may be false positive"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public crawl page signals to issue final failures for confirmed under-construction or placeholder pages. NLP/RAG remains required for ambiguous keyword mentions and clean-scope pass claims.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Target automation classification: manual review is a confidence/authenticity gate, not the default method. Implementation status is intentionally conservative and reflects only checks currently present in code."
+    },
+    {
+      "clause_id": "L09",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "partially_implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "visible text corpus",
+        "spell-check results",
+        "language-specific dictionaries",
+        "page URLs"
+      ],
+      "confidence_ceiling": 0.82,
+      "false_positive_risks": [
+        "proper nouns, schemes and transliteration terms can be false positives"
+      ],
+      "evidence_channels": [
+        "public_crawl",
+        "rendered_text",
+        "rag_clause_context"
+      ],
+      "automation_strategy": "Use NLP spell checking with glossary exceptions and page-specific evidence.",
+      "human_review_policy": [
+        "human review required for low-confidence or high-impact AI judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Current implementation screens public visible text for common spelling-error candidates, junk/encoding markers and repeated-character artefacts. Full spelling correctness still requires language-specific NLP dictionaries, glossary/proper-noun handling and reviewer validation."
+    },
+    {
+      "clause_id": "L10",
+      "catalog_automation_level": "ai_assisted",
+      "catalog_check_method": "nlp",
+      "implementation_status": "implemented",
+      "public_testability": "partial_public",
+      "best_possible_automation": "ai_assisted",
+      "primary_method": "nlp",
+      "supporting_tools": [
+        "beautifulsoup_text_extraction",
+        "playwright_rendered_text",
+        "indic_nlp",
+        "local_llm_rag"
+      ],
+      "ai_roles": [
+        "nlp_judgement",
+        "rag_mapping",
+        "llm_fix_generation",
+        "confidence_scoring"
+      ],
+      "required_evidence": [
+        "visible text sample",
+        "Unicode/junk character markers",
+        "page URL",
+        "language link evidence"
+      ],
+      "confidence_ceiling": 0.9,
+      "false_positive_risks": [
+        "short samples may miss encoding defects elsewhere",
+        "exact parity may not be required for all dynamic content"
+      ],
+      "evidence_channels": [
+        "public_crawl"
+      ],
+      "automation_strategy": "Use public visible-text evidence to issue final failure for concrete mojibake, replacement-character or junk Unicode markers. Keep bilingual parity, spelling and cross-language semantic similarity as bounded NLP/RAG work until reviewed model evidence is available.",
+      "human_review_policy": [
+        "human review required for bilingual parity and spelling judgements",
+        "AI must cite retrieved official clause text and observed evidence"
+      ],
+      "page_level_mapping": "Map each finding to the exact page URL, selector or screenshot region that produced the evidence; aggregate only after page-level evidence is preserved.",
+      "notes": "Implemented as failure-only automation for direct Unicode/mojibake markers. The foundation also builds multilingual page-pair manifests and bounded language-target crawls, but bilingual semantic parity and spelling judgement remain NLP/RAG review boundaries."
+    }
+  ],
+  "summary": {
+    "implemented": 44,
+    "partially_implemented": 36,
+    "backend_required": 8,
+    "implemented_clause_percentage": 50.0
+  }
+}

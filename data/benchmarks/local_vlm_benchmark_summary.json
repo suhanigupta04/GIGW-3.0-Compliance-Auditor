@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "benchmark_file": "data\\benchmarks\\local_vlm_reviewed_regression_v1.json",
+  "asset_dir": "data\\benchmarks\\visual_assets",
+  "case_count": 13,
+  "contract_valid": true,
+  "invalid_case_ids": [],
+  "production_note": "This builds a reviewed synthetic VLM benchmark corpus. It does not run a VLM by itself. Use run_ai_benchmark_suite.py with an Ollama vision adapter to benchmark an actual open-source visual model."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "gigw-auditor-browser-tools",
+  "private": true,
+  "scripts": {
+    "verify:axe": ".\\.venv\\Scripts\\python.exe scripts\\verify_axe_runtime.py"
+  },
+  "dependencies": {
+    "axe-core": "4.12.0"
+  }
+}

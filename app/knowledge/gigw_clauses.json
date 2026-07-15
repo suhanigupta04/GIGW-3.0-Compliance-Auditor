@@ -4,7 +4,7 @@
     "guideline_version": "GIGW 3.0",
     "catalog_status": "official_full",
     "provenance_required": true,
-    "last_verified_at": "2026-06-02",
+    "last_verified_at": "2026-06-03",
     "source_last_updated": "2026-05-08",
     "expected_total_clauses": 88,
     "expected_domain_counts": {
@@ -18,7 +18,9 @@
       "https://guidelines.india.gov.in/gigw3/",
       "https://guidelines.india.gov.in/new-features-of-gigw-3-0/"
     ],
-    "notes": "Quality guidelines Q01-Q25, Accessibility guidelines A01-A50, Cybersecurity guidelines S01-S03, and Lifecycle guidelines L01-L10 are mapped from official GIGW source pages."
+    "notes": "Quality guidelines Q01-Q25, Accessibility guidelines A01-A50, Cybersecurity guidelines S01-S03, and Lifecycle guidelines L01-L10 are mapped from official GIGW source pages. Automation metadata was recalibrated on 2026-06-03 to avoid treating evaluator manual testing language as non-automatable by default.",
+    "automation_metadata_policy": "automation_level and check_method describe target maximum defensible automation, not only the current prototype implementation.",
+    "catalog_record_hash_algorithm": "sha256-canonical-json-v1"
   },
   "clauses": [
     {
@@ -44,8 +46,12 @@
       "tags": [
         "identity",
         "homepage",
-        "visual"
-      ]
+        "visual",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "91cc1d815f619ed22cdce80484e73b958102f3489deeaa7fff9d9137245a5190"
     },
     {
       "clause_id": "Q02",
@@ -70,8 +76,12 @@
       "tags": [
         "ownership",
         "header",
-        "footer"
-      ]
+        "footer",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "7393a1fad42a818d185e20a3cf7e488b35c44ba53a5f8209aeaf048fd8075411"
     },
     {
       "clause_id": "Q03",
@@ -83,9 +93,9 @@
       "government_action": "If any published government document/report is being reproduced on the government organisation?s website/app, whether as excerpts or in full, the organisation must cite the source of the same (complete title of the document/report, along with the name of the owner organisation and the year of publication).",
       "developer_action": "Ensure provision of appropriate data input fields in the CMS to input the source (owner organisation of each published document/report and the year of publication).",
       "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity with this.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 3",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -95,8 +105,12 @@
       "source_line_end": 149,
       "tags": [
         "documents",
-        "source-attribution"
-      ]
+        "source-attribution",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "44a8fcb046738675a475695b7f05885f5345dda9b974ccf35ca2b0dc03c365b6"
     },
     {
       "clause_id": "Q04",
@@ -120,8 +134,12 @@
       "source_line_end": 157,
       "tags": [
         "copyright",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "bfad46747e4e8c949e6d3287dd66f4c040e0b147a5e3923611bc872c8c923928"
     },
     {
       "clause_id": "Q05",
@@ -145,8 +163,11 @@
       "source_line_end": 164,
       "tags": [
         "freshness",
-        "homepage"
-      ]
+        "homepage",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "e51323be76fe477aff4e64a27a645745c4c0adfaf7a1274228b34a7921d5e563"
     },
     {
       "clause_id": "Q06",
@@ -160,7 +181,7 @@
       "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity with this.",
       "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 6",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -170,8 +191,12 @@
       "source_line_end": 175,
       "tags": [
         "downloadable-material",
-        "metadata"
-      ]
+        "metadata",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "c87510ad86c7dbf4ada7745b0b7eaf4cf9e02056f814bc0f220c31fed63ef7e0"
     },
     {
       "clause_id": "Q07",
@@ -185,7 +210,7 @@
       "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity with this.",
       "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 7",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -196,8 +221,12 @@
       "tags": [
         "documents",
         "schemes",
-        "metadata"
-      ]
+        "metadata",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "a6b16c933681ec2af1ff044dd97860c00e9df41c3ccfbf6fbab580b734578853"
     },
     {
       "clause_id": "Q08",
@@ -211,7 +240,7 @@
       "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity with this.",
       "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 8",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -221,8 +250,12 @@
       "source_line_end": 195,
       "tags": [
         "archival",
-        "freshness"
-      ]
+        "freshness",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "bf79890685e8c678d8f2fe3a6c1b89835249ef4ce4baf2b53e892c39dcfbe5e0"
     },
     {
       "clause_id": "Q09",
@@ -234,9 +267,9 @@
       "government_action": "The government organisation must prepare the content describing itself for the About us section.",
       "developer_action": "Ensure the website/app has an About us page.",
       "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
-      "automation_level": "automated",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 9",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -246,8 +279,12 @@
       "source_line_end": 203,
       "tags": [
         "required-page",
-        "about-us"
-      ]
+        "about-us",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7"
     },
     {
       "clause_id": "Q10",
@@ -259,9 +296,9 @@
       "government_action": "Provide complete contact information on the Contact us or Who?s who sections or on the Directory page, including the telephone numbers/fax numbers, postal address and email addresses, along with the timings, if any, earmarked for personal/public dealing.",
       "developer_action": "Ensure that the CMS has the provision to publish the contact details of citizen-facing functionaries in the government organisation.",
       "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity with this.",
-      "automation_level": "automated",
+      "automation_level": "ai_assisted",
       "severity": "critical",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 10",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -271,8 +308,12 @@
       "source_line_end": 211,
       "tags": [
         "required-page",
-        "citizen-contact"
-      ]
+        "citizen-contact",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "909086d76ae7e4504b3d194ac99a8a5fcdda741d49fdeeba5187b98238a862c4"
     },
     {
       "clause_id": "Q11",
@@ -284,9 +325,9 @@
       "government_action": "Ensure feedback received is processed on a regular basis.",
       "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
       "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
-      "automation_level": "automated",
+      "automation_level": "backend_audit_required",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "backend_audit",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 11",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -296,8 +337,12 @@
       "source_line_end": 219,
       "tags": [
         "feedback",
-        "required-page"
-      ]
+        "required-page",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d"
     },
     {
       "clause_id": "Q12",
@@ -321,8 +366,11 @@
       "source_line_end": 225,
       "tags": [
         "national-portal",
-        "required-link"
-      ]
+        "required-link",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "4193470378c76c8c65b3951f17475cba66dddbc4fa7b62fabcc6d8a9e3e3cd53"
     },
     {
       "clause_id": "Q13",
@@ -334,9 +382,9 @@
       "government_action": "None.",
       "developer_action": "Ensure use of Unicode characters when using Hindi/Regional language fonts & also, testing of the website on multiple browsers and versions of browsers, operating systems, connection speeds and screen resolutions to ensure access by all and no loss of layout.",
       "evaluator_action": "The evaluator shall manually test the website on different browsers for verifying conformity to this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 13",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -347,8 +395,12 @@
       "tags": [
         "browser-testing",
         "unicode",
-        "regional-language"
-      ]
+        "regional-language",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "755ede9f56d03daf1c23f1ec35f7106c9f18c5a5802bb9e23be4d428171b094f"
     },
     {
       "clause_id": "Q14",
@@ -360,9 +412,9 @@
       "government_action": "None.",
       "developer_action": "Must include Help content which allows for an easy and convenient navigation for the visitor to the website/app (e.g., online help, how to open files of certain formats, how to access audio/video on the portal, kinds of plug-ins required etc.). Further, the content which clarifies the purpose of the website/app as well as its policies for the visitors should also be included in this category. Help should be linked from all pages of the website/app and should be displayed in a consistent location across the website.",
       "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity to this checkpoint.",
-      "automation_level": "automated",
+      "automation_level": "ai_assisted",
       "severity": "minor",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 14",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -372,8 +424,12 @@
       "source_line_end": 242,
       "tags": [
         "help",
-        "required-page"
-      ]
+        "required-page",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "b1a8dde2fe351d471f0726fabb9ba618b07e28b0de448587f0d8d238a7ee874e"
     },
     {
       "clause_id": "Q15",
@@ -387,7 +443,7 @@
       "evaluator_action": "The evaluator shall test the website by using browser extension/ tool for verifying conformity to this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "browser_automation",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 15",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -397,8 +453,12 @@
       "source_line_end": 251,
       "tags": [
         "responsive-design",
-        "css"
-      ]
+        "css",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "59d1854a3924356cd665fe88c0cc14cccc3c1176a1efe070caefc7665eff2598"
     },
     {
       "clause_id": "Q16",
@@ -412,7 +472,7 @@
       "evaluator_action": "The evaluator shall test the website by using browser extension/ tool for verifying conformity to this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "browser_automation",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 16",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -422,8 +482,12 @@
       "source_line_end": 259,
       "tags": [
         "css",
-        "readability"
-      ]
+        "readability",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "9b2960999ff2ef551658f2147778c759064b72ebedc411b460fcdc2e77e59864"
     },
     {
       "clause_id": "Q17",
@@ -448,8 +512,11 @@
       "tags": [
         "metadata",
         "language",
-        "title"
-      ]
+        "title",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "242675106459683df9fe1c03219d3a0dd795829a966ac31123efd195dcba4d11"
     },
     {
       "clause_id": "Q18",
@@ -461,9 +528,9 @@
       "government_action": "The government organisation must ensure the availability of minimum content on the homepage/homescreen and subsequent pages/screens as prescribed in the guideline.",
       "developer_action": "Ensure providing the minimum content as prescribed by the GIGW guidelines referred on the homepage/homescreen as well as the subsequent pages/screens.",
       "evaluator_action": "The evaluator shall manually test it for verifying conformity to this checkpoint.",
-      "automation_level": "automated",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 18",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -475,8 +542,12 @@
         "minimum-content",
         "homepage",
         "sitemap",
-        "search"
-      ]
+        "search",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "b6260a62d63ef7e1124913826e22a9ddfa600782070d8689e2624ed82f0d759a"
     },
     {
       "clause_id": "Q19",
@@ -490,7 +561,7 @@
       "evaluator_action": "The evaluator shall test the website by using browser extension/ tool for verifying compliance to this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "accessibility_engine",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 19",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -500,8 +571,12 @@
       "source_line_end": 303,
       "tags": [
         "tables",
-        "markup"
-      ]
+        "markup",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "0db03b9a95244f637a07556ffa65a59aa3980775e164a45339a2ebd37ceea8d5"
     },
     {
       "clause_id": "Q20",
@@ -513,9 +588,9 @@
       "government_action": "None.",
       "developer_action": "Ensure testing with font properties such that the text must print correctly on an A4 size paper.",
       "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "minor",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 20",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -525,8 +600,12 @@
       "source_line_end": 312,
       "tags": [
         "print",
-        "a4"
-      ]
+        "a4",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "764ad172a0829c5e9a41c910243c96756065417114d55f3e6e9a30e22d0e9d5d"
     },
     {
       "clause_id": "Q21",
@@ -551,8 +630,11 @@
       "tags": [
         "domain",
         "authenticity",
-        "audit-mode-sensitive"
-      ]
+        "audit-mode-sensitive",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "bb350c8f9c0020a8c90fa13b7b2eacaa44ad94775a6657ba2a15b563cfa85f27"
     },
     {
       "clause_id": "Q22",
@@ -576,8 +658,12 @@
       "source_line_end": 332,
       "tags": [
         "api-integration",
-        "platform-integration"
-      ]
+        "platform-integration",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "3661e35b3fdb24fdb20c76856e6be355d375f2ccb6b0c1b339e033bec63fc321"
     },
     {
       "clause_id": "Q23",
@@ -601,8 +687,12 @@
       "source_line_end": 339,
       "tags": [
         "visual-consistency",
-        "information-architecture"
-      ]
+        "information-architecture",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "2b273f40a12239beee72398615640f70a6df9908a20f23c7141ef0a7465268e0"
     },
     {
       "clause_id": "Q24",
@@ -616,7 +706,7 @@
       "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
       "automation_level": "ai_assisted",
       "severity": "minor",
-      "check_method": "vlm",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Quality Guideline 24",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -626,8 +716,12 @@
       "source_line_end": 346,
       "tags": [
         "social-media",
-        "integration"
-      ]
+        "integration",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "e0b322a584470e900a1f81c433df4de810eb878ba95a28ff90cc8a715042972d"
     },
     {
       "clause_id": "Q25",
@@ -651,8 +745,11 @@
       "source_line_end": 355,
       "tags": [
         "language-quality",
-        "nlp"
-      ]
+        "nlp",
+        "target-max-automation",
+        "ai-core"
+      ],
+      "catalog_record_hash": "af23ba689ea34f7a18ae1884602cf5dcb1e63ddf3f3c904559d913bb4e9c7ef5"
     },
     {
       "clause_id": "A01",
@@ -666,7 +763,7 @@
       "evaluator_action": "The evaluator will test it manually and by using the accessibility extension to browser/ accessibility plug-in/web accessibility tool to check the conformity of this checkpoint.",
       "automation_level": "ai_assisted",
       "severity": "critical",
-      "check_method": "accessibility_engine",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.1.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 1",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -677,8 +774,12 @@
       "tags": [
         "wcag",
         "alt-text",
-        "images"
-      ]
+        "images",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "181480e1a61aff5117aa71386c7b06b936d489c24da1f77929b81bf58235658b"
     },
     {
       "clause_id": "A02",
@@ -690,9 +791,9 @@
       "government_action": "Create the alternate for time-based media, i.e, transcript in case audio only and transcript or audio track in case of video only content. Captions are not needed when the synchronised media is itself an alternate presentation of information that is also presented via text on the Web page.",
       "developer_action": "Make provision to provide alternatives for time-based media.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.2.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 2",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -703,8 +804,12 @@
       "tags": [
         "wcag",
         "media",
-        "transcript"
-      ]
+        "transcript",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "b91b1544eebb3223246200b1d9d01b78e430ec6fb55bed921673df9f807f9c6a"
     },
     {
       "clause_id": "A03",
@@ -716,9 +821,9 @@
       "government_action": "The government organisations must create captions to provide the part of the content available via the audio track. Captions not only include dialogue but identify who is speaking and include non-speech information conveyed through sound, including meaningful sound effects.",
       "developer_action": "Ensure that the captions are available with audio content.",
       "evaluator_action": "The evaluator will test the it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.2.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 3",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -729,8 +834,12 @@
       "tags": [
         "wcag",
         "media",
-        "captions"
-      ]
+        "captions",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "80bada1fb16e9fede7e7438844c598f6a467235660b2080c38fb19783c533efb"
     },
     {
       "clause_id": "A04",
@@ -742,9 +851,9 @@
       "government_action": "The government organisations must provide audio description of the video content. The audio description augments the audio portion of the presentation with the information needed when the video portion is not available. Alternatively, all of the information in the synchronised media may be provided in text form.",
       "developer_action": "Developer must provide provision for publishing the alternative for time-based media or audio description of the pre-recorded video content.",
       "evaluator_action": "The evaluator will test the it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.2.3",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 4",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -755,8 +864,12 @@
       "tags": [
         "wcag",
         "media",
-        "audio-description"
-      ]
+        "audio-description",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "f404e674e87b8c5a93f7b84e0a704e997aa1219b3fabce3428e72e1820353010"
     },
     {
       "clause_id": "A05",
@@ -768,9 +881,9 @@
       "government_action": "The government organisation must provide captions for live audio content.",
       "developer_action": "Provide provision to publish captions.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.2.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 5",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -781,8 +894,12 @@
       "tags": [
         "wcag",
         "media",
-        "captions"
-      ]
+        "captions",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "51d5fe1b29cd0e011396aa5354f860f2a665dd3db6a1df8f0f22a7814e811818"
     },
     {
       "clause_id": "A06",
@@ -794,9 +911,9 @@
       "government_action": "Provide Audio description of pre-recorded video content.",
       "developer_action": "Provide provision to publish audio description.",
       "evaluator_action": "The evaluator will test it manually a check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.2.5",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 6",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -807,8 +924,12 @@
       "tags": [
         "wcag",
         "media",
-        "audio-description"
-      ]
+        "audio-description",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "5394440597f1be9ea08dd76d76d6c48516b899b29a49c8e1ce3b3c5c1c731215"
     },
     {
       "clause_id": "A07",
@@ -833,8 +954,12 @@
       "tags": [
         "wcag",
         "structure",
-        "semantics"
-      ]
+        "semantics",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "60042058716d87b677d5a248f35bb725953b2b67789c0192cf9613aab696f220"
     },
     {
       "clause_id": "A08",
@@ -858,8 +983,12 @@
       "source_line_end": 453,
       "tags": [
         "wcag",
-        "reading-order"
-      ]
+        "reading-order",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "084a754860edd9a9f8d66ba8f82277fb686dccf49cb9ecc691952d41a0524be3"
     },
     {
       "clause_id": "A09",
@@ -871,9 +1000,9 @@
       "government_action": "None.",
       "developer_action": "Provide additional information in content that relies solely on sensory characteristics of components such as shape, size, visual location, orientation, or sound. This can be done by providing textual identification of items that otherwise rely only on sensory information to be understood.",
       "evaluator_action": "The evaluator will test it manually and by using the assistive technology to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 1.3.3",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 9",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -883,8 +1012,12 @@
       "source_line_end": 463,
       "tags": [
         "wcag",
-        "sensory-characteristics"
-      ]
+        "sensory-characteristics",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "03d496d65b45248230f2ae60d290108c5784aaa414cdd32c9fa97ae42113d919"
     },
     {
       "clause_id": "A10",
@@ -898,7 +1031,7 @@
       "evaluator_action": "The evaluator will test it manually and by using the accessibility extension to browser/accessibility plug-in/web accessibility tool/assistive technology to check the conformity of this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "accessibility_engine",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 1.3.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 10",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -909,8 +1042,12 @@
       "tags": [
         "wcag",
         "orientation",
-        "responsive-design"
-      ]
+        "responsive-design",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "3e815a1cbc878e28c1ffd300e12ea3ae81928242f1bc74df7e497448f7eaac6c"
     },
     {
       "clause_id": "A11",
@@ -935,8 +1072,12 @@
       "tags": [
         "wcag",
         "forms",
-        "autocomplete"
-      ]
+        "autocomplete",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "44ea185a9955d9d80ce5a6498a61fc77bbb7e55ccb7a384d33d10c82ed937dce"
     },
     {
       "clause_id": "A12",
@@ -948,9 +1089,9 @@
       "government_action": "None.",
       "developer_action": "Developers must ensure that information conveyed by colour differences is also conveyed explicitly in text, and provide redundant visual cues such as underlining links.",
       "evaluator_action": "The evaluator will test it manually and by using the Accessibility extension to browser/accessibility plug-in/web accessibility tool/assistive technology to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "vlm",
       "wcag_reference": "WCAG 2.1 - 1.4.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 12",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -961,8 +1102,12 @@
       "tags": [
         "wcag",
         "colour",
-        "visual-cues"
-      ]
+        "visual-cues",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "a358f86e42a08acfa40fb89b07f3bd2ee79981348203a9d1cb12c0e5a21f813f"
     },
     {
       "clause_id": "A13",
@@ -974,9 +1119,9 @@
       "government_action": "None.",
       "developer_action": "Ensure that sound that plays automatically when a page loads stops within 3 seconds or provide a control at the beginning of the page to turn the sound off.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 1.4.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 13",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -987,8 +1132,12 @@
       "tags": [
         "wcag",
         "audio",
-        "autoplay"
-      ]
+        "autoplay",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "9a238cd454cb24b70aabac0313efefce86c59dc20146db20aac08f11a447ae51"
     },
     {
       "clause_id": "A14",
@@ -1013,8 +1162,12 @@
       "tags": [
         "wcag",
         "contrast",
-        "text"
-      ]
+        "text",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "f350155e91311250bd80f2851e78ca627526bc2ef04dfa330471a900c9d94f4f"
     },
     {
       "clause_id": "A15",
@@ -1028,7 +1181,7 @@
       "evaluator_action": "The evaluator will test it manually and by using the Accessibility extension to browser/accessibility plug-in/web accessibility tool to check the conformity of this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "accessibility_engine",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 1.4.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 15",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1039,8 +1192,12 @@
       "tags": [
         "wcag",
         "resize-text",
-        "zoom"
-      ]
+        "zoom",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "bc026964ea2e580b6cca06ad11692b924708894eee0bc7f74bed95be64fd3f56"
     },
     {
       "clause_id": "A16",
@@ -1065,8 +1222,12 @@
       "tags": [
         "wcag",
         "images-of-text",
-        "ocr"
-      ]
+        "ocr",
+        "target-max-automation",
+        "vlm",
+        "ai-core"
+      ],
+      "catalog_record_hash": "782c89394fdde191bc1c8b62b32184f907277cf8fae92c78acd9a2ab16d71ef8"
     },
     {
       "clause_id": "A17",
@@ -1080,7 +1241,7 @@
       "evaluator_action": "The evaluator will test it manually and by using the web accessibility tool to check the conformity of this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "accessibility_engine",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 1.4.10",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 17",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1091,8 +1252,12 @@
       "tags": [
         "wcag",
         "reflow",
-        "responsive-design"
-      ]
+        "responsive-design",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "8b9216165d3ded40528642cae566381286736d648fd14fc47b0e6a2ee338ba3d"
     },
     {
       "clause_id": "A18",
@@ -1117,8 +1282,12 @@
       "tags": [
         "wcag",
         "contrast",
-        "ui-components"
-      ]
+        "ui-components",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "da5577eb3c8997ebb0885592c07c75879320a829592cc0539d75a41d8a7b27af"
     },
     {
       "clause_id": "A19",
@@ -1132,7 +1301,7 @@
       "evaluator_action": "The evaluator will test it manually and by using the accessibility extension to browser/accessibility plug-in/web accessibility tool/assistive technology to check the conformity of this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "accessibility_engine",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 1.4.12",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 19",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1142,8 +1311,12 @@
       "source_line_end": 583,
       "tags": [
         "wcag",
-        "text-spacing"
-      ]
+        "text-spacing",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "e3bd8db6eff5f865f5e6f21946e8879a98fdb4ba19ebdaa139dea7442eab99d4"
     },
     {
       "clause_id": "A20",
@@ -1155,9 +1328,9 @@
       "government_action": "None.",
       "developer_action": "Ensure additional content triggered by pointer hover or keyboard focus can be dismissed, remains hover-able where applicable, and persists until the trigger is removed, the user dismisses it, or the information is no longer valid.",
       "evaluator_action": "The evaluator will test it manually and by using the accessibility extension to browser/accessibility plug-in/web accessibility tool/assistive technology to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 1.4.13",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 20",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1168,8 +1341,12 @@
       "tags": [
         "wcag",
         "hover",
-        "focus"
-      ]
+        "focus",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "7f7da9ed37d2fddd3c838dfec3837cac454fa5137b38229d9010b5d2e11e508c"
     },
     {
       "clause_id": "A21",
@@ -1181,9 +1358,9 @@
       "government_action": "None.",
       "developer_action": "Developers must identify all functionality and check that all functionality can be accessed using only the keyboard or keyboard interface, while considering functions performed using both mouse and keyboard together.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "critical",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.1.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 21",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1193,8 +1370,12 @@
       "source_line_end": 605,
       "tags": [
         "wcag",
-        "keyboard"
-      ]
+        "keyboard",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "37cbd1ad3de9c3f2b1c71b16b148dc77fa1bcd8ef808cc54260136a6d87dcc44"
     },
     {
       "clause_id": "A22",
@@ -1206,9 +1387,9 @@
       "government_action": "None.",
       "developer_action": "Developers must ensure that focus can be moved away from a component using only a keyboard interface, and if it is not possible the user is advised of the method for moving focus away.",
       "evaluator_action": "The evaluator will test it manually and by using assistive technology to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "critical",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.1.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 22",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1219,8 +1400,12 @@
       "tags": [
         "wcag",
         "keyboard",
-        "focus"
-      ]
+        "focus",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "221f2f30990efdca93c730a99470b831ff1fda098b044265bbb9fe87939e4c3f"
     },
     {
       "clause_id": "A23",
@@ -1232,9 +1417,9 @@
       "government_action": "None.",
       "developer_action": "Where shortcuts use only character keys without modifiers, provision must be given to allow users to turn off or reconfigure those shortcuts unless the shortcut is only active when a particular user interface component has focus.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.1.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 23",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1245,8 +1430,12 @@
       "tags": [
         "wcag",
         "keyboard",
-        "shortcuts"
-      ]
+        "shortcuts",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "51cdcea755737d36e9d30b9a641d8630bc02e32dcc0ccedbda37180de854b313"
     },
     {
       "clause_id": "A24",
@@ -1258,9 +1447,9 @@
       "government_action": "None.",
       "developer_action": "Developers must ensure that users can turn off, adjust, or extend time limits where possible, including warning users before time expires and giving an option to extend the time limit with a simple action.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.2.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 24",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1270,8 +1459,12 @@
       "source_line_end": 641,
       "tags": [
         "wcag",
-        "time-limit"
-      ]
+        "time-limit",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "8ea0eadd81a1aeab555cb390473b39ff63091c316bf2df5cb6155ee588909090"
     },
     {
       "clause_id": "A25",
@@ -1283,9 +1476,9 @@
       "government_action": "None.",
       "developer_action": "Allow content to be paused and restarted from where it was paused, use script to scroll content with a pause mechanism, or create blinking content that lasts for less than 5 seconds.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.2.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 25",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1296,8 +1489,12 @@
       "tags": [
         "wcag",
         "motion",
-        "auto-update"
-      ]
+        "auto-update",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "b9fe42cdffbee7ed7923b5ff289f49bb1f7fa1e510e7d930aac7ef396a71288b"
     },
     {
       "clause_id": "A26",
@@ -1311,7 +1508,7 @@
       "evaluator_action": "The evaluator will test it manually and by using web accessibility tool to check the conformity of this checkpoint.",
       "automation_level": "external_tool",
       "severity": "critical",
-      "check_method": "accessibility_engine",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.3.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 26",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1322,8 +1519,12 @@
       "tags": [
         "wcag",
         "flashing",
-        "seizure"
-      ]
+        "seizure",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "55d0cbf955aad3a546a8bef2d0334c1e9c1d2175dc8cefc582e0ba7a8b9387b0"
     },
     {
       "clause_id": "A27",
@@ -1348,8 +1549,11 @@
       "tags": [
         "wcag",
         "keyboard",
-        "navigation"
-      ]
+        "navigation",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "8618d02af39f1a263eb73ce991e24f551b6d7e6a2d19e87edccb15f082536bac"
     },
     {
       "clause_id": "A28",
@@ -1373,8 +1577,11 @@
       "source_line_end": 693,
       "tags": [
         "wcag",
-        "title"
-      ]
+        "title",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "7eb672758adda42290d567e155eaf7619de3f9da0167ee73169fd4e44d563275"
     },
     {
       "clause_id": "A29",
@@ -1386,9 +1593,9 @@
       "government_action": "Ensure correct reading order in PDF documents by structuring the document correctly before conversion to tagged PDF and repairing complex layouts where needed.",
       "developer_action": "Ensure that interactive elements receive focus in an order that follows sequences and relationships in the content, including correct tab and reading order in PDF documents.",
       "evaluator_action": "The evaluator will test it manually and by using the assistive technology to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.4.3",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 29",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1399,8 +1606,12 @@
       "tags": [
         "wcag",
         "focus-order",
-        "keyboard"
-      ]
+        "keyboard",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "a1afb98587c38c027b6618483ebf7ec1d8fb4d3df10826b48c916ee07a9b8a3f"
     },
     {
       "clause_id": "A30",
@@ -1412,9 +1623,9 @@
       "government_action": "None.",
       "developer_action": "Developer must ensure that the text of, or associated with, the link describes the purpose of the link, including document or web application links where applicable.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 2.4.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 30",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1424,8 +1635,12 @@
       "source_line_end": 711,
       "tags": [
         "wcag",
-        "links"
-      ]
+        "links",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "4ca6bc1af46597701a2d639ee66ab1740ff7973f668c21110586c99043a696d0"
     },
     {
       "clause_id": "A31",
@@ -1451,8 +1666,11 @@
         "wcag",
         "navigation",
         "search",
-        "sitemap"
-      ]
+        "sitemap",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "979f66b3b6c63e544fa434379b0070b638acd4025dddff4a4a0aac4253423711"
     },
     {
       "clause_id": "A32",
@@ -1464,9 +1682,9 @@
       "government_action": "None.",
       "developer_action": "Developers must specify headings using HTML heading tags with proper hierarchy and provide descriptive labels to help users identify specific components within the content.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 2.4.6",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 32",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1477,8 +1695,12 @@
       "tags": [
         "wcag",
         "headings",
-        "labels"
-      ]
+        "labels",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "b531ba12f5da35a29d3b4c74c0d6e31c01e8e01f63efdf17a7e4183876984284"
     },
     {
       "clause_id": "A33",
@@ -1490,9 +1712,9 @@
       "government_action": "None.",
       "developer_action": "When standard controls are used, users are informed of the focus location in a standard, predictable way; visual appearance may also be enhanced through style sheets.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.4.7",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 33",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1503,8 +1725,12 @@
       "tags": [
         "wcag",
         "keyboard",
-        "focus-visible"
-      ]
+        "focus-visible",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "b32cea481bee1081b1f679a93592bb64b6050196998397642d3b5e30394ae625"
     },
     {
       "clause_id": "A34",
@@ -1516,9 +1742,9 @@
       "government_action": "None.",
       "developer_action": "Developer must provide controls to achieve the same result as path based or multipoint gestures.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.5.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 34",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1529,8 +1755,12 @@
       "tags": [
         "wcag",
         "gestures",
-        "pointer"
-      ]
+        "pointer",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "5e63e83c04cc04ad882cc3d15967e1a976e27995be8048df978193900d5ddd59"
     },
     {
       "clause_id": "A35",
@@ -1542,9 +1772,9 @@
       "government_action": "None.",
       "developer_action": "Incorporate pointer cancellation by making activation occur on the up-event and ensuring drag-and-drop actions can be aborted or undone.",
       "evaluator_action": "The evaluator will test the website manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.5.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 35",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1555,8 +1785,12 @@
       "tags": [
         "wcag",
         "pointer",
-        "drag-and-drop"
-      ]
+        "drag-and-drop",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "2bcaf3f30e2eae8b6d4ff7ebfa16cd806a8d2f276805c2f2830b6ba4a8dbc5eb"
     },
     {
       "clause_id": "A36",
@@ -1581,8 +1815,12 @@
       "tags": [
         "wcag",
         "accessible-name",
-        "labels"
-      ]
+        "labels",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "e38f6a79199fb7e0dc8a6d28ddcb7b3fd923a41925f434286253f5ccddb9364c"
     },
     {
       "clause_id": "A37",
@@ -1594,9 +1832,9 @@
       "government_action": "None.",
       "developer_action": "For devices with sensors such as accelerometer and gyroscope inputs, motion-operated functionality must also be available by another mechanism and users must be able to turn off motion actuation.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 2.5.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 37",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1607,8 +1845,12 @@
       "tags": [
         "wcag",
         "motion",
-        "sensors"
-      ]
+        "sensors",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "053e67de920d3e83b02aeaf71b7de4c200f72e0ce093235de2fbe231336b2a02"
     },
     {
       "clause_id": "A38",
@@ -1632,8 +1874,11 @@
       "source_line_end": 799,
       "tags": [
         "wcag",
-        "language"
-      ]
+        "language",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "399dbf7bb658eb82f41e00d35122f9c52f851532d3041df0ba323952808373af"
     },
     {
       "clause_id": "A39",
@@ -1645,9 +1890,9 @@
       "government_action": "None.",
       "developer_action": "If there are changes in the default language of the document, including text equivalents such as captions, they should be clearly identified using the lang attribute; PDF passages can use the Lang entry.",
       "evaluator_action": "The evaluator will test it manually and by using the Accessibility extension to browser/Accessibility plug-in/Web Accessibility tool/Assistive Technology to check the conformity of this checkpoint.",
-      "automation_level": "external_tool",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "accessibility_engine",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 3.1.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 39",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1657,8 +1902,12 @@
       "source_line_end": 807,
       "tags": [
         "wcag",
-        "language"
-      ]
+        "language",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "8ebde35d6253a43847c5e641e5ba4ac1b1f9a50610c9d81aa1149d82a436355f"
     },
     {
       "clause_id": "A40",
@@ -1670,9 +1919,9 @@
       "government_action": "None.",
       "developer_action": "Ensure that all changes of context are triggered only by a specific action by the user, such as clicking a link or pressing a submit button, and not merely by moving focus to an element.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 3.2.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 40",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1683,8 +1932,12 @@
       "tags": [
         "wcag",
         "focus",
-        "context-change"
-      ]
+        "context-change",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "cc8b6d6c052ad1ba743ffa99bb4b127d733d90025d5c8a7eea66958e9a95a68e"
     },
     {
       "clause_id": "A41",
@@ -1696,9 +1949,9 @@
       "government_action": "None.",
       "developer_action": "Provide a submit button to initiate a change of context, or if a context change occurs, provide information to users about what will happen when a form control change causes that change.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 3.2.2",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 41",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1709,8 +1962,12 @@
       "tags": [
         "wcag",
         "forms",
-        "context-change"
-      ]
+        "context-change",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "ad832e3c0f546aa6a40cf6ee2c6dddd04912d8743d86df4fbd130a05ddcf8b9f"
     },
     {
       "clause_id": "A42",
@@ -1722,9 +1979,9 @@
       "government_action": "None.",
       "developer_action": "Ensure repeated components and navigational component links are presented in the same relative order each time they appear, while allowing other components to be inserted or removed without changing that relative order.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 3.2.3",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 42",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1735,8 +1992,12 @@
       "tags": [
         "wcag",
         "navigation",
-        "consistency"
-      ]
+        "consistency",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "76556e1e85ab09d11d62c5998ddec28e3525b2bce2614f119b12fb7a726cbc9a"
     },
     {
       "clause_id": "A43",
@@ -1748,9 +2009,9 @@
       "government_action": "None.",
       "developer_action": "Apply consistent labels on user interface components such as elements, links, and JavaScript objects that have the same function.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 3.2.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 43",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1761,8 +2022,12 @@
       "tags": [
         "wcag",
         "labels",
-        "consistency"
-      ]
+        "consistency",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "f00c31126e1a415f944287e6b9161c628f994bead4ba4c4b79b34aab5d2673e8"
     },
     {
       "clause_id": "A44",
@@ -1774,9 +2039,9 @@
       "government_action": "None.",
       "developer_action": "Errors must be identified to the user in text; additional indicators such as image or colour may also be used in addition to the text description.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 3.3.1",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 44",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1787,8 +2052,12 @@
       "tags": [
         "wcag",
         "forms",
-        "errors"
-      ]
+        "errors",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "07014bf897b3d0a5a82dbf7562aad6ab8915ccd6fadbd77e150253b0a8772014"
     },
     {
       "clause_id": "A45",
@@ -1813,8 +2082,12 @@
       "tags": [
         "wcag",
         "forms",
-        "labels"
-      ]
+        "labels",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "6fa21fa6c92e1d8bd3be1b600725e5e98382d0c492fd7964f1417623c8760a69"
     },
     {
       "clause_id": "A46",
@@ -1826,9 +2099,9 @@
       "government_action": "None.",
       "developer_action": "Provide text descriptions to identify required fields that were not completed or provide the correct format if values entered in a field have an incorrect format.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": "WCAG 2.1 - 3.3.3",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 46",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1839,8 +2112,12 @@
       "tags": [
         "wcag",
         "forms",
-        "errors"
-      ]
+        "errors",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "36a20473f55153ee0e1df582de576e12f40a05f29a4e00abd2630bbbfbb18456"
     },
     {
       "clause_id": "A47",
@@ -1852,9 +2129,9 @@
       "government_action": "None.",
       "developer_action": "Provide safeguards to avoid serious consequences resulting from mistakes, including reversibility, input checking, or review and confirmation before final submission.",
       "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
-      "automation_level": "manual",
+      "automation_level": "backend_audit_required",
       "severity": "critical",
-      "check_method": "manual",
+      "check_method": "backend_audit",
       "wcag_reference": "WCAG 2.1 - 3.3.4",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 47",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1865,8 +2142,12 @@
       "tags": [
         "wcag",
         "forms",
-        "legal-financial"
-      ]
+        "legal-financial",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393"
     },
     {
       "clause_id": "A48",
@@ -1891,8 +2172,12 @@
       "tags": [
         "wcag",
         "markup",
-        "validation"
-      ]
+        "validation",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "987bdb16f0be39b8241c091c486c8c45e2cf408ae27840e866d7088fe3b48808"
     },
     {
       "clause_id": "A49",
@@ -1917,8 +2202,12 @@
       "tags": [
         "wcag",
         "aria",
-        "components"
-      ]
+        "components",
+        "target-max-automation",
+        "accessibility_engine",
+        "automated-accessibility"
+      ],
+      "catalog_record_hash": "d5da7a8602f3d3ff251f0e636c1e9ead10f488ba30462e563eebdb7c1fa017a0"
     },
     {
       "clause_id": "A50",
@@ -1932,7 +2221,7 @@
       "evaluator_action": "The evaluator will test it manually and by using the Accessibility extension to browser/Accessibility plug-in/Web Accessibility tool/Assistive Technology to check the conformity of this checkpoint.",
       "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "accessibility_engine",
+      "check_method": "browser_automation",
       "wcag_reference": "WCAG 2.1 - 4.1.3",
       "gigw_reference": "GIGW 3.0 Accessibility Guideline 50",
       "source_url": "https://guidelines.india.gov.in/guidelines/",
@@ -1943,8 +2232,12 @@
       "tags": [
         "wcag",
         "status-message",
-        "aria"
-      ]
+        "aria",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "4cbfd9d2984a88b87b907e250ef2bfcbb8ecc00034e545a3d569f132a4c68a4d"
     },
     {
       "clause_id": "S01",
@@ -1970,8 +2263,12 @@
         "security-audit",
         "certificate",
         "backend-audit",
-        "owasp"
-      ]
+        "owasp",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7"
     },
     {
       "clause_id": "S02",
@@ -1983,9 +2280,9 @@
       "government_action": "Ensure hosting within India, secure DC/BCP/DR environments, disaster recovery drills, physical and cyber protections, hardened infrastructure, WAF availability, logging, monitoring, SFTP, disabled FTP for unknown users, and container security where applicable.",
       "developer_action": "Support secure hosting practices including disabling HTTP, enforcing HTTPS and HSTS, using valid SSL certificates, protecting web server configuration, removing obsolete software and weak protocols, limiting privileged access, monitoring logs, network segmentation, patching, isolated development environments, change control and server hardening.",
       "evaluator_action": "The evaluator verifies hosting-environment security controls and supporting evidence during security/backend audit.",
-      "automation_level": "backend_audit_required",
+      "automation_level": "external_tool",
       "severity": "critical",
-      "check_method": "backend_audit",
+      "check_method": "security_passive",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 2",
       "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
@@ -1999,8 +2296,11 @@
         "https",
         "hsts",
         "tls",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "security_passive"
+      ],
+      "catalog_record_hash": "7602d1155164c7c5c37656fb48868f89a3f67c74024fbb5f149a019ac1df67fb"
     },
     {
       "clause_id": "S03",
@@ -2027,8 +2327,12 @@
         "privacy-policy",
         "security-policy",
         "contingency-management",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585"
     },
     {
       "clause_id": "L01",
@@ -2040,9 +2344,9 @@
       "government_action": "Conduct a comprehensive study of stakeholder requirements before development and keep the site map available from the homepage or homescreen.",
       "developer_action": "Develop a site map or app screens and organise information logically under appropriate headings with no orphan pages.",
       "evaluator_action": "The evaluator will check that the site map is available from the homepage or homescreen, that links are available for each page, and that no orphan pages exist.",
-      "automation_level": "manual",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "manual",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Lifecycle Guideline 1",
       "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
@@ -2053,8 +2357,12 @@
       "tags": [
         "information-architecture",
         "sitemap",
-        "navigation"
-      ]
+        "navigation",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "7a1d0020224b0b6fa05a17e9fd0c10922833125a9f6508a36a367cbf1e3fc5c8"
     },
     {
       "clause_id": "L02",
@@ -2079,8 +2387,12 @@
       "tags": [
         "objectives",
         "wqm",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57"
     },
     {
       "clause_id": "L03",
@@ -2105,8 +2417,12 @@
       "tags": [
         "web-information-manager",
         "governance",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e"
     },
     {
       "clause_id": "L04",
@@ -2118,9 +2434,9 @@
       "government_action": "Allocate adequate resources for availability, performance, recovery and scalability, and maintain signed SLA or OLA where hosting is outsourced.",
       "developer_action": "Implement architecture and technical controls that support performance, scalability and recovery requirements.",
       "evaluator_action": "The evaluator will check availability, performance, recovery and scalability provisions and supporting SLA or OLA evidence.",
-      "automation_level": "backend_audit_required",
+      "automation_level": "external_tool",
       "severity": "critical",
-      "check_method": "backend_audit",
+      "check_method": "browser_automation",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Lifecycle Guideline 4",
       "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
@@ -2132,8 +2448,12 @@
         "availability",
         "performance",
         "sla",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "664fe339b52a5487aee77785caa2c90879c812de62ebb1a4f55e58b4a4fc5da0"
     },
     {
       "clause_id": "L05",
@@ -2158,8 +2478,12 @@
       "tags": [
         "hosting",
         "india",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "backend_audit",
+        "ai-core"
+      ],
+      "catalog_record_hash": "aedbf8249f457e36c540b9d9c0310f1c4f2c72aecea035114f8c7584251c095d"
     },
     {
       "clause_id": "L06",
@@ -2171,9 +2495,9 @@
       "government_action": "Ensure testing is performed as per target audience requirements and make test plans and results available.",
       "developer_action": "Test the website or app on multiple devices, browsers, operating systems, screen resolutions and bandwidths, and maintain testing records.",
       "evaluator_action": "The evaluator will verify during backend audit that testing has been carried out and evidence is available.",
-      "automation_level": "backend_audit_required",
+      "automation_level": "external_tool",
       "severity": "major",
-      "check_method": "backend_audit",
+      "check_method": "browser_automation",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Lifecycle Guideline 6",
       "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
@@ -2185,8 +2509,12 @@
         "testing",
         "devices",
         "browsers",
-        "backend-audit"
-      ]
+        "backend-audit",
+        "target-max-automation",
+        "browser_automation",
+        "rendered-browser"
+      ],
+      "catalog_record_hash": "c58fce757fc55e22f77a5d64a91c870df85a287880309564026f84d9014535e3"
     },
     {
       "clause_id": "L07",
@@ -2210,8 +2538,11 @@
       "source_line_end": 192,
       "tags": [
         "broken-links",
-        "crawler"
-      ]
+        "crawler",
+        "target-max-automation",
+        "rule"
+      ],
+      "catalog_record_hash": "4d2ea1c4a0fddcc5cb869efe599e9274cd63f0000871fe2a26dfa9588742dfab"
     },
     {
       "clause_id": "L08",
@@ -2223,9 +2554,9 @@
       "government_action": "Ensure that unfinished pages or sections are not published publicly and that incomplete content is removed or completed before release.",
       "developer_action": "Do not link to under-construction pages; remove placeholder, coming-soon and incomplete public pages from navigation and crawled content.",
       "evaluator_action": "The evaluator will check the website or app for under-construction pages and related indicators.",
-      "automation_level": "automated",
+      "automation_level": "ai_assisted",
       "severity": "major",
-      "check_method": "rule",
+      "check_method": "nlp",
       "wcag_reference": null,
       "gigw_reference": "GIGW 3.0 Lifecycle Guideline 8",
       "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
@@ -2235,8 +2566,12 @@
       "source_line_end": 200,
       "tags": [
         "under-construction",
-        "content-quality"
-      ]
+        "content-quality",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "104ab15c6b2f7af9a6d1c6c00bd5fa5817bb70ff4f41b172cf80ac28a36a07f0"
     },
     {
       "clause_id": "L09",
@@ -2261,8 +2596,11 @@
       "tags": [
         "spelling",
         "content-quality",
-        "nlp"
-      ]
+        "nlp",
+        "target-max-automation",
+        "ai-core"
+      ],
+      "catalog_record_hash": "7453a5d521c9699e3400d77a44f0ec8ef97d378113bd447862f42dc4e8740cd5"
     },
     {
       "clause_id": "L10",
@@ -2288,8 +2626,12 @@
         "language",
         "hindi",
         "english",
-        "unicode"
-      ]
+        "unicode",
+        "target-max-automation",
+        "nlp",
+        "ai-core"
+      ],
+      "catalog_record_hash": "53ead1913f699c08384c2cff74e6f2e06424d4811483020eeab73088384543d7"
     }
   ]
 }

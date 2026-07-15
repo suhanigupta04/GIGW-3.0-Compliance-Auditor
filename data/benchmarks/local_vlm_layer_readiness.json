@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "layer_id": "vlm_judgement",
+  "ready_for_scoring": false,
+  "violations": [
+    "adapter_gate: pass_rate 0.0769 below required 1.0000",
+    "adapter_gate: failed_cases 12 exceeds allowed 0",
+    "adapter_gate: evidence_citation_error count 12 exceeds allowed 0",
+    "adapter_gate: status_error count 24 exceeds allowed 0",
+    "adapter_gate: A01 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A02 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A03 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A04 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A05 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A06 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A12 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: A16 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: Q01 pass_rate 0.5000 below required 1.0000",
+    "adapter_gate: Q02 pass_rate 0.0000 below required 1.0000",
+    "adapter_gate: Q23 pass_rate 0.0000 below required 1.0000"
+  ],
+  "policy": {
+    "layer_id": "vlm_judgement",
+    "required_methods": [
+      "vlm"
+    ],
+    "required_ai_roles": [
+      "vlm_judgement"
+    ],
+    "required_clause_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A12",
+      "A16",
+      "Q01",
+      "Q02",
+      "Q23"
+    ],
+    "required_expected_statuses": [
+      "abstain",
+      "fail",
+      "partial"
+    ],
+    "min_total_cases": 11,
+    "min_cases_per_clause": 1,
+    "min_pass_rate": 1.0,
+    "min_per_clause_pass_rate": 1.0,
+    "require_all_reviewed": true,
+    "require_case_source": true,
+    "require_task_hash": true,
+    "require_expected_reviewer": true,
+    "allowed_source_types": [
+      "audit_task_plan_seed",
+      "real_public_site",
+      "reviewed_regression_fixture",
+      "synthetic_fixture"
+    ]
+  },
+  "coverage": {
+    "passed": true,
+    "violations": [],
+    "coverage": {
+      "total_cases": 13,
+      "clause_counts": {
+        "A01": 1,
+        "A02": 1,
+        "A03": 1,
+        "A04": 1,
+        "A05": 1,
+        "A06": 1,
+        "A12": 2,
+        "A16": 1,
+        "Q01": 2,
+        "Q02": 1,
+        "Q23": 1
+      },
+      "domain_counts": {
+        "accessibility": 9,
+        "quality": 4
+      },
+      "method_counts": {
+        "vlm": 13
+      },
+      "ai_role_counts": {
+        "vlm_judgement": 13
+      },
+      "expected_status_counts": {
+        "abstain": 1,
+        "fail": 1,
+        "partial": 11
+      },
+      "review_status_counts": {
+        "reviewed": 13
+      },
+      "cases_by_clause": {
+        "A01": [
+          "reviewed:benchmark:local_vlm:A01:partial_visual_evidence"
+        ],
+        "A02": [
+          "reviewed:benchmark:local_vlm:A02:partial_visual_evidence"
+        ],
+        "A03": [
+          "reviewed:benchmark:local_vlm:A03:partial_visual_evidence"
+        ],
+        "A04": [
+          "reviewed:benchmark:local_vlm:A04:partial_visual_evidence"
+        ],
+        "A05": [
+          "reviewed:benchmark:local_vlm:A05:partial_visual_evidence"
+        ],
+        "A06": [
+          "reviewed:benchmark:local_vlm:A06:partial_visual_evidence"
+        ],
+        "A12": [
+          "reviewed:benchmark:local_vlm:A12:colour_only_fail",
+          "reviewed:benchmark:local_vlm:A12:partial_visual_evidence"
+        ],
+        "A16": [
+          "reviewed:benchmark:local_vlm:A16:partial_visual_evidence"
+        ],
+        "Q01": [
+          "reviewed:benchmark:local_vlm:Q01:identity_present",
+          "reviewed:benchmark:local_vlm:Q01:no_identity_abstain"
+        ],
+        "Q02": [
+          "reviewed:benchmark:local_vlm:Q02:owner_present"
+        ],
+        "Q23": [
+          "reviewed:benchmark:local_vlm:Q23:partial_visual_evidence"
+        ]
+      }
+    },
+    "config": {
+      "min_total_cases": 11,
+      "required_clause_ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A12",
+        "A16",
+        "Q01",
+        "Q02",
+        "Q23"
+      ],
+      "required_domains": [],
+      "required_methods": [
+        "vlm"
+      ],
+      "required_ai_roles": [
+        "vlm_judgement"
+      ],
+      "required_expected_statuses": [
+        "abstain",
+        "fail",
+        "partial"
+      ],
+      "min_cases_per_clause": 1,
+      "require_all_reviewed": true
+    }
+  },
+  "quality": {
+    "passed": true,
+    "violations": [],
+    "quality": {
+      "total_cases": 13,
+      "reviewed_case_count": 13,
+      "reviewed_case_ratio": 1.0,
+      "source_type_counts": {
+        "reviewed_regression_fixture": 13
+      },
+      "review_status_counts": {
+        "reviewed": 13
+      },
+      "missing_source_case_ids": [],
+      "missing_task_hash_case_ids": [],
+      "missing_reviewer_case_ids": []
+    },
+    "config": {
+      "require_case_source": true,
+      "require_task_hash": true,
+      "require_expected_reviewer": true,
+      "allowed_source_types": [
+        "audit_task_plan_seed",
+        "real_public_site",
+        "reviewed_regression_fixture",
+        "synthetic_fixture"
+      ],
+      "min_reviewed_case_ratio": 1.0
+    }
+  },
+  "adapter_gate": {
+    "passed": false,
+    "violations": [
+      "pass_rate 0.0769 below required 1.0000",
+      "failed_cases 12 exceeds allowed 0",
+      "evidence_citation_error count 12 exceeds allowed 0",
+      "status_error count 24 exceeds allowed 0",
+      "A01 pass_rate 0.0000 below required 1.0000",
+      "A02 pass_rate 0.0000 below required 1.0000",
+      "A03 pass_rate 0.0000 below required 1.0000",
+      "A04 pass_rate 0.0000 below required 1.0000",
+      "A05 pass_rate 0.0000 below required 1.0000",
+      "A06 pass_rate 0.0000 below required 1.0000",
+      "A12 pass_rate 0.0000 below required 1.0000",
+      "A16 pass_rate 0.0000 below required 1.0000",
+      "Q01 pass_rate 0.5000 below required 1.0000",
+      "Q02 pass_rate 0.0000 below required 1.0000",
+      "Q23 pass_rate 0.0000 below required 1.0000"
+    ],
+    "config": {
+      "min_pass_rate": 1.0,
+      "max_failed_cases": 0,
+      "max_adapter_errors": 0,
+      "max_validation_errors": 0,
+      "max_evidence_citation_errors": 0,
+      "max_status_errors": 0,
+      "min_per_clause_pass_rate": 1.0
+    }
+  },
+  "readiness_note": "AI layer readiness is a release gate. Passing it means the benchmark corpus, review provenance, and adapter output quality satisfy this policy; it does not by itself create audit findings."
+}

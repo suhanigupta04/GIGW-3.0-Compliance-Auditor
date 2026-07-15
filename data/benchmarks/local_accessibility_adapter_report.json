@@ -1,0 +1,762 @@
+{
+  "schema_version": "1.0",
+  "adapter_id": "local_accessibility/axe_wcag_mapping",
+  "summary": {
+    "total_cases": 12,
+    "passed_cases": 12,
+    "failed_cases": 0,
+    "pass_rate": 1.0,
+    "failed_case_ids": [],
+    "adapter_error_count": 0
+  },
+  "metrics": {
+    "per_clause": {
+      "A07": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A08": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A11": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A14": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A18": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A36": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A45": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A48": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A49": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q19": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "expected_status_counts": {
+      "abstain": 1,
+      "fail": 10,
+      "partial": 1
+    },
+    "candidate_status_counts": {
+      "abstain": 1,
+      "fail": 10,
+      "partial": 1
+    },
+    "error_counts": {},
+    "confidence": {
+      "count": 12,
+      "min": 0.0,
+      "max": 0.95,
+      "mean": 0.8458
+    }
+  },
+  "results": [
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:Q19:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:Q19:fail",
+          "clause_id": "Q19",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Quality Guideline 19",
+          "evidence_ids": [
+            "ev:accessibility:q19:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: q19-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q19",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:Q19:fail",
+        "clause_id": "Q19",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Quality Guideline 19",
+        "evidence_ids": [
+          "ev:accessibility:q19:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: q19-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:Q19:fail",
+        "clause_id": "Q19",
+        "recorded_at": "2026-07-11T06:38:49.495972+00:00",
+        "request_hash": "e38ee390a38d41efffe6101bc40966991d0a53bd062dedc77d8261f35b61b4ce",
+        "response_schema_hash": "7f916f4c2b8a906656ceae75d41fa834b86018db755f4840689abafe8e9cedca",
+        "evidence_packet_hash": "a6c4377a3ffe48c9c98f2a84f1c4ed0f2d4ef764f5c6b932dcc3ef621c771c19",
+        "retrieval_context_hash": "28c1eec88007845dba9eb22bc5a96423fcbb4b8ca7f086c999160e7844ef1e52",
+        "catalog_record_hash": "0db03b9a95244f637a07556ffa65a59aa3980775e164a45339a2ebd37ceea8d5",
+        "reference": "GIGW 3.0 Quality Guideline 19",
+        "candidate_hash": "0b03a769c7e4c565e83b22f707c0d8446df255ceb3c79aab837f66be49d24902"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A07:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A07:fail",
+          "clause_id": "A07",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 7",
+          "evidence_ids": [
+            "ev:accessibility:a07:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a07-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A07",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A07:fail",
+        "clause_id": "A07",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 7",
+        "evidence_ids": [
+          "ev:accessibility:a07:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a07-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A07:fail",
+        "clause_id": "A07",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "18bb90b08cbba91a36a43ce8aa84929515f907d6bdc54b3d4c42a00fa5342dea",
+        "response_schema_hash": "b7eb4fd38800f6ff14369093349adb118458124a572e14eb4eb49169546c7165",
+        "evidence_packet_hash": "35db68e1283ff2adf253645a5ad745d2a79bb004ee1314e50437b5958c455f9b",
+        "retrieval_context_hash": "474b6ae6302d9a45291fea5606553c8d324c47ce3765e295efb32d1c1500103f",
+        "catalog_record_hash": "60042058716d87b677d5a248f35bb725953b2b67789c0192cf9613aab696f220",
+        "reference": "GIGW 3.0 Accessibility Guideline 7",
+        "candidate_hash": "016cdcbd86a9fc8280b000c9fa0eb517947587d3a4b51c2fca1ec45259eb0e67"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A08:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A08:fail",
+          "clause_id": "A08",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 8",
+          "evidence_ids": [
+            "ev:accessibility:a08:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a08-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A08",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A08:fail",
+        "clause_id": "A08",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 8",
+        "evidence_ids": [
+          "ev:accessibility:a08:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a08-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A08:fail",
+        "clause_id": "A08",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "e7599dd2507dc6f4e1fd8624ec7341ad75d4f03b59fc8cacd9944fd829dc9310",
+        "response_schema_hash": "0075cc29453e7e5599c73acc881ef841655284f5ac8b6cde558a905a13e23057",
+        "evidence_packet_hash": "d73d5be7982583f4187c1329d8d3e9259f5428a30ac6f95327b478c46986fe6c",
+        "retrieval_context_hash": "da7cb2f6c1035a542580d866c68685f3185c79e9b8cf1eba653ec722c8b483d2",
+        "catalog_record_hash": "084a754860edd9a9f8d66ba8f82277fb686dccf49cb9ecc691952d41a0524be3",
+        "reference": "GIGW 3.0 Accessibility Guideline 8",
+        "candidate_hash": "ccb7aa07dcda69d58e9a06f56d50b675d3cfd5665bf0d0fbbbfeaa1722753c23"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A11:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A11:fail",
+          "clause_id": "A11",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 11",
+          "evidence_ids": [
+            "ev:accessibility:a11:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a11-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A11",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A11:fail",
+        "clause_id": "A11",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 11",
+        "evidence_ids": [
+          "ev:accessibility:a11:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a11-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A11:fail",
+        "clause_id": "A11",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "ebd5cc2ffa4034dd1b1d5d300cd8bb96d575a9e58966d62486955be86858c8b1",
+        "response_schema_hash": "65ca2ecfc32cfeb70b825a784adc6753f4d2af36e5ad1bb569e279d6d429eb42",
+        "evidence_packet_hash": "8a93de5776eb79b88cb81641d1bf6d019e151b4f03e32c5abcb9d225e8ca250f",
+        "retrieval_context_hash": "131af90ac0897ff077c8dd84c8f2d9adf66fe9a41f9ce2f55a8d89b17b36e862",
+        "catalog_record_hash": "44ea185a9955d9d80ce5a6498a61fc77bbb7e55ccb7a384d33d10c82ed937dce",
+        "reference": "GIGW 3.0 Accessibility Guideline 11",
+        "candidate_hash": "c3eec31ee0c436bb78f77389564cff003f7a9d94f60df8529cfc1c6f1ecd8fce"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A14:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A14:fail",
+          "clause_id": "A14",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 14",
+          "evidence_ids": [
+            "ev:accessibility:a14:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a14-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A14",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A14:fail",
+        "clause_id": "A14",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 14",
+        "evidence_ids": [
+          "ev:accessibility:a14:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a14-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A14:fail",
+        "clause_id": "A14",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "7b03adc7254497055730d65bb9749cc286653eb6c51e93f77a4eb38e99feadfe",
+        "response_schema_hash": "bfe549f39b0060d5685924426e2d4784717e66f46d8962fa4e8cb7821095ea1e",
+        "evidence_packet_hash": "839b1503180e088b57ac3af79e0740331a049a5bd48666c34a219cc287c7c0ee",
+        "retrieval_context_hash": "f5f2c9f5a3dbaf7e9e524c2ff3b585b16f45e6f3faf38c331e4e6bf4f817ea3d",
+        "catalog_record_hash": "f350155e91311250bd80f2851e78ca627526bc2ef04dfa330471a900c9d94f4f",
+        "reference": "GIGW 3.0 Accessibility Guideline 14",
+        "candidate_hash": "75df34c4d36e987cd1713f8b90d12ad0aea40d894a61adfbb34306c7527ade3a"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A18:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A18:fail",
+          "clause_id": "A18",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 18",
+          "evidence_ids": [
+            "ev:accessibility:a18:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a18-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A18",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A18:fail",
+        "clause_id": "A18",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 18",
+        "evidence_ids": [
+          "ev:accessibility:a18:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a18-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A18:fail",
+        "clause_id": "A18",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "2518914896e5ed6b1c929e58c0a23c25e4ceeb26de4ea5e4a6715eaad8ea547e",
+        "response_schema_hash": "f5dde8830e27b098ce521b1d5af1348bfb97bed6f873cda53ea7af570d420404",
+        "evidence_packet_hash": "8db19a3572a505cc8c679ec44ac4251da2a436f3cdf01c1e85c8b66e8290bed3",
+        "retrieval_context_hash": "11cd5485225be1063e372d060ff63ff8d13c4ddc1fdbe58b1b665c381c437960",
+        "catalog_record_hash": "da5577eb3c8997ebb0885592c07c75879320a829592cc0539d75a41d8a7b27af",
+        "reference": "GIGW 3.0 Accessibility Guideline 18",
+        "candidate_hash": "98aea0a667de50f16b8f4c2001d6bab0aed0eebb8abac8aa844f7c069d5cf25a"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A36:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A36:fail",
+          "clause_id": "A36",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 36",
+          "evidence_ids": [
+            "ev:accessibility:a36:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a36-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A36",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A36:fail",
+        "clause_id": "A36",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 36",
+        "evidence_ids": [
+          "ev:accessibility:a36:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a36-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A36:fail",
+        "clause_id": "A36",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "9ac77430b3a0cfb1b2a7a6e65ef34b2db817193fc0d6929a7989053b353b0ddd",
+        "response_schema_hash": "93adb0fcb2d5adc850f4523d9e02cf6e856904b3106fc716db024a8a9e12e2c6",
+        "evidence_packet_hash": "b5a85a0cf957504a413357f6ae533c33f4592d64e1e62b6c03769ddd53b20129",
+        "retrieval_context_hash": "fdaea266756c87e7cbdc95c3a72d1d64c2680cfb0b4422b7b62b269a4baf9d34",
+        "catalog_record_hash": "e38f6a79199fb7e0dc8a6d28ddcb7b3fd923a41925f434286253f5ccddb9364c",
+        "reference": "GIGW 3.0 Accessibility Guideline 36",
+        "candidate_hash": "c782d60c587532979e182851c56c875469e1ae26b5cbe497745e5bb7f5f5977c"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A45:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A45:fail",
+          "clause_id": "A45",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 45",
+          "evidence_ids": [
+            "ev:accessibility:a45:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a45-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A45",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A45:fail",
+        "clause_id": "A45",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 45",
+        "evidence_ids": [
+          "ev:accessibility:a45:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a45-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A45:fail",
+        "clause_id": "A45",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "190e375d44c6acc13d346584e1e5a488ab749844fb384ac7333ed2d94cb18b73",
+        "response_schema_hash": "1b68a1fe04287c7e62a6755ddacc03adedcfc2d29f020b5e467e573871d8bd35",
+        "evidence_packet_hash": "18f2a1e45c73fe8e833b4c89ee14e9af32238cedd81501811b7a970fae4b8083",
+        "retrieval_context_hash": "c46edec61ecf786070b2ca3beffe954d4b72795b0f7105d17ba0a8f19fdb7d4f",
+        "catalog_record_hash": "6fa21fa6c92e1d8bd3be1b600725e5e98382d0c492fd7964f1417623c8760a69",
+        "reference": "GIGW 3.0 Accessibility Guideline 45",
+        "candidate_hash": "8381dbf6a3576a1edbc8a82b9ea67554ba7bf97a40fe884a63722c56fb62bdb8"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A48:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A48:fail",
+          "clause_id": "A48",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 48",
+          "evidence_ids": [
+            "ev:accessibility:a48:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a48-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A48",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A48:fail",
+        "clause_id": "A48",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 48",
+        "evidence_ids": [
+          "ev:accessibility:a48:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a48-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A48:fail",
+        "clause_id": "A48",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "9c4534e5036f025502b177be00e5e74b2744df067a5c06e9516892040ec11739",
+        "response_schema_hash": "168ffec93edba28709532db01d703ca699a2b2fb608e49cc0c7b66010a1f0621",
+        "evidence_packet_hash": "0e1a7dd0b2eb6937d4f6b2288270f35e5c663a51f3704179e087579caf690573",
+        "retrieval_context_hash": "d1ae618036ab85d8a7cc9430c69a84633c9075f6ac96ad7b07230857b083b2c0",
+        "catalog_record_hash": "987bdb16f0be39b8241c091c486c8c45e2cf408ae27840e866d7088fe3b48808",
+        "reference": "GIGW 3.0 Accessibility Guideline 48",
+        "candidate_hash": "9c0309b966e909d7da4529277da72652286222071abe565cf314bdeffcc6ceb7"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A49:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A49:fail",
+          "clause_id": "A49",
+          "status": "fail",
+          "confidence": 0.95,
+          "reference": "GIGW 3.0 Accessibility Guideline 49",
+          "evidence_ids": [
+            "ev:accessibility:a49:fail"
+          ],
+          "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a49-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+          "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A49",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A49:fail",
+        "clause_id": "A49",
+        "status": "fail",
+        "confidence": 0.95,
+        "reference": "GIGW 3.0 Accessibility Guideline 49",
+        "evidence_ids": [
+          "ev:accessibility:a49:fail"
+        ],
+        "reasoning_summary": "Local accessibility mapping found 1 axe-core violation rule(s) mapped to this GIGW clause. Rules: a49-rule. Fail is emitted only because this task explicitly permits final fail judgement.",
+        "recommended_action": "Correct the cited axe-core violations and rerun the rendered accessibility audit.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A49:fail",
+        "clause_id": "A49",
+        "recorded_at": "2026-07-11T06:38:49.497734+00:00",
+        "request_hash": "71d87ca03ed7235cfba528884f26cc7b6e52f1539471bbac0eea091c385833f5",
+        "response_schema_hash": "20610eee8fef64e1145244628e22dad369c86910c5e01303f2f3ee6a4d30795c",
+        "evidence_packet_hash": "76415f8b1ff008a8346faf748507efedd5412cf1e7b217dee5f4e20c2dd6889f",
+        "retrieval_context_hash": "cd9ce27a098b6f89000c9b41ac3c6d17c751a1bf93df26b916c9a64e6bc0f213",
+        "catalog_record_hash": "d5da7a8602f3d3ff251f0e636c1e9ead10f488ba30462e563eebdb7c1fa017a0",
+        "reference": "GIGW 3.0 Accessibility Guideline 49",
+        "candidate_hash": "e46c04dbbe1c93eb7b38e036879038cc9d09d91abf385e6a1ae8f0c826eafb7e"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A07:partial",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A07:partial",
+          "clause_id": "A07",
+          "status": "partial",
+          "confidence": 0.65,
+          "reference": "GIGW 3.0 Accessibility Guideline 7",
+          "evidence_ids": [
+            "ev:accessibility:a07:partial"
+          ],
+          "reasoning_summary": "Local accessibility mapping found axe-core evidence for this GIGW clause with 0 violation and 1 incomplete rule(s). Rules: aria-valid-attr. This is a bounded mapping observation, not a full pass.",
+          "recommended_action": "Review the cited axe-core evidence and confirm any incomplete results manually.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A07",
+      "expected_status": "partial",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A07:partial",
+        "clause_id": "A07",
+        "status": "partial",
+        "confidence": 0.65,
+        "reference": "GIGW 3.0 Accessibility Guideline 7",
+        "evidence_ids": [
+          "ev:accessibility:a07:partial"
+        ],
+        "reasoning_summary": "Local accessibility mapping found axe-core evidence for this GIGW clause with 0 violation and 1 incomplete rule(s). Rules: aria-valid-attr. This is a bounded mapping observation, not a full pass.",
+        "recommended_action": "Review the cited axe-core evidence and confirm any incomplete results manually.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A07:partial",
+        "clause_id": "A07",
+        "recorded_at": "2026-07-11T06:38:49.499742+00:00",
+        "request_hash": "dafa025591caa928167c0976e4a21217f28fb562e648459d53f1a99c2071bc48",
+        "response_schema_hash": "16f440b899667b981d3f4ad272ab0d2af8e5299aa44a56c9b39e18bf432dd8e9",
+        "evidence_packet_hash": "e4d719cd6eaffbff0e1a7f4302a5bd92f444723e4b0a9a3f099df3cb93a433f5",
+        "retrieval_context_hash": "bb28c86e10d7732b5c48160978a7d74f029dd521963d09f68d99a23de6990e1f",
+        "catalog_record_hash": "60042058716d87b677d5a248f35bb725953b2b67789c0192cf9613aab696f220",
+        "reference": "GIGW 3.0 Accessibility Guideline 7",
+        "candidate_hash": "9f2ee8229713033d3450d40aeb42adf3075e6f6f314882d3568d0934624e4187"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_accessibility:A49:abstain",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_accessibility:A49:abstain",
+          "clause_id": "A49",
+          "status": "abstain",
+          "confidence": 0.0,
+          "reference": "GIGW 3.0 Accessibility Guideline 49",
+          "evidence_ids": [],
+          "reasoning_summary": "No actionable axe-core violation or incomplete evidence was present.",
+          "model_name": "local_accessibility_axe_wcag_mapping_v1",
+          "adapter_id": "local_accessibility/axe_wcag_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A49",
+      "expected_status": "abstain",
+      "candidate": {
+        "task_id": "benchmark:local_accessibility:A49:abstain",
+        "clause_id": "A49",
+        "status": "abstain",
+        "confidence": 0.0,
+        "reference": "GIGW 3.0 Accessibility Guideline 49",
+        "evidence_ids": [],
+        "reasoning_summary": "No actionable axe-core violation or incomplete evidence was present.",
+        "model_name": "local_accessibility_axe_wcag_mapping_v1",
+        "adapter_id": "local_accessibility/axe_wcag_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_accessibility:A49:abstain",
+        "clause_id": "A49",
+        "recorded_at": "2026-07-11T06:38:49.499742+00:00",
+        "request_hash": "1ac08fe4ad6940f1b8c45378b5bbbe7d4cd6a088390abd7233c00140e7e07ec1",
+        "response_schema_hash": "498fd9647f3763f72169e16a1bf67b03dc018f31101203415457076e421a0ffc",
+        "evidence_packet_hash": "d7818d4f212827fee3eb0abd523f41f29c5aabcaf099299c10cb46f7850ee8cf",
+        "retrieval_context_hash": "d4688611aa705293ec7dd04c9b139c6fd0a5e161ab717f36a7b7eb8f8469699a",
+        "catalog_record_hash": "d5da7a8602f3d3ff251f0e636c1e9ead10f488ba30462e563eebdb7c1fa017a0",
+        "reference": "GIGW 3.0 Accessibility Guideline 49",
+        "candidate_hash": "e52f66e83e970cc814e42f2ca7e8e3ed666411cbe215de2bb3b2be782da64415"
+      }
+    }
+  ],
+  "gate": {
+    "passed": true,
+    "violations": [],
+    "config": {
+      "min_pass_rate": 1.0,
+      "max_failed_cases": 0,
+      "max_adapter_errors": 0,
+      "max_validation_errors": 0,
+      "max_evidence_citation_errors": 0,
+      "max_status_errors": 0,
+      "min_per_clause_pass_rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,3662 @@
+{
+  "schema_version": "1.0",
+  "benchmark_id": "local_document_judgement_reviewed_regression_v1",
+  "benchmark_scope": "deterministic local backend/document evidence mapping",
+  "case_count": 11,
+  "document_clause_count": 9,
+  "cases": [
+    {
+      "case_id": "reviewed:benchmark:local_document:A47:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "A47",
+        "task_packet_hash": "4b50b831ca8f20c3490f6402d82fc4ddaf7ea9751f6e1d315e2fdf3b2d996d4b",
+        "fixture_hash": "bc294b77d52d8f01f633fb9b2612aa27d1b2ffe793402b8507a2891967b7411f"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:A47:fail",
+        "clause_id": "A47",
+        "domain": "accessibility",
+        "title": "High-impact submissions have safeguards",
+        "official_statement": "For webpages that cause legal commitments or financial transactions, modify or delete user-controllable data, or submit user test responses, at least one safeguard is provided: reversible submissions, input-error checking with correction opportunity, or review/confirmation/correction before finalising.",
+        "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+        "severity": "critical",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:a47:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:a47:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "a47-proof",
+            "summary": "Reviewed document/backend invalid fixture for A47.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "a47-a47-proof",
+              "proof_type": "a47-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "A47"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for A47."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "A47",
+          "primary_clause": {
+            "clause_id": "A47",
+            "domain": "accessibility",
+            "title": "High-impact submissions have safeguards",
+            "statement": "For webpages that cause legal commitments or financial transactions, modify or delete user-controllable data, or submit user test responses, at least one safeguard is provided: reversible submissions, input-error checking with correction opportunity, or review/confirmation/correction before finalising.",
+            "developer_action": "Provide safeguards to avoid serious consequences resulting from mistakes, including reversibility, input checking, or review and confirmation before final submission.",
+            "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+            "gigw_reference": "GIGW 3.0 Accessibility Guideline 47",
+            "wcag_reference": "WCAG 2.1 - 3.3.4",
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/guidelines/",
+            "source_section": "Accessibility: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Classify high-impact submissions, exercise safe pre-submit flows, and verify safeguards with backend workflow evidence where required.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "a47",
+              "audit",
+              "backend",
+              "before",
+              "cause",
+              "check",
+              "checking",
+              "checkpoint",
+              "commitments",
+              "confirmation",
+              "conformity",
+              "controllable",
+              "correction",
+              "data",
+              "delete",
+              "document",
+              "error",
+              "evaluator",
+              "evidence",
+              "finalising"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "A44",
+              "domain": "accessibility",
+              "title": "Detected input errors are identified in text",
+              "statement": "If an input error is automatically detected, the item that is in error is identified and the error is described to the user in text.",
+              "developer_action": "Errors must be identified to the user in text; additional indicators such as image or colour may also be used in addition to the text description.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 44",
+              "wcag_reference": "WCAG 2.1 - 3.3.1",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "07014bf897b3d0a5a82dbf7562aad6ab8915ccd6fadbd77e150253b0a8772014",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use public form markup to issue final failure when invalid controls are already exposed but fewer controls have associated description/error text than invalid controls. Keep clean/untested forms bounded until safe rendered validation probes verify dynamic error messages.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "check",
+                "checkpoint",
+                "conformity",
+                "error",
+                "evaluator",
+                "have",
+                "input",
+                "invalid",
+                "manually",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A46",
+              "domain": "accessibility",
+              "title": "Input error correction suggestions are provided",
+              "statement": "If an input error is automatically detected and suggestions for correction are known, then the suggestions are provided to the user, unless it would jeopardise the security or purpose of the content.",
+              "developer_action": "Provide text descriptions to identify required fields that were not completed or provide the correct format if values entered in a field have an incorrect format.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 46",
+              "wcag_reference": "WCAG 2.1 - 3.3.3",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "36a20473f55153ee0e1df582de576e12f40a05f29a4e00abd2630bbbfbb18456",
+              "implementation_status": "partially_implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use safe browser form probes and NLP to verify known error suggestions are provided.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "check",
+                "checkpoint",
+                "conformity",
+                "correction",
+                "error",
+                "evaluator",
+                "have",
+                "input",
+                "manually",
+                "provided",
+                "required",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 17.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "checkpoint",
+                "conformity",
+                "document",
+                "evaluator",
+                "evidence",
+                "manually",
+                "required",
+                "submit",
+                "test",
+                "that",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A01",
+              "domain": "accessibility",
+              "title": "Non-text content has text alternative",
+              "statement": "All non-text content that is presented to the user has a text alternative that serves the equivalent purpose, except for the situations listed in the guideline.",
+              "developer_action": "For images text equivalent can be provided by using the ALT attribute. The guideline lists exceptions for controls/input, time-based media, tests/exercises, sensory content, CAPTCHA, and decoration/formatting/invisible content.",
+              "evaluator_action": "The evaluator will test it manually and by using the accessibility extension to browser/ accessibility plug-in/web accessibility tool to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 1",
+              "wcag_reference": "WCAG 2.1 - 1.1.1",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "181480e1a61aff5117aa71386c7b06b936d489c24da1f77929b81bf58235658b",
+              "implementation_status": "implemented",
+              "primary_method": "vlm",
+              "automation_strategy": "Use public crawl image inventory to issue final failures for missing alt attributes. VLM/rendered evidence remains required before claiming alt-text quality or decorative intent passes.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "before",
+                "check",
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "evidence",
+                "have",
+                "input",
+                "manually",
+                "provided",
+                "required",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A41",
+              "domain": "accessibility",
+              "title": "Input changes do not unexpectedly change context",
+              "statement": "Changing the setting of any user interface component does not automatically cause a change of context unless the user has been advised of the behaviour before using the component.",
+              "developer_action": "Provide a submit button to initiate a change of context, or if a context change occurs, provide information to users about what will happen when a form control change causes that change.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 41",
+              "wcag_reference": "WCAG 2.1 - 3.2.2",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "ad832e3c0f546aa6a40cf6ee2c6dddd04912d8743d86df4fbd130a05ddcf8b9f",
+              "implementation_status": "partially_implemented",
+              "primary_method": "browser_automation",
+              "automation_strategy": "Use browser automation evidence to evaluate 'Input changes do not unexpectedly change context' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "before",
+                "cause",
+                "check",
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "evidence",
+                "input",
+                "manually",
+                "submit",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 78,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:A47:fail",
+        "clause_id": "A47",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "evidence_ids": [
+          "ev:document:a47:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: a47-a47-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:a47:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L02:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "L02",
+        "task_packet_hash": "0b6c99dcd9c8661d373f2278f151e4f43536d0b5bab24618e731ceeeb1ede4a0",
+        "fixture_hash": "ad70d4c2990ee71fc1777f61b875d5a26749fa0d7dc4594f139ebe0408d1957e"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:L02:fail",
+        "clause_id": "L02",
+        "domain": "lifecycle",
+        "title": "Measurable objectives identified",
+        "official_statement": "Clear, concise and measurable objectives are identified.",
+        "evaluator_action": "The evaluator will verify the details during backend audit from the Web Quality Manual.",
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+        "severity": "major",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:l02:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:l02:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "l02-proof",
+            "summary": "Reviewed document/backend invalid fixture for L02.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "l02-l02-proof",
+              "proof_type": "l02-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "L02"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for L02."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "L02",
+          "primary_clause": {
+            "clause_id": "L02",
+            "domain": "lifecycle",
+            "title": "Measurable objectives identified",
+            "statement": "Clear, concise and measurable objectives are identified.",
+            "developer_action": "None.",
+            "evaluator_action": "The evaluator will verify the details during backend audit from the Web Quality Manual.",
+            "gigw_reference": "GIGW 3.0 Lifecycle Guideline 2",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+            "source_section": "Lifecycle: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use backend Web Quality Manual/project evidence to verify clear, concise and measurable objectives.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "audit",
+              "backend",
+              "clear",
+              "concise",
+              "details",
+              "document",
+              "during",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "identified",
+              "invalid",
+              "l02",
+              "manual",
+              "measurable",
+              "objectives",
+              "proof",
+              "quality",
+              "required",
+              "reviewed"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "L03",
+              "domain": "lifecycle",
+              "title": "Web Information Manager designated",
+              "statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+              "retrieval_score": 15.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "clear",
+                "details",
+                "document",
+                "during",
+                "evaluator",
+                "evidence",
+                "quality",
+                "verify",
+                "web",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S03",
+              "domain": "cybersecurity",
+              "title": "Security privacy and contingency policies approved",
+              "statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+              "developer_action": "Citizen-facing policies like copyright policy, privacy policy and terms and conditions must be published on the website.",
+              "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+              "retrieval_score": 13.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "during",
+                "evaluator",
+                "evidence",
+                "verify",
+                "web",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 12.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "required",
+                "verify",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 11.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "identified",
+                "required",
+                "web"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A47",
+              "domain": "accessibility",
+              "title": "High-impact submissions have safeguards",
+              "statement": "For webpages that cause legal commitments or financial transactions, modify or delete user-controllable data, or submit user test responses, at least one safeguard is provided: reversible submissions, input-error checking with correction opportunity, or review/confirmation/correction before finalising.",
+              "developer_action": "Provide safeguards to avoid serious consequences resulting from mistakes, including reversibility, input checking, or review and confirmation before final submission.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 47",
+              "wcag_reference": "WCAG 2.1 - 3.3.4",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Classify high-impact submissions, exercise safe pre-submit flows, and verify safeguards with backend workflow evidence where required.",
+              "retrieval_score": 10.0,
+              "matched_terms": [
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "required",
+                "verify",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 51,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:L02:fail",
+        "clause_id": "L02",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "evidence_ids": [
+          "ev:document:l02:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l02-l02-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:l02:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L03:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "L03",
+        "task_packet_hash": "647587582f0e00e591a69a0ffe5ec693d05d04e9eb74cdfee62b7144a414084f",
+        "fixture_hash": "0da99158477e83386fa317b21fa8aef49685ef18a6ef8bf984b226dd5fe0d191"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:L03:fail",
+        "clause_id": "L03",
+        "domain": "lifecycle",
+        "title": "Web Information Manager designated",
+        "official_statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+        "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+        "reference": "GIGW 3.0 Lifecycle Guideline 3",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+        "severity": "critical",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:l03:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:l03:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "l03-proof",
+            "summary": "Reviewed document/backend invalid fixture for L03.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "l03-l03-proof",
+              "proof_type": "l03-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "L03"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for L03."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "L03",
+          "primary_clause": {
+            "clause_id": "L03",
+            "domain": "lifecycle",
+            "title": "Web Information Manager designated",
+            "statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+            "developer_action": "None.",
+            "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+            "gigw_reference": "GIGW 3.0 Lifecycle Guideline 3",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+            "source_section": "Lifecycle: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "app",
+              "audit",
+              "backend",
+              "compliance",
+              "content",
+              "continued",
+              "coordinate",
+              "designated",
+              "designation",
+              "details",
+              "document",
+              "during",
+              "ensure",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "information",
+              "invalid",
+              "l03",
+              "manager"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "S03",
+              "domain": "cybersecurity",
+              "title": "Security privacy and contingency policies approved",
+              "statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+              "developer_action": "Citizen-facing policies like copyright policy, privacy policy and terms and conditions must be published on the website.",
+              "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+              "retrieval_score": 18.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "content",
+                "document",
+                "during",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "information",
+                "manager",
+                "verify",
+                "web",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "L02",
+              "domain": "lifecycle",
+              "title": "Measurable objectives identified",
+              "statement": "Clear, concise and measurable objectives are identified.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify the details during backend audit from the Web Quality Manual.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 2",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend Web Quality Manual/project evidence to verify clear, concise and measurable objectives.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "details",
+                "document",
+                "during",
+                "evaluator",
+                "evidence",
+                "verify",
+                "web",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q09",
+              "domain": "quality",
+              "title": "About Us section present and kept up to date",
+              "statement": "All information about the government organisation which is useful to users is present in the ?About us? section and a mechanism is in place to keep the information up to date.",
+              "developer_action": "Ensure the website/app has an About us page.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 9",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 17.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "content",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "information",
+                "proof",
+                "required",
+                "reviewed",
+                "verify",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 16.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "information",
+                "required",
+                "web",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 15.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "required",
+                "verify",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 64,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:L03:fail",
+        "clause_id": "L03",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Lifecycle Guideline 3",
+        "evidence_ids": [
+          "ev:document:l03:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l03-l03-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:l03:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L05:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "L05",
+        "task_packet_hash": "2f145651caa8de030871a51d157bf7f633411bb53556b7f7a6e8608adf7ca387",
+        "fixture_hash": "0697018fa761498b66fdde7d519f55f9e522b70419fb730fa35bf171924e5f2a"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:L05:fail",
+        "clause_id": "L05",
+        "domain": "lifecycle",
+        "title": "Website or app hosted within India",
+        "official_statement": "The website/mobile app is hosted in a Data Centre or Cloud Service Provider located within India.",
+        "evaluator_action": "The evaluator will verify that the website or app is hosted within India and that supporting evidence is available.",
+        "reference": "GIGW 3.0 Lifecycle Guideline 5",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "aedbf8249f457e36c540b9d9c0310f1c4f2c72aecea035114f8c7584251c095d",
+        "severity": "critical",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:l05:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:l05:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "l05-proof",
+            "summary": "Reviewed document/backend invalid fixture for L05.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "l05-l05-proof",
+              "proof_type": "l05-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "L05"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for L05."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "L05",
+          "primary_clause": {
+            "clause_id": "L05",
+            "domain": "lifecycle",
+            "title": "Website or app hosted within India",
+            "statement": "The website/mobile app is hosted in a Data Centre or Cloud Service Provider located within India.",
+            "developer_action": "None.",
+            "evaluator_action": "The evaluator will verify that the website or app is hosted within India and that supporting evidence is available.",
+            "gigw_reference": "GIGW 3.0 Lifecycle Guideline 5",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+            "source_section": "Lifecycle: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "aedbf8249f457e36c540b9d9c0310f1c4f2c72aecea035114f8c7584251c095d",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use public IP/ASN geolocation as a preliminary signal and backend hosting/data-centre evidence for final confidence.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "app",
+              "audit",
+              "available",
+              "backend",
+              "centre",
+              "cloud",
+              "data",
+              "document",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "hosted",
+              "india",
+              "invalid",
+              "l05",
+              "located",
+              "mobile",
+              "proof",
+              "provider",
+              "required"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 19.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "required",
+                "that",
+                "verify",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 17.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "mobile",
+                "required",
+                "that",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "L02",
+              "domain": "lifecycle",
+              "title": "Measurable objectives identified",
+              "statement": "Clear, concise and measurable objectives are identified.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify the details during backend audit from the Web Quality Manual.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 2",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend Web Quality Manual/project evidence to verify clear, concise and measurable objectives.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "verify",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "L03",
+              "domain": "lifecycle",
+              "title": "Web Information Manager designated",
+              "statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "supporting",
+                "verify",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q09",
+              "domain": "quality",
+              "title": "About Us section present and kept up to date",
+              "statement": "All information about the government organisation which is useful to users is present in the ?About us? section and a mechanism is in place to keep the information up to date.",
+              "developer_action": "Ensure the website/app has an About us page.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 9",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 16.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "evaluator",
+                "evidence",
+                "proof",
+                "required",
+                "reviewed",
+                "verify",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 63,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:L05:fail",
+        "clause_id": "L05",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Lifecycle Guideline 5",
+        "evidence_ids": [
+          "ev:document:l05:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: l05-l05-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:l05:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:Q04:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "Q04",
+        "task_packet_hash": "017640ecb4cd7efa62e3d058bc7e1db252016fe6c63b0b7be7be97c2c227b05f",
+        "fixture_hash": "782b6113b63cdc7964bef921034f963351e1250a2f07280cca532d1ed5396cbf"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:Q04:fail",
+        "clause_id": "Q04",
+        "domain": "quality",
+        "title": "Copyright permissions obtained",
+        "official_statement": "Due permissions have been obtained for publishing any content protected by copyright.",
+        "evaluator_action": "The evaluator shall check the implementation of copyright policy in backend audit.",
+        "reference": "GIGW 3.0 Quality Guideline 4",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "bfad46747e4e8c949e6d3287dd66f4c040e0b147a5e3923611bc872c8c923928",
+        "severity": "major",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:q04:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:q04:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "q04-proof",
+            "summary": "Reviewed document/backend invalid fixture for Q04.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "q04-q04-proof",
+              "proof_type": "q04-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "Q04"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for Q04."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "Q04",
+          "primary_clause": {
+            "clause_id": "Q04",
+            "domain": "quality",
+            "title": "Copyright permissions obtained",
+            "statement": "Due permissions have been obtained for publishing any content protected by copyright.",
+            "developer_action": "None.",
+            "evaluator_action": "The evaluator shall check the implementation of copyright policy in backend audit.",
+            "gigw_reference": "GIGW 3.0 Quality Guideline 4",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/guidelines/",
+            "source_section": "Quality: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "bfad46747e4e8c949e6d3287dd66f4c040e0b147a5e3923611bc872c8c923928",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use backend evidence upload/review and RAG checklist matching to verify that copyrighted third-party content has permission records. Public crawl can identify candidate third-party/reproduced content but cannot prove permission by itself.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "any",
+              "audit",
+              "backend",
+              "been",
+              "check",
+              "content",
+              "copyright",
+              "document",
+              "due",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "have",
+              "implementation",
+              "invalid",
+              "obtained",
+              "permissions",
+              "policy",
+              "proof",
+              "protected"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "S03",
+              "domain": "cybersecurity",
+              "title": "Security privacy and contingency policies approved",
+              "statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+              "developer_action": "Citizen-facing policies like copyright policy, privacy policy and terms and conditions must be published on the website.",
+              "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+              "retrieval_score": 14.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "check",
+                "content",
+                "copyright",
+                "document",
+                "evaluator",
+                "evidence",
+                "implementation",
+                "policy"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 13.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "been",
+                "check",
+                "document",
+                "evaluator",
+                "evidence",
+                "have",
+                "required",
+                "shall"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q09",
+              "domain": "quality",
+              "title": "About Us section present and kept up to date",
+              "statement": "All information about the government organisation which is useful to users is present in the ?About us? section and a mechanism is in place to keep the information up to date.",
+              "developer_action": "Ensure the website/app has an About us page.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 9",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 12.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "content",
+                "evaluator",
+                "evidence",
+                "implementation",
+                "proof",
+                "required",
+                "reviewed",
+                "shall"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 12.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "implementation",
+                "required",
+                "shall"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "L03",
+              "domain": "lifecycle",
+              "title": "Web Information Manager designated",
+              "statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+              "retrieval_score": 11.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "content",
+                "document",
+                "evaluator",
+                "evidence",
+                "implementation",
+                "policy"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 54,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:Q04:fail",
+        "clause_id": "Q04",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Quality Guideline 4",
+        "evidence_ids": [
+          "ev:document:q04:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q04-q04-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:q04:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:Q11:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "Q11",
+        "task_packet_hash": "328c061df5c61c24a209d1cc38d798513486b7ae45d3b33b78a08af71c766510",
+        "fixture_hash": "4f4a914d7f203751b3552885561cad2ba8c9116a20dc7dc8597f7db51952044b"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:Q11:fail",
+        "clause_id": "Q11",
+        "domain": "quality",
+        "title": "Feedback collection and response mechanism present",
+        "official_statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+        "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+        "reference": "GIGW 3.0 Quality Guideline 11",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+        "severity": "major",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "implemented",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:q11:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:q11:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "q11-proof",
+            "summary": "Reviewed document/backend invalid fixture for Q11.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "q11-q11-proof",
+              "proof_type": "q11-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "Q11"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for Q11."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "Q11",
+          "primary_clause": {
+            "clause_id": "Q11",
+            "domain": "quality",
+            "title": "Feedback collection and response mechanism present",
+            "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+            "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+            "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+            "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/guidelines/",
+            "source_section": "Quality: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+            "implementation_status": "implemented",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "app",
+              "audit",
+              "backend",
+              "checkpoint",
+              "collected",
+              "collection",
+              "conformity",
+              "document",
+              "ensure",
+              "evaluator",
+              "evidence",
+              "feedback",
+              "feedbacks",
+              "fixture",
+              "forms",
+              "implemented",
+              "invalid",
+              "manually",
+              "mechanism",
+              "online"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "Q09",
+              "domain": "quality",
+              "title": "About Us section present and kept up to date",
+              "statement": "All information about the government organisation which is useful to users is present in the ?About us? section and a mechanism is in place to keep the information up to date.",
+              "developer_action": "Ensure the website/app has an About us page.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 9",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 29.25,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "checkpoint",
+                "conformity",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "manually",
+                "mechanism",
+                "place",
+                "present",
+                "proof",
+                "required",
+                "reviewed",
+                "shall",
+                "test",
+                "through",
+                "verify",
+                "verifying"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q25",
+              "domain": "quality",
+              "title": "Language free from spelling and grammatical errors",
+              "statement": "The language is free from spelling and grammatical errors.",
+              "developer_action": "Ensure provision of a CMS that enables publishing of error free content both with respect to grammar and spellings.",
+              "evaluator_action": "The evaluator shall test the website/app by using a tool for verifying conformity to this checkpoint. The evaluator shall check in the backend audit for implementation of the mechanism by verifying documented records.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 25",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "af23ba689ea34f7a18ae1884602cf5dcb1e63ddf3f3c904559d913bb4e9c7ef5",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use public visible-text evidence to issue final failures for concrete placeholder, junk/encoding, dummy-text, or excessive-punctuation markers. Full spelling/grammar judgement remains blocked until language-aware NLP with government glossary exceptions is benchmarked.",
+              "retrieval_score": 19.25,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "checkpoint",
+                "conformity",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "manually",
+                "mechanism",
+                "shall",
+                "test",
+                "that",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q22",
+              "domain": "quality",
+              "title": "API integration with key government platforms enabled",
+              "statement": "API integration with key government platforms (India Portal, DigiLocker, Aadhaar, Single-Sign-On, MyGov, Data Platform, MyScheme) and similar websites of the government organisation must be enabled for seamless exchange of Information and data.",
+              "developer_action": "Developers must ensure that the integration is done as per the best practices pertaining to security and technology.",
+              "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 22",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "3661e35b3fdb24fdb20c76856e6be355d375f2ccb6b0c1b339e033bec63fc321",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use public platform-link/API clues plus backend integration evidence to verify required government-platform integration where applicable.",
+              "retrieval_score": 18.25,
+              "matched_terms": [
+                "backend",
+                "checkpoint",
+                "conformity",
+                "document",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "manually",
+                "required",
+                "shall",
+                "test",
+                "that",
+                "verify",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q24",
+              "domain": "quality",
+              "title": "Social media integration present",
+              "statement": "Websites/apps must provide integration with popular social media.",
+              "developer_action": "Developer must ensure a two-way integration by providing a mechanism to push content from the website/app to the social media platform and also integrate the social media content into the website/app.",
+              "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 24",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "e0b322a584470e900a1f81c433df4de810eb878ba95a28ff90cc8a715042972d",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use public crawl link inventory to issue final failure when an exhausted scope has no social-media integration candidate. NLP/RAG and reachability checks remain required before claiming official profile ownership or integration quality.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "app",
+                "checkpoint",
+                "conformity",
+                "ensure",
+                "evaluator",
+                "manually",
+                "mechanism",
+                "present",
+                "required",
+                "shall",
+                "test",
+                "that",
+                "through",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 17.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "ensure",
+                "evaluator",
+                "evidence",
+                "required",
+                "shall",
+                "that",
+                "through",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 76,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:Q11:fail",
+        "clause_id": "Q11",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Quality Guideline 11",
+        "evidence_ids": [
+          "ev:document:q11:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q11-q11-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:q11:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:Q22:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "Q22",
+        "task_packet_hash": "b4e6afa0082de05c3595d824826040bd90fdf9ace0112bb5b59d31ae52b4dee8",
+        "fixture_hash": "0979b840d196378c6537f409dd7bcc7a07d2e00118dc65255a31f70c64f2dacf"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:Q22:fail",
+        "clause_id": "Q22",
+        "domain": "quality",
+        "title": "API integration with key government platforms enabled",
+        "official_statement": "API integration with key government platforms (India Portal, DigiLocker, Aadhaar, Single-Sign-On, MyGov, Data Platform, MyScheme) and similar websites of the government organisation must be enabled for seamless exchange of Information and data.",
+        "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
+        "reference": "GIGW 3.0 Quality Guideline 22",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "3661e35b3fdb24fdb20c76856e6be355d375f2ccb6b0c1b339e033bec63fc321",
+        "severity": "major",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:q22:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:q22:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "q22-proof",
+            "summary": "Reviewed document/backend invalid fixture for Q22.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "q22-q22-proof",
+              "proof_type": "q22-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "Q22"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for Q22."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "Q22",
+          "primary_clause": {
+            "clause_id": "Q22",
+            "domain": "quality",
+            "title": "API integration with key government platforms enabled",
+            "statement": "API integration with key government platforms (India Portal, DigiLocker, Aadhaar, Single-Sign-On, MyGov, Data Platform, MyScheme) and similar websites of the government organisation must be enabled for seamless exchange of Information and data.",
+            "developer_action": "Developers must ensure that the integration is done as per the best practices pertaining to security and technology.",
+            "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
+            "gigw_reference": "GIGW 3.0 Quality Guideline 22",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/guidelines/",
+            "source_section": "Quality: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "3661e35b3fdb24fdb20c76856e6be355d375f2ccb6b0c1b339e033bec63fc321",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use public platform-link/API clues plus backend integration evidence to verify required government-platform integration where applicable.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "aadhaar",
+              "api",
+              "audit",
+              "backend",
+              "checkpoint",
+              "conformity",
+              "data",
+              "digilocker",
+              "document",
+              "enabled",
+              "evaluator",
+              "evidence",
+              "exchange",
+              "fixture",
+              "government",
+              "india",
+              "information",
+              "integration",
+              "invalid",
+              "key"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "Q09",
+              "domain": "quality",
+              "title": "About Us section present and kept up to date",
+              "statement": "All information about the government organisation which is useful to users is present in the ?About us? section and a mechanism is in place to keep the information up to date.",
+              "developer_action": "Ensure the website/app has an About us page.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 9",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 23.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "evidence",
+                "government",
+                "information",
+                "manually",
+                "must",
+                "organisation",
+                "proof",
+                "required",
+                "reviewed",
+                "shall",
+                "test",
+                "this",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q24",
+              "domain": "quality",
+              "title": "Social media integration present",
+              "statement": "Websites/apps must provide integration with popular social media.",
+              "developer_action": "Developer must ensure a two-way integration by providing a mechanism to push content from the website/app to the social media platform and also integrate the social media content into the website/app.",
+              "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 24",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "e0b322a584470e900a1f81c433df4de810eb878ba95a28ff90cc8a715042972d",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use public crawl link inventory to issue final failure when an exhausted scope has no social-media integration candidate. NLP/RAG and reachability checks remain required before claiming official profile ownership or integration quality.",
+              "retrieval_score": 22.25,
+              "matched_terms": [
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "government",
+                "information",
+                "integration",
+                "manually",
+                "must",
+                "organisation",
+                "platform",
+                "platforms",
+                "required",
+                "shall",
+                "test",
+                "this",
+                "verifying",
+                "website",
+                "websites"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q12",
+              "domain": "quality",
+              "title": "Prominent link to National Portal present",
+              "statement": "Website/app provides a prominent link to the ?National Portal? from the homepage and webpages belonging to the ?National Portal? load in the new browser window.",
+              "developer_action": "Ensure that the government website/app provides a prominent link to the National Portal from the homepage and other important pages of citizen?s interest. Also, the hyperlinked pages belonging to the National Portal must load into a newly opened browser window of visitors.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity to this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 12",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "4193470378c76c8c65b3951f17475cba66dddbc4fa7b62fabcc6d8a9e3e3cd53",
+              "implementation_status": "implemented",
+              "primary_method": "rule",
+              "automation_strategy": "Use public crawl homepage link evidence to issue final failures for missing National Portal links or links not configured to open in a new window. Rendered evidence remains required before claiming visual prominence pass.",
+              "retrieval_score": 20.25,
+              "matched_terms": [
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "evidence",
+                "government",
+                "india",
+                "information",
+                "manually",
+                "must",
+                "organisation",
+                "portal",
+                "required",
+                "shall",
+                "single",
+                "test",
+                "this",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q03",
+              "domain": "quality",
+              "title": "Source of reproduced documents is mentioned",
+              "statement": "Source of all documents, not owned by the dept. that have been reproduced in part or full, is mentioned.",
+              "developer_action": "Ensure provision of appropriate data input fields in the CMS to input the source (owner organisation of each published document/report and the year of publication).",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying conformity with this.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "44a8fcb046738675a475695b7f05885f5345dda9b974ccf35ca2b0dc03c365b6",
+              "implementation_status": "partially_implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use crawler file inventory plus NLP citation detection to flag reproduced documents lacking source owner/year/title attribution.",
+              "retrieval_score": 19.25,
+              "matched_terms": [
+                "conformity",
+                "data",
+                "document",
+                "evaluator",
+                "government",
+                "information",
+                "manually",
+                "must",
+                "organisation",
+                "shall",
+                "test",
+                "this",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 18.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "checkpoint",
+                "conformity",
+                "document",
+                "evaluator",
+                "evidence",
+                "government",
+                "manually",
+                "required",
+                "shall",
+                "test",
+                "verifying",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 73,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:Q22:fail",
+        "clause_id": "Q22",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Quality Guideline 22",
+        "evidence_ids": [
+          "ev:document:q22:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: q22-q22-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:q22:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:S01:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "S01",
+        "task_packet_hash": "21682a9088325db20294e6b7c4498fb4fd253372a7fd67198c32a570b401dccb",
+        "fixture_hash": "f5e81e128c1460610672b73e776ce1522223c2d83a10c93a639130e70f4f9de8"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:S01:fail",
+        "clause_id": "S01",
+        "domain": "cybersecurity",
+        "title": "Security audit clearance before production hosting",
+        "official_statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+        "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+        "reference": "GIGW 3.0 Cybersecurity Guideline 1",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+        "severity": "critical",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:s01:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:s01:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "s01-proof",
+            "summary": "Reviewed document/backend invalid fixture for S01.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "s01-s01-proof",
+              "proof_type": "s01-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "S01"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for S01."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "S01",
+          "primary_clause": {
+            "clause_id": "S01",
+            "domain": "cybersecurity",
+            "title": "Security audit clearance before production hosting",
+            "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+            "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+            "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+            "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+            "source_section": "Cybersecurity: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "app",
+              "application",
+              "audit",
+              "audited",
+              "backend",
+              "been",
+              "before",
+              "cert",
+              "certificate",
+              "check",
+              "clearance",
+              "document",
+              "empaneled",
+              "empanelled",
+              "environment",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "fulfilling",
+              "has"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "S03",
+              "domain": "cybersecurity",
+              "title": "Security privacy and contingency policies approved",
+              "statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+              "developer_action": "Citizen-facing policies like copyright policy, privacy policy and terms and conditions must be published on the website.",
+              "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "check",
+                "document",
+                "evaluator",
+                "evidence",
+                "has",
+                "security",
+                "web",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S02",
+              "domain": "cybersecurity",
+              "title": "Hosting environment secured for confidentiality integrity and availability",
+              "statement": "Hosting Environment has been secured for ensuring confidentiality, integrity and availability (CIA).",
+              "developer_action": "Support secure hosting practices including disabling HTTP, enforcing HTTPS and HSTS, using valid SSL certificates, protecting web server configuration, removing obsolete software and weak protocols, limiting privileged access, monitoring logs, network segmentation, patching, isolated development environments, change control and server hardening.",
+              "evaluator_action": "The evaluator verifies hosting-environment security controls and supporting evidence during security/backend audit.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 2",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "7602d1155164c7c5c37656fb48868f89a3f67c74024fbb5f149a019ac1df67fb",
+              "implementation_status": "implemented",
+              "primary_method": "security_passive",
+              "automation_strategy": "Use passive security scanner checks for public signals and backend evidence for hosting CIA controls. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "been",
+                "environment",
+                "evaluator",
+                "evidence",
+                "has",
+                "hosting",
+                "security",
+                "that",
+                "valid",
+                "web"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q04",
+              "domain": "quality",
+              "title": "Copyright permissions obtained",
+              "statement": "Due permissions have been obtained for publishing any content protected by copyright.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator shall check the implementation of copyright policy in backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 4",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "bfad46747e4e8c949e6d3287dd66f4c040e0b147a5e3923611bc872c8c923928",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence upload/review and RAG checklist matching to verify that copyrighted third-party content has permission records. Public crawl can identify candidate third-party/reproduced content but cannot prove permission by itself.",
+              "retrieval_score": 16.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "been",
+                "check",
+                "document",
+                "environment",
+                "evaluator",
+                "evidence",
+                "has",
+                "have",
+                "shall",
+                "that"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q22",
+              "domain": "quality",
+              "title": "API integration with key government platforms enabled",
+              "statement": "API integration with key government platforms (India Portal, DigiLocker, Aadhaar, Single-Sign-On, MyGov, Data Platform, MyScheme) and similar websites of the government organisation must be enabled for seamless exchange of Information and data.",
+              "developer_action": "Developers must ensure that the integration is done as per the best practices pertaining to security and technology.",
+              "evaluator_action": "The evaluator shall manually test the website for verifying conformity to this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 22",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "3661e35b3fdb24fdb20c76856e6be355d375f2ccb6b0c1b339e033bec63fc321",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use public platform-link/API clues plus backend integration evidence to verify required government-platform integration where applicable.",
+              "retrieval_score": 16.0,
+              "matched_terms": [
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "portal",
+                "required",
+                "security",
+                "shall",
+                "that",
+                "web",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 15.0,
+              "matched_terms": [
+                "app",
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "required",
+                "shall",
+                "that",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 87,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:S01:fail",
+        "clause_id": "S01",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Cybersecurity Guideline 1",
+        "evidence_ids": [
+          "ev:document:s01:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: s01-s01-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:s01:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:S03:fail",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "S03",
+        "task_packet_hash": "79e5ad0def99800b51fea1e54a757061bea2cc281c033a3da86c755073d183fd",
+        "fixture_hash": "d74eadc77908d023be81aa31a4f1be7d0a237202512a158a95db4b446041feed"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:S03:fail",
+        "clause_id": "S03",
+        "domain": "cybersecurity",
+        "title": "Security privacy and contingency policies approved",
+        "official_statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+        "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+        "reference": "GIGW 3.0 Cybersecurity Guideline 3",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+        "severity": "critical",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:s03:fail"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:s03:fail",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "s03-proof",
+            "summary": "Reviewed document/backend invalid fixture for S03.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "s03-s03-proof",
+              "proof_type": "s03-proof",
+              "status": "invalid",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "S03"
+              ],
+              "text_sample": "Synthetic invalid backend/document proof fixture for S03."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": true,
+        "allowed_final_statuses": [
+          "fail"
+        ],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial",
+          "fail"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "S03",
+          "primary_clause": {
+            "clause_id": "S03",
+            "domain": "cybersecurity",
+            "title": "Security privacy and contingency policies approved",
+            "statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+            "developer_action": "Citizen-facing policies like copyright policy, privacy policy and terms and conditions must be published on the website.",
+            "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+            "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 3",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+            "source_section": "Cybersecurity: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "approved",
+              "audit",
+              "available",
+              "backend",
+              "check",
+              "clearly",
+              "compare",
+              "consistency",
+              "contingency",
+              "defined",
+              "department",
+              "document",
+              "documented",
+              "during",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "given",
+              "has",
+              "implementation"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "check",
+                "compare",
+                "document",
+                "evaluator",
+                "evidence",
+                "has",
+                "required",
+                "security",
+                "through",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "L03",
+              "domain": "lifecycle",
+              "title": "Web Information Manager designated",
+              "statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+              "retrieval_score": 17.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "during",
+                "evaluator",
+                "evidence",
+                "implementation",
+                "policy",
+                "privacy",
+                "security",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q04",
+              "domain": "quality",
+              "title": "Copyright permissions obtained",
+              "statement": "Due permissions have been obtained for publishing any content protected by copyright.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator shall check the implementation of copyright policy in backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 4",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "bfad46747e4e8c949e6d3287dd66f4c040e0b147a5e3923611bc872c8c923928",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence upload/review and RAG checklist matching to verify that copyrighted third-party content has permission records. Public crawl can identify candidate third-party/reproduced content but cannot prove permission by itself.",
+              "retrieval_score": 15.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "check",
+                "document",
+                "evaluator",
+                "evidence",
+                "has",
+                "implementation",
+                "policy",
+                "records"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 15.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "implementation",
+                "required",
+                "through",
+                "website",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q09",
+              "domain": "quality",
+              "title": "About Us section present and kept up to date",
+              "statement": "All information about the government organisation which is useful to users is present in the ?About us? section and a mechanism is in place to keep the information up to date.",
+              "developer_action": "Ensure the website/app has an About us page.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying the content as required by this checkpoint is present on the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 9",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "5da8d87e1affea50e125345ffb5bb2425ac6d01ce0d4acf863e145bca99e8ba7",
+              "implementation_status": "implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Find About Us pages and use NLP to judge whether useful organisation information is present; separate backend review-mechanism proof if uploaded. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 14.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "evaluator",
+                "evidence",
+                "has",
+                "implementation",
+                "proof",
+                "required",
+                "reviewed",
+                "through",
+                "website"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 71,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:S03:fail",
+        "clause_id": "S03",
+        "status": "fail",
+        "confidence": 0.86,
+        "reference": "GIGW 3.0 Cybersecurity Guideline 3",
+        "evidence_ids": [
+          "ev:document:s03:fail"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 failing signal(s) mapped to this GIGW clause: s03-s03-proof. Final fail is emitted only because the task explicitly permits final document judgement.",
+        "recommended_action": "Correct or upload valid backend/document evidence and rerun the audit.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "fail",
+        "required_evidence_ids": [
+          "ev:document:s03:fail"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:A47:partial",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "A47",
+        "task_packet_hash": "15f3fcdecdf810e50661f5a8332807ba0bcebbe12455940313c0a4955667e7e1",
+        "fixture_hash": "686b6e86ce23ad5c8dd086ae553fbda0383b1ef234b2106b1bacf0e0e0580566"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:A47:partial",
+        "clause_id": "A47",
+        "domain": "accessibility",
+        "title": "High-impact submissions have safeguards",
+        "official_statement": "For webpages that cause legal commitments or financial transactions, modify or delete user-controllable data, or submit user test responses, at least one safeguard is provided: reversible submissions, input-error checking with correction opportunity, or review/confirmation/correction before finalising.",
+        "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+        "severity": "critical",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:a47:partial"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:a47:partial",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "a47-reviewed-proof",
+            "summary": "Reviewed document/backend verified fixture for A47.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "document_id": "a47-a47-reviewed-proof",
+              "proof_type": "a47-reviewed-proof",
+              "status": "verified",
+              "source": "reviewed_backend_document_fixture",
+              "related_gigw_clauses": [
+                "A47"
+              ],
+              "text_sample": "Synthetic verified backend/document proof fixture for A47."
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": false,
+        "allowed_final_statuses": [],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "A47",
+          "primary_clause": {
+            "clause_id": "A47",
+            "domain": "accessibility",
+            "title": "High-impact submissions have safeguards",
+            "statement": "For webpages that cause legal commitments or financial transactions, modify or delete user-controllable data, or submit user test responses, at least one safeguard is provided: reversible submissions, input-error checking with correction opportunity, or review/confirmation/correction before finalising.",
+            "developer_action": "Provide safeguards to avoid serious consequences resulting from mistakes, including reversibility, input checking, or review and confirmation before final submission.",
+            "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+            "gigw_reference": "GIGW 3.0 Accessibility Guideline 47",
+            "wcag_reference": "WCAG 2.1 - 3.3.4",
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/guidelines/",
+            "source_section": "Accessibility: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Classify high-impact submissions, exercise safe pre-submit flows, and verify safeguards with backend workflow evidence where required.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "a47",
+              "audit",
+              "backend",
+              "before",
+              "cause",
+              "check",
+              "checking",
+              "checkpoint",
+              "commitments",
+              "confirmation",
+              "conformity",
+              "controllable",
+              "correction",
+              "data",
+              "delete",
+              "document",
+              "error",
+              "evaluator",
+              "evidence",
+              "finalising"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "A46",
+              "domain": "accessibility",
+              "title": "Input error correction suggestions are provided",
+              "statement": "If an input error is automatically detected and suggestions for correction are known, then the suggestions are provided to the user, unless it would jeopardise the security or purpose of the content.",
+              "developer_action": "Provide text descriptions to identify required fields that were not completed or provide the correct format if values entered in a field have an incorrect format.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 46",
+              "wcag_reference": "WCAG 2.1 - 3.3.3",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "36a20473f55153ee0e1df582de576e12f40a05f29a4e00abd2630bbbfbb18456",
+              "implementation_status": "partially_implemented",
+              "primary_method": "nlp",
+              "automation_strategy": "Use safe browser form probes and NLP to verify known error suggestions are provided.",
+              "retrieval_score": 17.25,
+              "matched_terms": [
+                "check",
+                "checkpoint",
+                "conformity",
+                "correction",
+                "error",
+                "evaluator",
+                "have",
+                "input",
+                "manually",
+                "provided",
+                "required",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 17.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "checkpoint",
+                "conformity",
+                "document",
+                "evaluator",
+                "evidence",
+                "manually",
+                "required",
+                "submit",
+                "test",
+                "that",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A01",
+              "domain": "accessibility",
+              "title": "Non-text content has text alternative",
+              "statement": "All non-text content that is presented to the user has a text alternative that serves the equivalent purpose, except for the situations listed in the guideline.",
+              "developer_action": "For images text equivalent can be provided by using the ALT attribute. The guideline lists exceptions for controls/input, time-based media, tests/exercises, sensory content, CAPTCHA, and decoration/formatting/invisible content.",
+              "evaluator_action": "The evaluator will test it manually and by using the accessibility extension to browser/ accessibility plug-in/web accessibility tool to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 1",
+              "wcag_reference": "WCAG 2.1 - 1.1.1",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "181480e1a61aff5117aa71386c7b06b936d489c24da1f77929b81bf58235658b",
+              "implementation_status": "implemented",
+              "primary_method": "vlm",
+              "automation_strategy": "Use public crawl image inventory to issue final failures for missing alt attributes. VLM/rendered evidence remains required before claiming alt-text quality or decorative intent passes.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "before",
+                "check",
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "evidence",
+                "have",
+                "input",
+                "manually",
+                "provided",
+                "required",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A41",
+              "domain": "accessibility",
+              "title": "Input changes do not unexpectedly change context",
+              "statement": "Changing the setting of any user interface component does not automatically cause a change of context unless the user has been advised of the behaviour before using the component.",
+              "developer_action": "Provide a submit button to initiate a change of context, or if a context change occurs, provide information to users about what will happen when a form control change causes that change.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 41",
+              "wcag_reference": "WCAG 2.1 - 3.2.2",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "ad832e3c0f546aa6a40cf6ee2c6dddd04912d8743d86df4fbd130a05ddcf8b9f",
+              "implementation_status": "partially_implemented",
+              "primary_method": "browser_automation",
+              "automation_strategy": "Use browser automation evidence to evaluate 'Input changes do not unexpectedly change context' against the official GIGW statement, preserving page-level evidence and confidence limits.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "before",
+                "cause",
+                "check",
+                "checkpoint",
+                "conformity",
+                "evaluator",
+                "evidence",
+                "input",
+                "manually",
+                "submit",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A45",
+              "domain": "accessibility",
+              "title": "Labels or instructions are provided for user input",
+              "statement": "Labels or instructions are provided when content requires user input.",
+              "developer_action": "Developers must present instructions or labels that identify form controls and expected input data, including appropriate labels for options and data-format instructions where needed.",
+              "evaluator_action": "The evaluator will test it manually and by using the Accessibility extension to browser/Accessibility plug-in/Web Accessibility tool to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 45",
+              "wcag_reference": "WCAG 2.1 - 3.3.2",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "6fa21fa6c92e1d8bd3be1b600725e5e98382d0c492fd7964f1417623c8760a69",
+              "implementation_status": "implemented",
+              "primary_method": "accessibility_engine",
+              "automation_strategy": "Use deterministic public DOM form-control evidence to evaluate accessible label presence for 'Labels or instructions are provided for user input'. Axe/accessibility-tree evidence remains a higher-assurance follow-up channel for dynamic form states.",
+              "retrieval_score": 16.25,
+              "matched_terms": [
+                "check",
+                "checkpoint",
+                "conformity",
+                "data",
+                "evaluator",
+                "evidence",
+                "input",
+                "manually",
+                "provided",
+                "submissions",
+                "test",
+                "that",
+                "this",
+                "user",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 81,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:A47:partial",
+        "clause_id": "A47",
+        "status": "partial",
+        "confidence": 0.64,
+        "reference": "GIGW 3.0 Accessibility Guideline 47",
+        "evidence_ids": [
+          "ev:document:a47:partial"
+        ],
+        "reasoning_summary": "Document/backend evidence contains 1 usable evidence item(s) for this GIGW clause: a47-a47-reviewed-proof. This is a bounded evidence-backed observation, not a full backend compliance conclusion.",
+        "recommended_action": "Review the cited document/backend evidence before using it for final scoring.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "partial",
+        "required_evidence_ids": [
+          "ev:document:a47:partial"
+        ],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "min_confidence": 0.6
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_document:L02:abstain",
+      "review_status": "reviewed",
+      "source": {
+        "case_source_type": "reviewed_regression_fixture",
+        "clause_id": "L02",
+        "task_packet_hash": "009b98b6d872a6a8e764f47e1c0a1262e049611da98f127a1c45bcffcf63595d",
+        "fixture_hash": "f178a9f586bc7a483c73853531cbf9e15c36715414f18ebf39c826d25d88928f"
+      },
+      "review": {
+        "reviewed_by": "local_document_benchmark_fixture_review",
+        "review_decision": "accepted",
+        "review_note": "Synthetic reviewed fixture for deterministic document/backend evidence mapping. It is not a public-site production accuracy benchmark."
+      },
+      "task": {
+        "task_id": "benchmark:local_document:L02:abstain",
+        "clause_id": "L02",
+        "domain": "lifecycle",
+        "title": "Measurable objectives identified",
+        "official_statement": "Clear, concise and measurable objectives are identified.",
+        "evaluator_action": "The evaluator will verify the details during backend audit from the Web Quality Manual.",
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "guideline_version": "GIGW 3.0",
+        "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+        "severity": "major",
+        "primary_method": "backend_audit",
+        "ai_roles": [
+          "rag_mapping",
+          "document_judgement"
+        ],
+        "processing_layers": {
+          "retrieval_grounding": {
+            "enabled": true,
+            "layer": "rag"
+          },
+          "judgement": {
+            "enabled": true,
+            "layer": "backend_audit"
+          }
+        },
+        "automation_context": {
+          "primary_method": "backend_audit",
+          "implementation_status": "backend_required",
+          "confidence_ceiling": 0.86
+        },
+        "evidence_ids": [
+          "ev:document:l02:abstain"
+        ],
+        "evidence_items": [
+          {
+            "evidence_id": "ev:document:l02:abstain",
+            "evidence_type": "backend_document_evidence",
+            "source_layer": "reviewed_regression_fixture",
+            "page_url": null,
+            "key": "l02-unavailable-proof",
+            "summary": "Reviewed document/backend unavailable fixture for L02.",
+            "value": {
+              "engine": "document-backend-evidence",
+              "proof_type": "l02-unavailable-proof",
+              "status": "unavailable",
+              "related_gigw_clauses": [
+                "L02"
+              ]
+            },
+            "evidence_quality": "verified"
+          }
+        ],
+        "visual_inputs": [],
+        "execution_allowed": true,
+        "final_judgement_allowed": false,
+        "allowed_final_statuses": [],
+        "allowed_output_statuses": [
+          "abstain",
+          "partial"
+        ],
+        "confidence_ceiling": 0.86,
+        "ready_for_ai": true,
+        "blocked_reasons": [],
+        "limitations": [
+          "Synthetic backend/document benchmark fixture for deterministic document judgement mapping."
+        ],
+        "retrieval_context": {
+          "schema_version": "1.0",
+          "target_clause_id": "L02",
+          "primary_clause": {
+            "clause_id": "L02",
+            "domain": "lifecycle",
+            "title": "Measurable objectives identified",
+            "statement": "Clear, concise and measurable objectives are identified.",
+            "developer_action": "None.",
+            "evaluator_action": "The evaluator will verify the details during backend audit from the Web Quality Manual.",
+            "gigw_reference": "GIGW 3.0 Lifecycle Guideline 2",
+            "wcag_reference": null,
+            "guideline_version": "GIGW 3.0",
+            "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+            "source_section": "Lifecycle: Guidelines and attributes",
+            "source_text_hash": null,
+            "catalog_record_hash": "667911a2c53da21e4eae65c2dc3014e5355d3a6bc0b49854a744d29d7d343e57",
+            "implementation_status": "backend_required",
+            "primary_method": "backend_audit",
+            "automation_strategy": "Use backend Web Quality Manual/project evidence to verify clear, concise and measurable objectives.",
+            "retrieval_score": 1000.0,
+            "matched_terms": [
+              "audit",
+              "backend",
+              "clear",
+              "concise",
+              "details",
+              "document",
+              "during",
+              "evaluator",
+              "evidence",
+              "fixture",
+              "identified",
+              "l02",
+              "manual",
+              "measurable",
+              "objectives",
+              "proof",
+              "quality",
+              "required",
+              "reviewed",
+              "unavailable"
+            ],
+            "mapping_basis": "deterministic_catalog_token_overlap"
+          },
+          "related_clauses": [
+            {
+              "clause_id": "L03",
+              "domain": "lifecycle",
+              "title": "Web Information Manager designated",
+              "statement": "Web Information Manager is designated to ensure compliance, coordinate content and technical responsibilities, and support continued operation of the website or app.",
+              "developer_action": "None.",
+              "evaluator_action": "The evaluator will verify designation of Web Information Manager and supporting details during backend audit.",
+              "gigw_reference": "GIGW 3.0 Lifecycle Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/lifecycle-management/",
+              "source_section": "Lifecycle: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "72765c2b62388f3fc96cdd6a9f5c2acbfdf7b79369b18acb1e1b1cd195c5a49e",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend evidence to verify Web Information Manager designation and responsibility mapping.",
+              "retrieval_score": 15.25,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "clear",
+                "details",
+                "document",
+                "during",
+                "evaluator",
+                "evidence",
+                "quality",
+                "verify",
+                "web",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S03",
+              "domain": "cybersecurity",
+              "title": "Security privacy and contingency policies approved",
+              "statement": "Website has the Security Policy, Privacy Policy and the Contingency Management Plan clearly defined policies and plans approved by the Department.",
+              "developer_action": "Citizen-facing policies like copyright policy, privacy policy and terms and conditions must be published on the website.",
+              "evaluator_action": "The evaluator will compare during the backend audit the policies given in WQM and those available at the website for consistency, and check implementation through documented records.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 3",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "87c4d4f61cbb8018934672d2047e40482e1aeeac91e5f390fdd1a210eab9a585",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use published policy links as public evidence, then verify approved security/privacy/contingency policies through backend document evidence and records.",
+              "retrieval_score": 13.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "during",
+                "evaluator",
+                "evidence",
+                "verify",
+                "web",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "Q11",
+              "domain": "quality",
+              "title": "Feedback collection and response mechanism present",
+              "statement": "Feedback is collected through online forms and a mechanism is in place to ensure timely response to feedback/queries received through the website.",
+              "developer_action": "Ensure providing the mechanism to collect structured feedback from visitors using Forms. Also, ensure responding to the feedback explaining how it will be processed.",
+              "evaluator_action": "The evaluator shall manually test the website/app for verifying that the feedbacks are collected through online forms at the website. The evaluator shall verify the conformity to the mechanism required in the checkpoint through backend audit.",
+              "gigw_reference": "GIGW 3.0 Quality Guideline 11",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Quality: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "0774d3c1f41adb12f7d2016e56dc93ee0fd59c8abf233f4e6c0905e9057c002d",
+              "implementation_status": "implemented",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use browser automation to detect structured feedback collection; use backend workflow/SLA evidence to validate the timely-response mechanism. Current implementation can issue guarded final failures from the evidence channel described in notes.",
+              "retrieval_score": 12.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "required",
+                "verify",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "S01",
+              "domain": "cybersecurity",
+              "title": "Security audit clearance before production hosting",
+              "statement": "Website, web application, web portal or mobile app have been Security Audited and an Audit Clearance certificate has been issued by NIC/STQC/STQC empanelled laboratory/CERT-In empanelled laboratory before hosting in production environment.",
+              "developer_action": "Secure critical web resources by following secure coding, database security, encryption, password, access control, logging, backup, incident reporting and periodic web application audit practices.",
+              "evaluator_action": "The evaluator shall check that the website has a valid security audit certificate issued by NIC/STQC/Cert-IN empaneled laboratory fulfilling Cert-IN requirements.",
+              "gigw_reference": "GIGW 3.0 Cybersecurity Guideline 1",
+              "wcag_reference": null,
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/security-guidelines-and-attributes/",
+              "source_section": "Cybersecurity: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "23dfdf6fa3c72470a58ee2763bd6b2c29b18b0cc3c9b765a6b05b85b20bd3fc7",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Use backend-submitted security audit clearance certificate evidence to extract issuer/scope/date and compare with required NIC/STQC/CERT-In clearance.",
+              "retrieval_score": 11.0,
+              "matched_terms": [
+                "audit",
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "identified",
+                "required",
+                "web"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            },
+            {
+              "clause_id": "A47",
+              "domain": "accessibility",
+              "title": "High-impact submissions have safeguards",
+              "statement": "For webpages that cause legal commitments or financial transactions, modify or delete user-controllable data, or submit user test responses, at least one safeguard is provided: reversible submissions, input-error checking with correction opportunity, or review/confirmation/correction before finalising.",
+              "developer_action": "Provide safeguards to avoid serious consequences resulting from mistakes, including reversibility, input checking, or review and confirmation before final submission.",
+              "evaluator_action": "The evaluator will test it manually to check the conformity of this checkpoint.",
+              "gigw_reference": "GIGW 3.0 Accessibility Guideline 47",
+              "wcag_reference": "WCAG 2.1 - 3.3.4",
+              "guideline_version": "GIGW 3.0",
+              "source_url": "https://guidelines.india.gov.in/guidelines/",
+              "source_section": "Accessibility: Guidelines and attributes",
+              "source_text_hash": null,
+              "catalog_record_hash": "694093e0c0dafd0eea3d16531116ffa4cd2620c94314cf2deef0159fb3122393",
+              "implementation_status": "backend_required",
+              "primary_method": "backend_audit",
+              "automation_strategy": "Classify high-impact submissions, exercise safe pre-submit flows, and verify safeguards with backend workflow evidence where required.",
+              "retrieval_score": 10.0,
+              "matched_terms": [
+                "backend",
+                "document",
+                "evaluator",
+                "evidence",
+                "required",
+                "verify",
+                "will"
+              ],
+              "mapping_basis": "deterministic_catalog_token_overlap"
+            }
+          ],
+          "query_term_count": 39,
+          "retrieval_policy": "Related context is retrieved only from the official local GIGW catalog and automation matrix. It is supporting context and cannot override the target clause, execution plan, evidence IDs, or confidence ceiling."
+        }
+      },
+      "candidate": {
+        "task_id": "benchmark:local_document:L02:abstain",
+        "clause_id": "L02",
+        "status": "abstain",
+        "confidence": 0.0,
+        "reference": "GIGW 3.0 Lifecycle Guideline 2",
+        "evidence_ids": [],
+        "reasoning_summary": "No actionable document or backend evidence was present.",
+        "model_name": "local_document_backend_document_mapping_v1",
+        "adapter_id": "local_document/backend_document_mapping"
+      },
+      "expectation": {
+        "expected_valid": true,
+        "expected_status": "abstain",
+        "required_evidence_ids": [],
+        "max_confidence": 0.86,
+        "reviewed_by": "local_document_benchmark_fixture_review"
+      }
+    }
+  ],
+  "scope_note": "This corpus benchmarks deterministic mapping from backend/document evidence to GIGW backend-audit clauses. It does not certify backend compliance."
+}

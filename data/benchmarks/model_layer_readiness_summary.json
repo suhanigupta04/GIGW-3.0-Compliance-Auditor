@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "ready_for_full_ai_scoring": false,
+  "layers": {
+    "rag_mapping": {
+      "layer_id": "rag_mapping",
+      "ready_for_scoring": true,
+      "source": "default_layer_readiness",
+      "violations": []
+    },
+    "nlp_judgement": {
+      "layer_id": "nlp_judgement",
+      "ready_for_scoring": true,
+      "source": "default_layer_readiness",
+      "violations": []
+    },
+    "vlm_judgement": {
+      "layer_id": "vlm_judgement",
+      "ready_for_scoring": false,
+      "source": "single_layer_readiness",
+      "violations": [
+        "adapter_gate: pass_rate 0.0769 below required 1.0000",
+        "adapter_gate: failed_cases 12 exceeds allowed 0",
+        "adapter_gate: evidence_citation_error count 12 exceeds allowed 0",
+        "adapter_gate: status_error count 24 exceeds allowed 0",
+        "adapter_gate: A01 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A02 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A03 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A04 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A05 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A06 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A12 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: A16 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: Q01 pass_rate 0.5000 below required 1.0000",
+        "adapter_gate: Q02 pass_rate 0.0000 below required 1.0000",
+        "adapter_gate: Q23 pass_rate 0.0000 below required 1.0000"
+      ]
+    },
+    "browser_judgement": {
+      "layer_id": "browser_judgement",
+      "ready_for_scoring": true,
+      "source": "single_layer_readiness",
+      "violations": []
+    },
+    "accessibility_mapping": {
+      "layer_id": "accessibility_mapping",
+      "ready_for_scoring": true,
+      "source": "single_layer_readiness",
+      "violations": []
+    },
+    "document_judgement": {
+      "layer_id": "document_judgement",
+      "ready_for_scoring": true,
+      "source": "single_layer_readiness",
+      "violations": []
+    }
+  },
+  "summary": {
+    "layer_count": 6,
+    "ready_layer_count": 5,
+    "ready_layer_ids": [
+      "rag_mapping",
+      "nlp_judgement",
+      "browser_judgement",
+      "accessibility_mapping",
+      "document_judgement"
+    ],
+    "blocked_layer_ids": [
+      "vlm_judgement"
+    ]
+  },
+  "note": "This is a top-level engineering readiness view. A layer is marked ready only when its reviewed benchmark corpus and adapter benchmark gate pass. It does not claim that the whole GIGW audit engine is complete."
+}

@@ -7,10 +7,28 @@ from app.crawler.url_policy import evaluate_url_policy
 
 MAX_REDIRECTS = 5
 MAX_RESPONSE_BYTES = 2_000_000
+SECURITY_HEADER_KEYS = {
+    "strict-transport-security",
+    "content-security-policy",
+    "x-content-type-options",
+    "x-frame-options",
+    "referrer-policy",
+}
+BROWSER_COMPATIBLE_USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/125.0.0.0 Safari/537.36"
+)
+DEFAULT_ACCEPT_HEADER = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 
 
 def _fetch_with_checked_redirects(url: str, audit_mode: AuditMode) -> httpx.Response:
-    headers = {"User-Agent": "GIGW-AuditAI/0.1 (NIC Internship pre-audit tool)"}
+    headers = {
+        "User-Agent": BROWSER_COMPATIBLE_USER_AGENT,
+        "Accept": DEFAULT_ACCEPT_HEADER,
+        "Accept-Encoding": "identity",
+        "Accept-Language": "en-US,en;q=0.9,hi;q=0.8",
+    }
     current_url = url
     with httpx.Client(headers=headers, timeout=15.0, follow_redirects=False) as client:
         for _ in range(MAX_REDIRECTS + 1):
@@ -37,7 +55,7 @@ def fetch_page(url: str, audit_mode: AuditMode = AuditMode.READINESS) -> dict:
         return {
             "status": "failed",
             "error": url_policy.reason,
-            "url_policy": url_policy.__dict__,
+            "url_policy": url_policy.to_dict(),
         }
 
     try:
@@ -64,6 +82,11 @@ def fetch_page(url: str, audit_mode: AuditMode = AuditMode.READINESS) -> dict:
         "requested_url": cleaned_url,
         "final_url": str(response.url),
         "http_status_code": response.status_code,
+        "headers": {
+            key.lower(): value
+            for key, value in response.headers.items()
+            if key.lower() in SECURITY_HEADER_KEYS
+        },
         "is_https": str(response.url).startswith("https"),
         "content_type": content_type,
         "is_gov_in_domain": url_policy.is_official_government_domain,
@@ -72,7 +95,7 @@ def fetch_page(url: str, audit_mode: AuditMode = AuditMode.READINESS) -> dict:
         ),
         "domain_policy_status": url_policy.domain_status.value,
         "audit_mode": audit_mode.value,
-        "url_policy": url_policy.__dict__,
+        "url_policy": url_policy.to_dict(),
         **signals,
     }
 

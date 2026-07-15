@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "benchmark_file": "data\\benchmarks\\local_browser_judgement_reviewed_regression_v1.json",
+  "case_count": 29,
+  "browser_clause_count": 27,
+  "reports": {
+    "suite": "data\\benchmarks\\local_browser_benchmark_report.json",
+    "adapter": "data\\benchmarks\\local_browser_adapter_report.json",
+    "browser_readiness": "data\\benchmarks\\local_browser_layer_readiness.json"
+  },
+  "results": {
+    "suite": {
+      "contract_valid": true,
+      "coverage_passed": true,
+      "quality_passed": true,
+      "adapter_gate_passed": true,
+      "benchmark_pass_rate": 1.0,
+      "failed_case_ids": []
+    },
+    "browser_ready_for_scoring": true,
+    "browser_readiness_violations": []
+  },
+  "production_note": "This benchmarks deterministic rendered-browser evidence mapping. It does not claim whole-site browser or interaction compliance."
+}

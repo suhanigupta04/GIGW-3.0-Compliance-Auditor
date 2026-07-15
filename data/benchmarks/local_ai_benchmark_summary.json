@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "benchmark_file": "data\\benchmarks\\local_nlp_rag_reviewed_regression_v1.json",
+  "case_count": 27,
+  "reports": {
+    "local_nlp": "data\\benchmarks\\local_nlp_benchmark_report.json",
+    "local_rag": "data\\benchmarks\\local_rag_benchmark_report.json",
+    "local_nlp_adapter": "data\\benchmarks\\local_nlp_adapter_report.json",
+    "local_rag_adapter": "data\\benchmarks\\local_rag_adapter_report.json",
+    "default_layer_readiness": "data\\benchmarks\\local_ai_layer_readiness.json"
+  },
+  "results": {
+    "local_nlp": {
+      "contract_valid": true,
+      "coverage_passed": true,
+      "quality_passed": true,
+      "adapter_gate_passed": true,
+      "benchmark_pass_rate": 1.0,
+      "failed_case_ids": []
+    },
+    "local_rag": {
+      "contract_valid": true,
+      "coverage_passed": true,
+      "quality_passed": true,
+      "adapter_gate_passed": true,
+      "benchmark_pass_rate": 1.0,
+      "failed_case_ids": []
+    },
+    "default_layer_readiness": {
+      "layer_count": 6,
+      "ready_layer_count": 2,
+      "blocked_layer_ids": [
+        "vlm_judgement",
+        "browser_judgement",
+        "accessibility_mapping",
+        "document_judgement"
+      ]
+    }
+  },
+  "production_note": "These are local deterministic RAG/NLP regression benchmarks. External LLM/VLM models still require model-specific benchmark runs against reviewed visual/text cases before deployment for scoring."
+}

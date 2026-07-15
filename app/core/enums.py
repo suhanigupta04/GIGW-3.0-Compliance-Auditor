@@ -47,6 +47,7 @@ class AutomationLevel(StrEnum):
 class CheckMethod(StrEnum):
     CRAWLER = "crawler"
     RULE = "rule"
+    BROWSER_AUTOMATION = "browser_automation"
     ACCESSIBILITY_ENGINE = "accessibility_engine"
     SECURITY_PASSIVE = "security_passive"
     RAG = "rag"
@@ -68,4 +69,3 @@ class EvidenceType(StrEnum):
     TOOL_RESULT = "tool_result"
     DOCUMENT = "document"
     MANUAL_NOTE = "manual_note"
-

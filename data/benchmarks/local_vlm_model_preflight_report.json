@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "adapter": "layered_local",
+  "ready_to_benchmark": false,
+  "endpoint_url": "http://127.0.0.1:11434",
+  "model_name": "llava",
+  "checks": {
+    "kind": "ollama",
+    "tags_url": "http://127.0.0.1:11434/api/tags",
+    "endpoint_reachable": false,
+    "model_available": false,
+    "available_models": []
+  },
+  "errors": [
+    "Ollama endpoint preflight failed: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+  ],
+  "warnings": [
+    "layered_local uses local deterministic adapters for RAG/NLP, browser, accessibility and document tasks; Ollama is used only for VLM tasks."
+  ],
+  "note": "Preflight checks runtime adapter availability only. It does not prove benchmark accuracy or allow scoring by itself."
+}

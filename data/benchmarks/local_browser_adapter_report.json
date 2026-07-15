@@ -1,0 +1,1799 @@
+{
+  "schema_version": "1.0",
+  "adapter_id": "local_browser/rendered_evidence_mapping",
+  "summary": {
+    "total_cases": 29,
+    "passed_cases": 29,
+    "failed_cases": 0,
+    "pass_rate": 1.0,
+    "failed_case_ids": [],
+    "adapter_error_count": 0
+  },
+  "metrics": {
+    "per_clause": {
+      "A10": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A13": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A15": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A17": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A19": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A20": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A21": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A22": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A23": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A24": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A25": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A26": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A29": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A33": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A34": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A35": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A37": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A40": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A41": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A42": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "A50": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "L04": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "L06": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q13": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q15": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q16": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      },
+      "Q20": {
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "expected_status_counts": {
+      "abstain": 1,
+      "fail": 27,
+      "partial": 1
+    },
+    "candidate_status_counts": {
+      "abstain": 1,
+      "fail": 27,
+      "partial": 1
+    },
+    "error_counts": {},
+    "confidence": {
+      "count": 29,
+      "min": 0.0,
+      "max": 0.88,
+      "mean": 0.8407
+    }
+  },
+  "results": [
+    {
+      "case_id": "reviewed:benchmark:local_browser:A10:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A10:fail",
+          "clause_id": "A10",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 10",
+          "evidence_ids": [
+            "ev:browser:a10:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a10-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A10",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A10:fail",
+        "clause_id": "A10",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 10",
+        "evidence_ids": [
+          "ev:browser:a10:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a10-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A10:fail",
+        "clause_id": "A10",
+        "recorded_at": "2026-07-11T06:38:49.815872+00:00",
+        "request_hash": "4729c096282250063d4db24ea031571bc68db74a3c4861079cef25a456ae2099",
+        "response_schema_hash": "5d07795eaf6b985cd477d86cd49f60c92494cdf2cf390a0f042537a5749a4f41",
+        "evidence_packet_hash": "96d510aa16c454376408fc5355dd99720ebf32281df4aaee1186791b41177719",
+        "retrieval_context_hash": "89bad94a88aa68c5fad0ad886f1350d4062be77fd1f6405e03ff6c60bcda5bc9",
+        "catalog_record_hash": "3e815a1cbc878e28c1ffd300e12ea3ae81928242f1bc74df7e497448f7eaac6c",
+        "reference": "GIGW 3.0 Accessibility Guideline 10",
+        "candidate_hash": "6ec656c7c2d8f7dd76319b74e4734a3f5cb1d40ea0be3e5ce6cb084cff24bacc"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A13:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A13:fail",
+          "clause_id": "A13",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 13",
+          "evidence_ids": [
+            "ev:browser:a13:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a13-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A13",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A13:fail",
+        "clause_id": "A13",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 13",
+        "evidence_ids": [
+          "ev:browser:a13:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a13-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A13:fail",
+        "clause_id": "A13",
+        "recorded_at": "2026-07-11T06:38:49.815872+00:00",
+        "request_hash": "651737958f1451fb8ba11e2f625f3823ff6fac5c44acb2769537676bfcef056b",
+        "response_schema_hash": "0870c547ef331afd9d2e1feb7311efaea8d22b8bfed6bd0840f00f7fe4ac5a69",
+        "evidence_packet_hash": "e3396962df4cf8ac2db9c096f8195987018b6c7e70e993324b97cd68a935e560",
+        "retrieval_context_hash": "8084664fb433d2abeefb16a672b1bc25871db7a0e433c5a30b0739dfd4492dc0",
+        "catalog_record_hash": "9a238cd454cb24b70aabac0313efefce86c59dc20146db20aac08f11a447ae51",
+        "reference": "GIGW 3.0 Accessibility Guideline 13",
+        "candidate_hash": "443ec171f85b9972ea5e51ff3612492540c5c50d3efc27c59bd77bf200beeb01"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A15:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A15:fail",
+          "clause_id": "A15",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 15",
+          "evidence_ids": [
+            "ev:browser:a15:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a15-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A15",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A15:fail",
+        "clause_id": "A15",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 15",
+        "evidence_ids": [
+          "ev:browser:a15:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a15-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A15:fail",
+        "clause_id": "A15",
+        "recorded_at": "2026-07-11T06:38:49.815872+00:00",
+        "request_hash": "1ed37de13be7d331d40bb8884b4e4ca2bae3eac1a97134533430f039bf977c1c",
+        "response_schema_hash": "77d73a8f070d4b2df7756648b4f3a142be7c2cfa3eba0fea6bfb2dbd55b705fe",
+        "evidence_packet_hash": "df0bcdac5c85f35f082452582efbeaa5fc9817f4c9183590ed4771411c87cbd1",
+        "retrieval_context_hash": "8d42cf74e78f768977dcf6bf74a332a9309dff7ae738c55c3c9314d7ea34f58e",
+        "catalog_record_hash": "bc026964ea2e580b6cca06ad11692b924708894eee0bc7f74bed95be64fd3f56",
+        "reference": "GIGW 3.0 Accessibility Guideline 15",
+        "candidate_hash": "2109a5567594c4fa9c0fb29528f0339e21f3a370b2ff4a76916049f67c864cae"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A17:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A17:fail",
+          "clause_id": "A17",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 17",
+          "evidence_ids": [
+            "ev:browser:a17:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a17-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A17",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A17:fail",
+        "clause_id": "A17",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 17",
+        "evidence_ids": [
+          "ev:browser:a17:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a17-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A17:fail",
+        "clause_id": "A17",
+        "recorded_at": "2026-07-11T06:38:49.823569+00:00",
+        "request_hash": "5c6e1aedde927d022c0b9d347cf0d0e5de8e1c0e857f2e334f61da2d144e4536",
+        "response_schema_hash": "45fc346f36ff5598dd8be185ec76e04240159aa8367ebdc2507b8387d976180a",
+        "evidence_packet_hash": "9c619d1635d8e656e6cedd25f71c1bfd36b77a267ffa5f7a25f93dea15423ffb",
+        "retrieval_context_hash": "882182d120f8668e7bdca02f7295925b04ace34dfa696aa6f00490e08458bbdb",
+        "catalog_record_hash": "8b9216165d3ded40528642cae566381286736d648fd14fc47b0e6a2ee338ba3d",
+        "reference": "GIGW 3.0 Accessibility Guideline 17",
+        "candidate_hash": "9ebe8a2bfb052647d923cb4553f565ec28f0401b824835848a85b92e96bfebe7"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A19:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A19:fail",
+          "clause_id": "A19",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 19",
+          "evidence_ids": [
+            "ev:browser:a19:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a19-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A19",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A19:fail",
+        "clause_id": "A19",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 19",
+        "evidence_ids": [
+          "ev:browser:a19:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a19-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A19:fail",
+        "clause_id": "A19",
+        "recorded_at": "2026-07-11T06:38:49.823569+00:00",
+        "request_hash": "761c220efd6f094d8e7855af08a47d2293fcbd17cf973c867a8e6ded924d062e",
+        "response_schema_hash": "3e7bc9229446f412b7402eadcd650f1574aa31647ad3044f9ba4423ccaf704b7",
+        "evidence_packet_hash": "3084bcc75ad44140672192da1d62fb827e1f4aeff1b257d856e929156aa7c271",
+        "retrieval_context_hash": "5782237219a078dd3b81b34979e342060803dae9f3c9887a365b01e8c8eacb52",
+        "catalog_record_hash": "e3bd8db6eff5f865f5e6f21946e8879a98fdb4ba19ebdaa139dea7442eab99d4",
+        "reference": "GIGW 3.0 Accessibility Guideline 19",
+        "candidate_hash": "0b11bdc80e63271f6f1c377f17b08809bc1de3af460e194605af3bd86a880ef6"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A20:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A20:fail",
+          "clause_id": "A20",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 20",
+          "evidence_ids": [
+            "ev:browser:a20:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a20-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A20",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A20:fail",
+        "clause_id": "A20",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 20",
+        "evidence_ids": [
+          "ev:browser:a20:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a20-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A20:fail",
+        "clause_id": "A20",
+        "recorded_at": "2026-07-11T06:38:49.823569+00:00",
+        "request_hash": "b031e937f796acc964e57a01ffa41f30e8b461deae92dcdb8db0fd1328f7e62d",
+        "response_schema_hash": "a1bed2ed6474a9b3a83d844b900c19f61725eb2c195ac8d848652669dcabc9c0",
+        "evidence_packet_hash": "287faaa39e2c6bc13827b369f014ed63db293abea17eaf137e41aa7f9cae26cf",
+        "retrieval_context_hash": "4409b83e281c867ab6829adc4bd928e17ad037de072e4a53d4af4457e6b98cce",
+        "catalog_record_hash": "7f7da9ed37d2fddd3c838dfec3837cac454fa5137b38229d9010b5d2e11e508c",
+        "reference": "GIGW 3.0 Accessibility Guideline 20",
+        "candidate_hash": "403813124ca7cbd711398e0f65296de26cde8053bbc2f7256b9c417806be9cf5"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A21:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A21:fail",
+          "clause_id": "A21",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 21",
+          "evidence_ids": [
+            "ev:browser:a21:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a21-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A21",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A21:fail",
+        "clause_id": "A21",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 21",
+        "evidence_ids": [
+          "ev:browser:a21:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a21-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A21:fail",
+        "clause_id": "A21",
+        "recorded_at": "2026-07-11T06:38:49.825677+00:00",
+        "request_hash": "76e08f2740910b815d6eb01ef4d61a8011d0d59eb877bf66ac2f6c872796866c",
+        "response_schema_hash": "9f3dd5f0b66b3d42a2688dd7a2c58c8598b19d92dae8ae1bd9bea89236f80a72",
+        "evidence_packet_hash": "f933785a8ae601782e0bec19b90523f16a77ab81a78dbe3cd3345e7dc553054a",
+        "retrieval_context_hash": "7862dfd708433001887dfc222f2339ace9ba4725e80eb64daa4a396c66272d63",
+        "catalog_record_hash": "37cbd1ad3de9c3f2b1c71b16b148dc77fa1bcd8ef808cc54260136a6d87dcc44",
+        "reference": "GIGW 3.0 Accessibility Guideline 21",
+        "candidate_hash": "bcd5dda8056b61490cbbf2d0b2d2bbe6e7c7cdcca529112002521197c2ed6248"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A22:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A22:fail",
+          "clause_id": "A22",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 22",
+          "evidence_ids": [
+            "ev:browser:a22:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a22-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A22",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A22:fail",
+        "clause_id": "A22",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 22",
+        "evidence_ids": [
+          "ev:browser:a22:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a22-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A22:fail",
+        "clause_id": "A22",
+        "recorded_at": "2026-07-11T06:38:49.825677+00:00",
+        "request_hash": "2c0205374188a73c8e9356bb8c7249fcf48afd14f32d4240319af320c93a8a89",
+        "response_schema_hash": "aa6904cbec4cf051d02ee43f90e80b3950876571c23eef7c44172b25d3f9860f",
+        "evidence_packet_hash": "3d6dd0f2610effac4d451d96d3e6e2e73961dab07c1c6e9f62445882151cae49",
+        "retrieval_context_hash": "4a77753d8bf2474d777636f90b109857e8108558c8104fb820464a68e6129202",
+        "catalog_record_hash": "221f2f30990efdca93c730a99470b831ff1fda098b044265bbb9fe87939e4c3f",
+        "reference": "GIGW 3.0 Accessibility Guideline 22",
+        "candidate_hash": "22df1e6e5f9e617718d50a68fb4de9fa6ebe5dc55a0ada1fdc9933908f279a20"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A23:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A23:fail",
+          "clause_id": "A23",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 23",
+          "evidence_ids": [
+            "ev:browser:a23:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a23-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A23",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A23:fail",
+        "clause_id": "A23",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 23",
+        "evidence_ids": [
+          "ev:browser:a23:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a23-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A23:fail",
+        "clause_id": "A23",
+        "recorded_at": "2026-07-11T06:38:49.825677+00:00",
+        "request_hash": "91b44013aea8016f3205d33b99b6a99dc84c366993395ea3fdc39c7e4cfebf30",
+        "response_schema_hash": "93b33e7d58201e57ede8316d494ababaa29ebfb195d13d2ac07c12d7a25b122b",
+        "evidence_packet_hash": "bc30326b08a611544c572666a987c6ba2690ac22f31382665184d63dbe1692c1",
+        "retrieval_context_hash": "cdc96e31e0da2153c87b58d32a639ee405696e1f2d5d50660ae8ac50314094c4",
+        "catalog_record_hash": "51cdcea755737d36e9d30b9a641d8630bc02e32dcc0ccedbda37180de854b313",
+        "reference": "GIGW 3.0 Accessibility Guideline 23",
+        "candidate_hash": "e6277a72ffb4da64785950762ea3276c886e51fe4477eabc55fda350a1de134d"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A24:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A24:fail",
+          "clause_id": "A24",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 24",
+          "evidence_ids": [
+            "ev:browser:a24:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a24-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A24",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A24:fail",
+        "clause_id": "A24",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 24",
+        "evidence_ids": [
+          "ev:browser:a24:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a24-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A24:fail",
+        "clause_id": "A24",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "f342504eb451603c8f6256277e3a2f89e61f33addf1328ddefd22013331d1905",
+        "response_schema_hash": "e3b7f2e79d6f6553423a9483c6f7f501686f94eac4f8928900f212c7f7a8b8d2",
+        "evidence_packet_hash": "ac4dacd16e41c7827d6af1c0bf769a40f8fbfd67eec3c983602ae7c4ebcf4da3",
+        "retrieval_context_hash": "7dd6e19c68e44d24da4da6c978108474e8cb5053527b87e5be060292bac2132f",
+        "catalog_record_hash": "8ea0eadd81a1aeab555cb390473b39ff63091c316bf2df5cb6155ee588909090",
+        "reference": "GIGW 3.0 Accessibility Guideline 24",
+        "candidate_hash": "9eb53a2e61659dce84be85a5926341ea8f4664a01b3a2b9c1d246bed1d62844a"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A25:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A25:fail",
+          "clause_id": "A25",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 25",
+          "evidence_ids": [
+            "ev:browser:a25:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a25-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A25",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A25:fail",
+        "clause_id": "A25",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 25",
+        "evidence_ids": [
+          "ev:browser:a25:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a25-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A25:fail",
+        "clause_id": "A25",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "75699a9f15349368e7bdd1da22fc94d092d10087fd06dd6ed98dabe8072d0d72",
+        "response_schema_hash": "a9de5cc5f052c7dc5e6b505955daba666a19dedeb430d116f833764c070036af",
+        "evidence_packet_hash": "9c44ba996262fde2160161cdd8c7f57e7a7c231c6f55596364ac80653a0443d2",
+        "retrieval_context_hash": "6011bb20272c36b5ce025995a339dba5b4af92f6d86c0cf7a1a63b62fb475adb",
+        "catalog_record_hash": "b9fe42cdffbee7ed7923b5ff289f49bb1f7fa1e510e7d930aac7ef396a71288b",
+        "reference": "GIGW 3.0 Accessibility Guideline 25",
+        "candidate_hash": "82e05fc341378c4451326cd04c1690b4521cb0c43d16d7186a41dddf3fc6a4ca"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A26:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A26:fail",
+          "clause_id": "A26",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 26",
+          "evidence_ids": [
+            "ev:browser:a26:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a26-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A26",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A26:fail",
+        "clause_id": "A26",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 26",
+        "evidence_ids": [
+          "ev:browser:a26:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a26-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A26:fail",
+        "clause_id": "A26",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "744538e8c084d52858c2b0d83431b8802c11a8a82e829401d3f9d9ec45b2803b",
+        "response_schema_hash": "0534c0325aeb0a882e1f0458efa3e28e8939516a051a621518b955ce281f46b8",
+        "evidence_packet_hash": "b6bce9c38768803afbbca9e9c4bb071cb7f4cd75a01cab575c0fc049a2e3cd40",
+        "retrieval_context_hash": "0f963e4d49591e805c0374efc18a204b43f0da14c347d62909a272d998b0799b",
+        "catalog_record_hash": "55d0cbf955aad3a546a8bef2d0334c1e9c1d2175dc8cefc582e0ba7a8b9387b0",
+        "reference": "GIGW 3.0 Accessibility Guideline 26",
+        "candidate_hash": "14e0ba541d43fbc23c1654a743241e98f0b6cbbc8e3b0f53bbb2bed7f846c7d9"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A29:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A29:fail",
+          "clause_id": "A29",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 29",
+          "evidence_ids": [
+            "ev:browser:a29:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a29-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A29",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A29:fail",
+        "clause_id": "A29",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 29",
+        "evidence_ids": [
+          "ev:browser:a29:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a29-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A29:fail",
+        "clause_id": "A29",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "9610934bfb48e92a1a0c63c1f19c3651a2532f0e2f06205042179ad492869b38",
+        "response_schema_hash": "9827d28f133860864631111093d16458d5c9125138fd7572a3bddadf17da9237",
+        "evidence_packet_hash": "902a1a74fea84f84a62dcf0c94e0339e16600e5e59c26a1723b53b708bb16aca",
+        "retrieval_context_hash": "26e4606c846b4c41641c58abea214cbb9e4db022c569dd662ddd318a7feee6d2",
+        "catalog_record_hash": "a1afb98587c38c027b6618483ebf7ec1d8fb4d3df10826b48c916ee07a9b8a3f",
+        "reference": "GIGW 3.0 Accessibility Guideline 29",
+        "candidate_hash": "a2d9af76be353b6614f86cf6e6e83a47a5c521a1cad9f3afb82c9c950f71a265"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A33:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A33:fail",
+          "clause_id": "A33",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 33",
+          "evidence_ids": [
+            "ev:browser:a33:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a33-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A33",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A33:fail",
+        "clause_id": "A33",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 33",
+        "evidence_ids": [
+          "ev:browser:a33:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a33-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A33:fail",
+        "clause_id": "A33",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "b1f8d3feafe1fba86667522ebd7a4166e766a6f308c20fa9660d20779a21cc26",
+        "response_schema_hash": "a7271c0e50f8caaa100dbbfb4c284b8589c813902730356bd3a465b956c9b047",
+        "evidence_packet_hash": "defbb94e6ecf13eebbada5601f6153a875fd6def32fed73e0a1d579277b47e9a",
+        "retrieval_context_hash": "4d837f43b654a45389bb61ddce29dbeaf6b8a174b717acc28af1eb06b0b8d211",
+        "catalog_record_hash": "b32cea481bee1081b1f679a93592bb64b6050196998397642d3b5e30394ae625",
+        "reference": "GIGW 3.0 Accessibility Guideline 33",
+        "candidate_hash": "28671ebbae17d81eb3511f354f463a34aac3839687612d8d923a2dbea3d7c619"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A34:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A34:fail",
+          "clause_id": "A34",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 34",
+          "evidence_ids": [
+            "ev:browser:a34:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a34-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A34",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A34:fail",
+        "clause_id": "A34",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 34",
+        "evidence_ids": [
+          "ev:browser:a34:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a34-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A34:fail",
+        "clause_id": "A34",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "39c0e189abbc3c9b4b9d16cca6bc72ce0ab49cb556f899c8d0101b2a8ff9990e",
+        "response_schema_hash": "9540a52a431c69f83182d93e12a128b95766e4cb42617483d3b30ca0b867615f",
+        "evidence_packet_hash": "27d0819f9613cc01d2df1d457e559b624d034bcd43b259e542c21620f1756da1",
+        "retrieval_context_hash": "ffabdf57bc8787df08ad97b15c54569e5fad11498f2bfd2da7a705a6e4749a05",
+        "catalog_record_hash": "5e63e83c04cc04ad882cc3d15967e1a976e27995be8048df978193900d5ddd59",
+        "reference": "GIGW 3.0 Accessibility Guideline 34",
+        "candidate_hash": "9398065bf23c151f0e1b6e793c872efdc5da3c33f06a8f09a057ce5c9aae6e17"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A35:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A35:fail",
+          "clause_id": "A35",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 35",
+          "evidence_ids": [
+            "ev:browser:a35:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a35-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A35",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A35:fail",
+        "clause_id": "A35",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 35",
+        "evidence_ids": [
+          "ev:browser:a35:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a35-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A35:fail",
+        "clause_id": "A35",
+        "recorded_at": "2026-07-11T06:38:49.827799+00:00",
+        "request_hash": "a91f18bf44db9e8eb8f241f629e50ae6e1e2f00074686444f77eaf123765bf60",
+        "response_schema_hash": "82dbc7f66de127996712d1c3f38635f81168540ebf2aa7f1206e1cbba2bac9b3",
+        "evidence_packet_hash": "9652840feccd2c223e6ed6a6da9df9c7cefeff865c3e8627f3809ed2ff700964",
+        "retrieval_context_hash": "1b940cd5843bd8c50928ba82e3b55812b2373fc401862f4918161f23ef880d0d",
+        "catalog_record_hash": "2bcaf3f30e2eae8b6d4ff7ebfa16cd806a8d2f276805c2f2830b6ba4a8dbc5eb",
+        "reference": "GIGW 3.0 Accessibility Guideline 35",
+        "candidate_hash": "bb11dfbe60ee95903dae07572d36f1581adaf4b1af5185e2a5e6590aba56d330"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A37:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A37:fail",
+          "clause_id": "A37",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 37",
+          "evidence_ids": [
+            "ev:browser:a37:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a37-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A37",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A37:fail",
+        "clause_id": "A37",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 37",
+        "evidence_ids": [
+          "ev:browser:a37:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a37-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A37:fail",
+        "clause_id": "A37",
+        "recorded_at": "2026-07-11T06:38:49.829911+00:00",
+        "request_hash": "936bd9ec170d288513e3c71510b6f4fa10974a3c9e3997b0d9283fa63585a52f",
+        "response_schema_hash": "47d811cf1fabc1cef1c511fddf5174061ccb775a7fcf0482e3c8b40fea2a4c72",
+        "evidence_packet_hash": "d3e0852450d403b0966f3a5f011f0b073d28cfa126115b0462e9f2e22be4c647",
+        "retrieval_context_hash": "e84514ae53e3f91f18862bfe3e4e02c3b7e9c96a7208f93892676f29ee933390",
+        "catalog_record_hash": "053e67de920d3e83b02aeaf71b7de4c200f72e0ce093235de2fbe231336b2a02",
+        "reference": "GIGW 3.0 Accessibility Guideline 37",
+        "candidate_hash": "54bd4b4d5e2e3c5ba950f8bf326f77cd4a477356c5c49f4dc6d2012905281a7e"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A40:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A40:fail",
+          "clause_id": "A40",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 40",
+          "evidence_ids": [
+            "ev:browser:a40:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a40-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A40",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A40:fail",
+        "clause_id": "A40",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 40",
+        "evidence_ids": [
+          "ev:browser:a40:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a40-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A40:fail",
+        "clause_id": "A40",
+        "recorded_at": "2026-07-11T06:38:49.829911+00:00",
+        "request_hash": "305e56d7f2e67fe7ab29142f7df8dde7209214caed1fde06cd83a2864b679d5f",
+        "response_schema_hash": "39adc1cc93b08a852d4cc4f041423c52b95afc625384f4ba436b22821d623001",
+        "evidence_packet_hash": "334784b5e631347661bc9383b98101c540733c5ea18b23e9ebed557961a1cc07",
+        "retrieval_context_hash": "b0dbb6e8315505392ff785d69b39fc68dc3e21b9504f220ad1786535a64d7d2c",
+        "catalog_record_hash": "cc8b6d6c052ad1ba743ffa99bb4b127d733d90025d5c8a7eea66958e9a95a68e",
+        "reference": "GIGW 3.0 Accessibility Guideline 40",
+        "candidate_hash": "33ccc733480a17a4e8de35b0a0a6d731ef8b5771dbec9fc9484ab842277ee083"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A41:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A41:fail",
+          "clause_id": "A41",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 41",
+          "evidence_ids": [
+            "ev:browser:a41:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a41-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A41",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A41:fail",
+        "clause_id": "A41",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 41",
+        "evidence_ids": [
+          "ev:browser:a41:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a41-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A41:fail",
+        "clause_id": "A41",
+        "recorded_at": "2026-07-11T06:38:49.829911+00:00",
+        "request_hash": "539280280013bf5fe2299100548e2127fba2edaaae32637cea20783f119ef480",
+        "response_schema_hash": "f945744c08c6681f6e00ec137331d5a42c8554274314a2eafda17aaddffdd889",
+        "evidence_packet_hash": "18c47eb15f7a8326cb0cebaaa26cc5f4ec77163404189f23fdf81f464a9f9b4b",
+        "retrieval_context_hash": "096fdf687d3d55d6fd24505a0f50668bc5eaa7e3882fdcd6d319bf444860e4a0",
+        "catalog_record_hash": "ad832e3c0f546aa6a40cf6ee2c6dddd04912d8743d86df4fbd130a05ddcf8b9f",
+        "reference": "GIGW 3.0 Accessibility Guideline 41",
+        "candidate_hash": "583a54acd8229921eb16ae76f261b09a3e482237ef41ef4af59dc8de9915a989"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A42:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A42:fail",
+          "clause_id": "A42",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 42",
+          "evidence_ids": [
+            "ev:browser:a42:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a42-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A42",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A42:fail",
+        "clause_id": "A42",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 42",
+        "evidence_ids": [
+          "ev:browser:a42:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a42-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A42:fail",
+        "clause_id": "A42",
+        "recorded_at": "2026-07-11T06:38:49.830515+00:00",
+        "request_hash": "07bf657ce720fb9e1a9e78c90a8dfe0f90b01a82446536d9087958d426a71d8c",
+        "response_schema_hash": "d110205f21c752ba4bb2e3bfbccd18de0b9bb4c5c7a7d1a6b62e6d859e161034",
+        "evidence_packet_hash": "c24b915a1e25826d7814427d903fc810d2d459e26dea21e291a7348012b4ac6d",
+        "retrieval_context_hash": "36dababe97a5c340f03a12f4a3bb85cca62ec9d53df1e9a90eb66b4029768282",
+        "catalog_record_hash": "76556e1e85ab09d11d62c5998ddec28e3525b2bce2614f119b12fb7a726cbc9a",
+        "reference": "GIGW 3.0 Accessibility Guideline 42",
+        "candidate_hash": "f7dff2ea8837a42dcfbf5007b0e70702326daa991bb91478acbd1a242233d8af"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A50:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A50:fail",
+          "clause_id": "A50",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Accessibility Guideline 50",
+          "evidence_ids": [
+            "ev:browser:a50:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a50-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A50",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A50:fail",
+        "clause_id": "A50",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Accessibility Guideline 50",
+        "evidence_ids": [
+          "ev:browser:a50:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: a50-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A50:fail",
+        "clause_id": "A50",
+        "recorded_at": "2026-07-11T06:38:49.830515+00:00",
+        "request_hash": "3266876708c86f90b376d9737560d45cfc529acfa806c375e32fd6cbd9263df9",
+        "response_schema_hash": "1497d3ddb6c40084eed135b9cf96d99c46adae9562640e8450e58850d356c42e",
+        "evidence_packet_hash": "0c410131a0f7c5bc5efb4d7150ea2d9dc66eae3dde3d0491308f23412f60eb7d",
+        "retrieval_context_hash": "5aa886345bb7ab309450dedd043854b6e6e1e83aaf7487647f9b3e5fb782d91a",
+        "catalog_record_hash": "4cbfd9d2984a88b87b907e250ef2bfcbb8ecc00034e545a3d569f132a4c68a4d",
+        "reference": "GIGW 3.0 Accessibility Guideline 50",
+        "candidate_hash": "476e5f64aaeeca8c1cbba4766c1da54e14c7b938670cb3336c695be71404520e"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:L04:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:L04:fail",
+          "clause_id": "L04",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Lifecycle Guideline 4",
+          "evidence_ids": [
+            "ev:browser:l04:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: l04-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "L04",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:L04:fail",
+        "clause_id": "L04",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Lifecycle Guideline 4",
+        "evidence_ids": [
+          "ev:browser:l04:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: l04-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:L04:fail",
+        "clause_id": "L04",
+        "recorded_at": "2026-07-11T06:38:49.830515+00:00",
+        "request_hash": "d5d611ecd549fe1dc1edd389fbe30f5a5e3f7f3598994583fdb686f9d5d376a6",
+        "response_schema_hash": "84116ac252ef9c96b9c66c797a5f568e856bf0614257a1035295b3b97a4c3a17",
+        "evidence_packet_hash": "a333a31835606d15895977698b943fc19f4959f51977e8b3642425bba8115468",
+        "retrieval_context_hash": "a1e50452557ef2b36dfcbe3f4dfd90c6dcea2060cea7a140c95699e405260eef",
+        "catalog_record_hash": "664fe339b52a5487aee77785caa2c90879c812de62ebb1a4f55e58b4a4fc5da0",
+        "reference": "GIGW 3.0 Lifecycle Guideline 4",
+        "candidate_hash": "66e4b7fa79645c3b3738000124e2688c2b9ff5e7cd4ecfc0b0a14e23e4d4ddf8"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:L06:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:L06:fail",
+          "clause_id": "L06",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Lifecycle Guideline 6",
+          "evidence_ids": [
+            "ev:browser:l06:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: l06-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "L06",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:L06:fail",
+        "clause_id": "L06",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Lifecycle Guideline 6",
+        "evidence_ids": [
+          "ev:browser:l06:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: l06-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:L06:fail",
+        "clause_id": "L06",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "d3f57f8c2b8e670021ce0494fa9ac56991d14992b968101e59dc875e09491123",
+        "response_schema_hash": "019ffc305bcf396e05c0a5b493fe3fc35eafd6f51a90ef54fa27d76671eb1b2f",
+        "evidence_packet_hash": "e60c837940a9b20b552881ed84e550014c0a7f9c99ddbd2aaa746c8ffed52ab6",
+        "retrieval_context_hash": "031dba5f8a606d737a16fa80f7b4569557cccbcafa06baef5eb984da3b61c2d5",
+        "catalog_record_hash": "c58fce757fc55e22f77a5d64a91c870df85a287880309564026f84d9014535e3",
+        "reference": "GIGW 3.0 Lifecycle Guideline 6",
+        "candidate_hash": "5ac1e9bdf05860f3e57ce85c3ceb547d5365d8e43f89d765f25afd4104c30756"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:Q13:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:Q13:fail",
+          "clause_id": "Q13",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Quality Guideline 13",
+          "evidence_ids": [
+            "ev:browser:q13:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q13-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q13",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:Q13:fail",
+        "clause_id": "Q13",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Quality Guideline 13",
+        "evidence_ids": [
+          "ev:browser:q13:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q13-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:Q13:fail",
+        "clause_id": "Q13",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "795c7dd0e7ba212c4943e1f77fc2535058d557d7521bdcbef6e750f9f096a342",
+        "response_schema_hash": "20f2d846dc597debd7b3322a780931645df61482439bd50cb42025301c0041a0",
+        "evidence_packet_hash": "95e9adceebd87ac3a466a58b7dd60e7dc56434460d88bd487dd5c51823affbcd",
+        "retrieval_context_hash": "8501d581bfe566de9634891dbebc1ac57eaa4cd25fb361fa09f14484a3da53a0",
+        "catalog_record_hash": "755ede9f56d03daf1c23f1ec35f7106c9f18c5a5802bb9e23be4d428171b094f",
+        "reference": "GIGW 3.0 Quality Guideline 13",
+        "candidate_hash": "929de98d3753ebf607562bc5d4f500ff93a1bfe3f93c5e6533389266b768ab03"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:Q15:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:Q15:fail",
+          "clause_id": "Q15",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Quality Guideline 15",
+          "evidence_ids": [
+            "ev:browser:q15:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q15-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q15",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:Q15:fail",
+        "clause_id": "Q15",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Quality Guideline 15",
+        "evidence_ids": [
+          "ev:browser:q15:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q15-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:Q15:fail",
+        "clause_id": "Q15",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "824aa4c1e8c1ea13936d76f065119bdaaa824c37478f578568e8372691c76fcb",
+        "response_schema_hash": "48d5eb307e9d0bcc20bac1cc739556b6016f7f388bcb96f6d1b330f50d252425",
+        "evidence_packet_hash": "00dfd15b15bc90580cddc6a42723c6a5d7de0f983a9b5628ded373080ea0be39",
+        "retrieval_context_hash": "8c5d7c59f2766d96380fa4453994d664e752b7a5f04c2783c6cb56876e2441b7",
+        "catalog_record_hash": "59d1854a3924356cd665fe88c0cc14cccc3c1176a1efe070caefc7665eff2598",
+        "reference": "GIGW 3.0 Quality Guideline 15",
+        "candidate_hash": "35f73505b8a1fb3e864deed321429f579101bafb39dda01ea709d7cc2a57923e"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:Q16:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:Q16:fail",
+          "clause_id": "Q16",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Quality Guideline 16",
+          "evidence_ids": [
+            "ev:browser:q16:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q16-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q16",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:Q16:fail",
+        "clause_id": "Q16",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Quality Guideline 16",
+        "evidence_ids": [
+          "ev:browser:q16:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q16-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:Q16:fail",
+        "clause_id": "Q16",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "c340f4990f3b32e535510be9423290ad833b198082b43bd9a046d339b22dc76e",
+        "response_schema_hash": "9742a64a2ca802919311fb8da204d3fad8c9bd8ac1c8609076e6066db0887662",
+        "evidence_packet_hash": "af37e43c9d871a767eb06b70599347bf5bc8d7cff0d93d69cbed4726f3693f6b",
+        "retrieval_context_hash": "4ffcaf66c8d278046963a6c7be21f150d26e3ff7b0b2020bdfe83a153f544328",
+        "catalog_record_hash": "9b2960999ff2ef551658f2147778c759064b72ebedc411b460fcdc2e77e59864",
+        "reference": "GIGW 3.0 Quality Guideline 16",
+        "candidate_hash": "7697ae11eae5ae1a84abe5f9eda2373831962e4c3b3bae4ae3d79cc5ef1444bc"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:Q20:fail",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:Q20:fail",
+          "clause_id": "Q20",
+          "status": "fail",
+          "confidence": 0.88,
+          "reference": "GIGW 3.0 Quality Guideline 20",
+          "evidence_ids": [
+            "ev:browser:q20:fail"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q20-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+          "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "Q20",
+      "expected_status": "fail",
+      "candidate": {
+        "task_id": "benchmark:local_browser:Q20:fail",
+        "clause_id": "Q20",
+        "status": "fail",
+        "confidence": 0.88,
+        "reference": "GIGW 3.0 Quality Guideline 20",
+        "evidence_ids": [
+          "ev:browser:q20:fail"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 1 failing signal(s) mapped to this GIGW clause: q20-rendered-check. Final fail is emitted only because the task explicitly permits final browser judgement.",
+        "recommended_action": "Fix the cited rendered-page interaction or viewport issue and rerun the browser audit.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:Q20:fail",
+        "clause_id": "Q20",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "17667c71c41cd1e018c4ae10486a33ebec087a1c8e532cda9d437ef9121dcaaa",
+        "response_schema_hash": "39da17a41e363a587e13e2476c8d1bdb4c36b00b4bc3a1acdc0656b9a6592ead",
+        "evidence_packet_hash": "0e3beed768931ae32b917c10bdc77fd236ce43c2465307a41bd814a291184f9f",
+        "retrieval_context_hash": "e69513e23a3ed39789425daff313dd36d7302e7a82432740df8f4d335efa3261",
+        "catalog_record_hash": "764ad172a0829c5e9a41c910243c96756065417114d55f3e6e9a30e22d0e9d5d",
+        "reference": "GIGW 3.0 Quality Guideline 20",
+        "candidate_hash": "da3988aabd184937e91f69afd3fee6e56c4ca5bdc304014667ca485242363c94"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A10:partial",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A10:partial",
+          "clause_id": "A10",
+          "status": "partial",
+          "confidence": 0.62,
+          "reference": "GIGW 3.0 Accessibility Guideline 10",
+          "evidence_ids": [
+            "ev:browser:a10:partial"
+          ],
+          "reasoning_summary": "Rendered-browser evidence contains 0 failing and 1 partial signal(s) for this GIGW clause: a10-rendered-warning. This is a bounded browser observation, not a full compliance conclusion.",
+          "recommended_action": "Review the cited rendered-browser evidence before using it in final scoring.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A10",
+      "expected_status": "partial",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A10:partial",
+        "clause_id": "A10",
+        "status": "partial",
+        "confidence": 0.62,
+        "reference": "GIGW 3.0 Accessibility Guideline 10",
+        "evidence_ids": [
+          "ev:browser:a10:partial"
+        ],
+        "reasoning_summary": "Rendered-browser evidence contains 0 failing and 1 partial signal(s) for this GIGW clause: a10-rendered-warning. This is a bounded browser observation, not a full compliance conclusion.",
+        "recommended_action": "Review the cited rendered-browser evidence before using it in final scoring.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A10:partial",
+        "clause_id": "A10",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "5ad1658205303450d059ccb372221fdf7d296ef2963301f0c5e034997da2f09e",
+        "response_schema_hash": "2230409b502d0b524b089ca61dd775f52ea0586027ca12934ed8dac6cfb91d16",
+        "evidence_packet_hash": "bd05d71df7fdefa704761b09fb9ac23964d8564deff95f2871a509e1104d4279",
+        "retrieval_context_hash": "89bad94a88aa68c5fad0ad886f1350d4062be77fd1f6405e03ff6c60bcda5bc9",
+        "catalog_record_hash": "3e815a1cbc878e28c1ffd300e12ea3ae81928242f1bc74df7e497448f7eaac6c",
+        "reference": "GIGW 3.0 Accessibility Guideline 10",
+        "candidate_hash": "9a89eb21234c8a6867f0a03c87e2bbb97accfd12909cde834d1d11474cc1fcdd"
+      }
+    },
+    {
+      "case_id": "reviewed:benchmark:local_browser:A13:abstain",
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "normalized": {
+          "task_id": "benchmark:local_browser:A13:abstain",
+          "clause_id": "A13",
+          "status": "abstain",
+          "confidence": 0.0,
+          "reference": "GIGW 3.0 Accessibility Guideline 13",
+          "evidence_ids": [],
+          "reasoning_summary": "No actionable rendered-browser evidence was present.",
+          "model_name": "local_browser_rendered_evidence_mapping_v1",
+          "adapter_id": "local_browser/rendered_evidence_mapping",
+          "visual_input_ids": []
+        }
+      },
+      "clause_id": "A13",
+      "expected_status": "abstain",
+      "candidate": {
+        "task_id": "benchmark:local_browser:A13:abstain",
+        "clause_id": "A13",
+        "status": "abstain",
+        "confidence": 0.0,
+        "reference": "GIGW 3.0 Accessibility Guideline 13",
+        "evidence_ids": [],
+        "reasoning_summary": "No actionable rendered-browser evidence was present.",
+        "model_name": "local_browser_rendered_evidence_mapping_v1",
+        "adapter_id": "local_browser/rendered_evidence_mapping"
+      },
+      "provenance": {
+        "schema_version": "1.0",
+        "task_id": "benchmark:local_browser:A13:abstain",
+        "clause_id": "A13",
+        "recorded_at": "2026-07-11T06:38:49.831626+00:00",
+        "request_hash": "6c12d013263197b82c8815048755d30cc01b52d823c023f436581e8a3020b148",
+        "response_schema_hash": "cf25d8ffaae3175763cb8c7fb0d83ed4d6ff331ce2c91f0e1d45ff300733b6db",
+        "evidence_packet_hash": "23633dd7b9a7623d451dae0f9ebe9fb507a3b527cc416bbcf42cc164d762fae1",
+        "retrieval_context_hash": "9c6a82acf75a74f9cc81c745425b2aa8c2785ce6f7dab6ca72cf7a00ac9bcde0",
+        "catalog_record_hash": "9a238cd454cb24b70aabac0313efefce86c59dc20146db20aac08f11a447ae51",
+        "reference": "GIGW 3.0 Accessibility Guideline 13",
+        "candidate_hash": "664c0f67cce10274d445d23b5fabb334c9fe0842d2b40b3638968a2b282298c5"
+      }
+    }
+  ],
+  "gate": {
+    "passed": true,
+    "violations": [],
+    "config": {
+      "min_pass_rate": 1.0,
+      "max_failed_cases": 0,
+      "max_adapter_errors": 0,
+      "max_validation_errors": 0,
+      "max_evidence_citation_errors": 0,
+      "max_status_errors": 0,
+      "min_per_clause_pass_rate": 1.0
+    }
+  }
+}
