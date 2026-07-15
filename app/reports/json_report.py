@@ -683,6 +683,25 @@ def _build_crawl_summary(crawl: dict[str, Any] | None) -> dict[str, Any]:
     ]
     frontier_urls = crawl.get("frontier_urls", [])
     stop_reason = crawl.get("stop_reason")
+    config = crawl.get("config") or {}
+    crawl_recovery = config.get("crawl_recovery") if isinstance(config.get("crawl_recovery"), dict) else {}
+    error_samples = [str(error) for error in errors[:10]]
+    failed_page_samples = [
+        {
+            "requested_url": page.get("requested_url"),
+            "final_url": page.get("final_url"),
+            "status": page.get("status"),
+            "http_status_code": page.get("http_status_code"),
+            "error": page.get("error"),
+            "request_profile": page.get("request_profile"),
+        }
+        for page in pages
+        if isinstance(page, dict) and page.get("status") != "completed"
+    ][:10]
+    http_crawl_unavailable = (
+        stop_reason == "rendered_seed_fallback_after_http_failure"
+        or "http_crawl_unavailable" in (crawl.get("limits_reached") or [])
+    )
     return {
         "status": crawl.get("status"),
         "stop_reason": stop_reason,
@@ -692,9 +711,13 @@ def _build_crawl_summary(crawl: dict[str, Any] | None) -> dict[str, Any]:
         "skipped_reason_counts": skipped_reason_counts,
         "skipped_reason_code_counts": skipped_reason_code_counts,
         "errors": len(errors),
+        "error_samples": error_samples,
+        "failed_page_samples": failed_page_samples,
+        "http_crawl_unavailable": http_crawl_unavailable,
+        "crawl_recovery": crawl_recovery,
         "browser_profile_pages": len(browser_profile_pages),
-        "max_pages": (crawl.get("config") or {}).get("max_pages"),
-        "max_depth": (crawl.get("config") or {}).get("max_depth"),
+        "max_pages": config.get("max_pages"),
+        "max_depth": config.get("max_depth"),
         "discovered_url_count": crawl.get("discovered_url_count", 0),
         "frontier_url_count": crawl.get("frontier_url_count", 0),
         "frontier_urls": frontier_urls[:50],
@@ -720,6 +743,10 @@ def _build_crawl_summary(crawl: dict[str, Any] | None) -> dict[str, Any]:
             for page in completed_pages
         ),
         "completeness_note": (
+            "Primary HTTP crawl failed and the audit recovered only browser-rendered seed evidence. "
+            "Treat page coverage as limited until the HTTP crawl is retried or the network/DNS issue is resolved."
+            if http_crawl_unavailable
+            else
             "Crawl status affects audit confidence. Page-level findings remain mapped "
             "to collected evidence even when the crawl is partial."
         ),

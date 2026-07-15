@@ -341,20 +341,42 @@ def render_audit_report(json_report: dict, html_report: str | None, audit_id: st
         raw_crawl = json_report.get("crawl") or {}
         target_manifest = json_report.get("render_target_manifest") or {}
         visual_inputs = summary.get("visual_inputs") or {}
+        crawl_config = raw_crawl.get("config") or {}
+        if crawl.get("http_crawl_unavailable"):
+            st.error(
+                "Primary HTTP crawl did not collect HTML pages. The audit recovered browser-rendered "
+                "seed-page evidence, so page coverage is limited until the HTTP/DNS/network issue is retried."
+            )
         st.write(
             {
                 "crawl_status": crawl.get("status"),
                 "crawl_stop_reason": crawl.get("stop_reason"),
                 "completed_pages": crawl.get("completed_pages", 0),
-                "discovered_urls": raw_crawl.get("discovered_url_count"),
+                "attempted_pages": crawl.get("attempted_pages", len(raw_crawl.get("pages") or [])),
+                "discovered_urls": crawl.get("discovered_url_count", raw_crawl.get("discovered_url_count")),
                 "frontier_urls_waiting": crawl.get("frontier_url_count", raw_crawl.get("frontier_url_count")),
-                "configured_crawl_max_pages": ((raw_crawl.get("config") or {}).get("max_pages")),
-                "skipped_url_count": len(raw_crawl.get("skipped_urls") or []),
+                "configured_crawl_max_pages": crawl.get("max_pages", crawl_config.get("max_pages")),
+                "configured_crawl_max_depth": crawl.get("max_depth", crawl_config.get("max_depth")),
+                "skipped_url_count": crawl.get("skipped_urls", len(raw_crawl.get("skipped_urls") or [])),
+                "crawl_error_count": crawl.get("errors", len(raw_crawl.get("errors") or [])),
                 "render_target_count": target_manifest.get("target_count"),
                 "render_unique_completed_pages": rendered.get("unique_completed_page_count", 0),
                 "vlm_screenshot_inputs": visual_inputs.get("screenshot_input_count", 0),
             }
         )
+        if crawl.get("error_samples"):
+            st.write("Crawl error samples")
+            st.dataframe(
+                [{"error": error} for error in crawl.get("error_samples", [])],
+                use_container_width=True,
+                hide_index=True,
+            )
+        if crawl.get("failed_page_samples"):
+            st.write("Failed page samples")
+            st.dataframe(crawl.get("failed_page_samples", []), use_container_width=True, hide_index=True)
+        if crawl.get("crawl_recovery"):
+            st.write("Crawl recovery details")
+            st.write(crawl.get("crawl_recovery"))
         if crawl.get("completed_pages", 0) <= 1:
             st.caption(
                 "A one-page crawl usually means the fetched public page exposed no eligible "

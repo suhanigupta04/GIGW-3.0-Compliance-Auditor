@@ -141,6 +141,36 @@ def _crawl_result_with_rendered_seed_fallback(
     if rendered_seed.get("headings") and not signals.get("headings"):
         signals["headings"] = rendered_seed["headings"]
 
+    original_pages = [page.to_dict() for page in crawl_result.pages]
+    original_failed_pages = [
+        {
+            "requested_url": page.get("requested_url"),
+            "final_url": page.get("final_url"),
+            "status": page.get("status"),
+            "http_status_code": page.get("http_status_code"),
+            "error": page.get("error"),
+            "request_profile": page.get("request_profile"),
+        }
+        for page in original_pages
+        if page.get("status") != "completed"
+    ][:10]
+    recovery_metadata = {
+        "enabled": True,
+        "reason": "HTTP crawler collected zero completed HTML pages; browser-rendered seed evidence was used as a recovery path.",
+        "original_crawl_status": crawl_result.status,
+        "original_stop_reason": crawl_result.stop_reason,
+        "original_attempted_page_count": len(crawl_result.pages),
+        "original_completed_page_count": len(crawl_result.completed_pages()),
+        "original_error_count": len(crawl_result.errors),
+        "original_error_samples": crawl_result.errors[:10],
+        "original_failed_page_samples": original_failed_pages,
+        "recovered_url": str(
+            rendered_seed.get("final_url")
+            or rendered_seed.get("requested_url")
+            or crawl_result.requested_url
+        ),
+    }
+
     final_url = str(rendered_seed.get("final_url") or rendered_seed.get("requested_url") or crawl_result.requested_url)
     recovered_page = CrawledPage(
         requested_url=str(rendered_seed.get("requested_url") or crawl_result.requested_url),
@@ -170,7 +200,11 @@ def _crawl_result_with_rendered_seed_fallback(
         started_at=crawl_result.started_at,
         completed_at=rendered_seed.get("captured_at") or crawl_result.completed_at,
         seed_policy=crawl_result.seed_policy,
-        config={**crawl_result.config, "rendered_seed_fallback": True},
+        config={
+            **crawl_result.config,
+            "rendered_seed_fallback": True,
+            "crawl_recovery": recovery_metadata,
+        },
         dns_policy=crawl_result.dns_policy,
         pages=[*crawl_result.pages, recovered_page],
         skipped_urls=crawl_result.skipped_urls,

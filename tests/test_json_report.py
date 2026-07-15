@@ -338,6 +338,7 @@ def test_json_report_contains_audit_metadata_and_summary() -> None:
     assert report["summary"]["documents"]["extraction_status_counts"] == {"extracted": 1}
     assert report["ocr_readiness"]["ready_for_ocr"] is False
     assert report["summary"]["documents"]["ocr_readiness"]["status"] == "blocked"
+
     assert report["summary"]["documents"]["ocr_readiness"]["python_adapter_available"] is False
     assert "scanned document checks" in report["summary"]["documents"]["ocr_readiness"]["readiness_note"]
     assert report["summary"]["security"]["tls_status"] == "completed"
@@ -446,6 +447,50 @@ def test_json_report_contains_audit_metadata_and_summary() -> None:
     assert report["summary"]["by_domain"]["quality"] > 0
     assert report["summary"]["by_observed_risk"]["manual_review_pending"] > 0
     assert "official clause importance" in report["summary"]["severity_note"]
+
+
+def test_json_report_surfaces_http_crawl_recovery_details() -> None:
+    audit_result = _audit_result()
+    audit_result["crawl"] = {
+        "status": "partial",
+        "stop_reason": "rendered_seed_fallback_after_http_failure",
+        "config": {
+            "max_pages": 100,
+            "max_depth": 3,
+            "rendered_seed_fallback": True,
+            "crawl_recovery": {
+                "enabled": True,
+                "original_completed_page_count": 0,
+                "original_error_samples": ["The hostname could not be resolved by DNS."],
+                "recovered_url": "https://example.com/",
+            },
+        },
+        "pages": [
+            {
+                "requested_url": "https://example.com/",
+                "final_url": "https://example.com/",
+                "status": "completed",
+                "request_profile": "playwright.chromium",
+                "signals": {},
+            }
+        ],
+        "errors": [
+            "The hostname could not be resolved by DNS.",
+            "HTTP crawler collected zero HTML pages; seed page was recovered from rendered browser DOM.",
+        ],
+        "limits_reached": ["http_crawl_unavailable"],
+        "frontier_url_count": 0,
+        "discovered_url_count": 1,
+        "page_status_counts": {"completed": 1},
+    }
+
+    report = build_json_report(audit_result)
+    crawl_summary = report["summary"]["crawl"]
+
+    assert crawl_summary["http_crawl_unavailable"] is True
+    assert crawl_summary["error_samples"][0] == "The hostname could not be resolved by DNS."
+    assert crawl_summary["crawl_recovery"]["original_completed_page_count"] == 0
+    assert "Primary HTTP crawl failed" in crawl_summary["completeness_note"]
 
 
 def test_json_report_displays_only_engine_accepted_findings() -> None:

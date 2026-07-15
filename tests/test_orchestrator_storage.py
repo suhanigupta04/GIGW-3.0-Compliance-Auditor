@@ -102,6 +102,10 @@ def test_rendered_seed_fallback_converts_rendered_dom_to_crawl_evidence() -> Non
     assert recovered.status == "partial"
     assert recovered.stop_reason == "rendered_seed_fallback_after_http_failure"
     assert recovered.limits_reached == ["http_crawl_unavailable"]
+    assert recovered.config["rendered_seed_fallback"] is True
+    assert recovered.config["crawl_recovery"]["original_completed_page_count"] == 0
+    assert recovered.config["crawl_recovery"]["original_failed_page_samples"][0]["status"] == "network_blocked"
+    assert recovered.config["crawl_recovery"]["recovered_url"] == "https://example.gov.in/"
     assert len(completed_pages) == 1
     assert completed_pages[0].source == "rendered_seed_fallback"
     assert completed_pages[0].signals["title"] == "Rendered Example Portal"
