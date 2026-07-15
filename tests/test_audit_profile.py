@@ -16,7 +16,7 @@ def test_default_audit_profile_is_complete() -> None:
     assert profile.render_max_pages >= 8
     assert profile.render_max_total_seconds > 0
     assert profile.render_browser_engines == ("chromium", "firefox", "webkit")
-    assert profile.render_cross_browser_pages >= 1
+    assert profile.render_cross_browser_pages == 1
     assert profile.document_max_documents >= 25
     assert profile.persist_html_snapshots is True
     assert profile.capture_screenshots is True

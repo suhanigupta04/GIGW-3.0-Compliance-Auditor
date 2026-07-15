@@ -720,10 +720,16 @@ def run_audit_for_url(
             render_time_budget_exceeded = False
             render_started_at = monotonic()
             render_max_total_seconds = float((audit_profile or {}).get("render_max_total_seconds", 180.0))
+            primary_render_attempt_count = sum(
+                1 for _target, browser_engine in render_attempt_plan if browser_engine == render_browser_engines[0]
+            )
+            primary_render_finished_recorded = False
             for attempt_index, (target, browser_engine) in enumerate(render_attempt_plan, start=1):
                 if refresh_cancellation_state():
                     break
-                if monotonic() - render_started_at > render_max_total_seconds:
+                elapsed_render_seconds = monotonic() - render_started_at
+                remaining_render_seconds = render_max_total_seconds - elapsed_render_seconds
+                if remaining_render_seconds <= 0:
                     render_time_budget_exceeded = True
                     if store and audit_id:
                         store.record_event(
@@ -736,12 +742,17 @@ def run_audit_for_url(
                                 "remaining_attempt_count": max(len(render_attempt_plan) - attempt_index + 1, 0),
                                 "max_total_seconds": render_max_total_seconds,
                             },
-                        )
+                    )
                     break
                 target_url = target.get("final_url") or target.get("requested_url") or result["url"]
+                attempt_timeout_ms = max(
+                    1_000,
+                    min(effective_render_config.timeout_ms, int(remaining_render_seconds * 1000)),
+                )
                 engine_render_config = replace(
                     effective_render_config,
                     browser_engine=str(browser_engine),
+                    timeout_ms=attempt_timeout_ms,
                 )
                 if store and audit_id:
                     store.record_event(
@@ -754,6 +765,8 @@ def run_audit_for_url(
                             "planned_render_attempt_count": len(render_attempt_plan),
                             "target_url": str(target_url),
                             "browser_engine": str(browser_engine),
+                            "timeout_ms": attempt_timeout_ms,
+                            "remaining_render_seconds": round(remaining_render_seconds, 3),
                         },
                     )
                 rendered_evidence = capture_rendered_page(str(target_url), engine_render_config).to_dict()
@@ -782,6 +795,24 @@ def run_audit_for_url(
                             "browser_engine": str(browser_engine),
                             "status": rendered_evidence.get("status"),
                             "error": rendered_evidence.get("error"),
+                        },
+                    )
+                if (
+                    store
+                    and audit_id
+                    and not primary_render_finished_recorded
+                    and attempt_index >= primary_render_attempt_count
+                ):
+                    primary_render_finished_recorded = True
+                    store.record_event(
+                        audit_id,
+                        "primary_render_targets_finished",
+                        "Primary-browser rendered target captures finished; bounded cross-browser sampling may continue.",
+                        {
+                            "completed_attempts": len(rendered_pages),
+                            "primary_render_attempt_count": primary_render_attempt_count,
+                            "planned_render_attempt_count": len(render_attempt_plan),
+                            "remaining_attempt_count": max(len(render_attempt_plan) - attempt_index, 0),
                         },
                     )
                 if attempt_index == 1 and _is_render_environment_blocked(rendered_evidence):
